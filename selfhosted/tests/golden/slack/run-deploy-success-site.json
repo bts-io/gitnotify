@@ -1,0 +1,148 @@
+{
+  "name": "slack/run-deploy-success-site",
+  "kind": "render.run",
+  "description": "A deploy started by CI that succeeded: Open PR and Open site buttons.",
+  "input": {
+    "platform": "slack",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Migrate the database",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        },
+        "9002": {
+          "id": 9002,
+          "name": "Deploy the web app",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244060000,
+          "completedAt": 1790244180000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9002",
+          "seen": 1790244180000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2",
+        "d-run-3"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "success",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commitKnown": false,
+        "pr": 43,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#22c55e",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🟢 Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging*\n*success*",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "run #57 · by Arsh1a · started <!date^1790244000^{date_short_pretty} at {time}|2026-09-24 10:00 UTC> · took 3m 12s",
+                "verbatim": true
+              },
+              {
+                "type": "mrkdwn",
+                "text": "from #43",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "✅ *Migrate the database* · 48s\n✅ *Deploy the web app* · 2m 0s",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "View run",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open PR #43",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/43",
+                "action_id": "link-1"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open site",
+                  "emoji": true
+                },
+                "url": "https://shipyard-web.fly.dev",
+                "action_id": "link-2"
+              }
+            ]
+          }
+        ],
+        "fallback": "🟢 Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging"
+      }
+    ]
+  }
+}

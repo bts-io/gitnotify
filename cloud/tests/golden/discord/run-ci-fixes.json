@@ -1,0 +1,94 @@
+{
+  "name": "discord/run-ci-fixes",
+  "kind": "render.run",
+  "description": "The green run's card says what it fixed.",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {},
+      "applied": [
+        "d-run-1"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 59,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      },
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "status": "resolved",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstFailure": 57,
+        "resolvedBy": 59
+      }
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 2278750,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 🟢 CI on `main`\n**Add the billing page**\n**success** · run #59 · by Arsh1a · started <t:1790244000:R> · took 3m 12s\n✅ **fixes** the failure since run #57 · owner was Arsh1a\n`abcdef1` Add the billing page"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "View run",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Commit",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

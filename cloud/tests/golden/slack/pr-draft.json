@@ -1,0 +1,119 @@
+{
+  "name": "slack/pr-draft",
+  "kind": "render.pr",
+  "description": "A draft.",
+  "input": {
+    "platform": "slack",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": true,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": true
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#94a3b8",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*⚪ #12 Add the billing page*\n*draft*",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "h1n054ur · `main` ← `feat/billing` · +120 −8 · 5 files · 3 commits",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "<!date^1790244000^{date_short_pretty} at {time}|2026-09-24 10:00 UTC> opened as a draft by h1n054ur",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Review changes",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12/files",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open PR",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+                "action_id": "link-1"
+              }
+            ]
+          }
+        ],
+        "fallback": "⚪ #12 Add the billing page"
+      }
+    ]
+  }
+}

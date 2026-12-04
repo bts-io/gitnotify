@@ -1,0 +1,122 @@
+{
+  "name": "slack/intent-incident-opened-author",
+  "kind": "render.intent",
+  "description": "The PR author's FYI for an incident someone else owns.",
+  "input": {
+    "platform": "slack",
+    "intent": {
+      "kind": "incident_opened",
+      "key": "incident:x:author",
+      "to": {
+        "login": "h1n054ur"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "role": "author",
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstNumber": 57,
+        "openedAt": 1790244000000
+      },
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      },
+      "failedJobs": [
+        {
+          "name": "Unit tests",
+          "step": "Run vitest"
+        }
+      ]
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#7f1d1d",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔴 Your PR #12 broke CI on `main`*\nrun #57 · owner: *Arsh1a* (merged it)\n❌ *Unit tests* · failed at “Run vitest”",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "View run",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open PR #12",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+                "action_id": "link-1"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Commit",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12",
+                "action_id": "link-2"
+              }
+            ]
+          }
+        ],
+        "fallback": "🔴 Your PR #12 broke CI on main"
+      }
+    ]
+  }
+}

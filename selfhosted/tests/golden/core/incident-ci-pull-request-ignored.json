@@ -1,0 +1,59 @@
+{
+  "name": "core/incident-ci-pull-request-ignored",
+  "kind": "core.incident",
+  "description": "Pull-request CI is ignored state: it never touches incidents.",
+  "input": {
+    "now": 1790251200000,
+    "runKey": "run:1234567890:607:1",
+    "state": {
+      "kind": "run",
+      "runId": 607,
+      "attempt": 1,
+      "jobs": {
+        "6070": {
+          "id": 6070,
+          "name": "Unit tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "failedStep": "Run vitest",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/6070",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1-607",
+        "d-run-2-607"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": true,
+        "title": "Add the billing page",
+        "number": 63,
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      }
+    },
+    "incidents": [],
+    "merges": []
+  },
+  "output": {
+    "outcome": {
+      "facts": [],
+      "intents": []
+    },
+    "incidents": []
+  }
+}

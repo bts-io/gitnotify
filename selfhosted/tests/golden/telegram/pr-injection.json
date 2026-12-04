@@ -1,0 +1,62 @@
+{
+  "name": "telegram/pr-injection",
+  "kind": "render.pr",
+  "description": "A hostile title and branch: escaped for each platform.",
+  "input": {
+    "platform": "telegram",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/`evil`<b>",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    }
+  },
+  "output": {
+    "text": "<b>⚪ #12 **bold** @⁠everyone &lt;@⁠123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @⁠h1n054ur</b>\n<b>open</b>\nh1n054ur · <code>main</code> ← <code>feat/`evil`&lt;b&gt;</code> · +120 −8 · 5 files · 3 commits\n\n<tg-time unix=\"1790244000\" format=\"r\">2026-09-24 10:00 UTC</tg-time> opened by h1n054ur\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "Review changes",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12/files"
+          },
+          {
+            "text": "Open PR",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+          }
+        ]
+      ]
+    }
+  }
+}

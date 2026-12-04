@@ -1,0 +1,162 @@
+{
+  "name": "slack/pr-waiting",
+  "kind": "render.pr",
+  "description": "Waiting on two people and a team.",
+  "input": {
+    "platform": "slack",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244360000,
+      "reviewers": {
+        "Arsh1a": {
+          "state": "requested",
+          "at": 1790244300000
+        },
+        "mark": {
+          "state": "requested",
+          "at": 1790244360000
+        }
+      },
+      "teams": [
+        "Platform"
+      ],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        },
+        {
+          "id": "d-pr-2",
+          "at": 1790244300000,
+          "event": {
+            "type": "review_requested",
+            "reviewer": "Arsh1a"
+          }
+        },
+        {
+          "id": "d-pr-3",
+          "at": 1790244300000,
+          "event": {
+            "type": "review_requested",
+            "team": "Platform"
+          }
+        },
+        {
+          "id": "d-pr-4",
+          "at": 1790244360000,
+          "event": {
+            "type": "review_requested",
+            "reviewer": "mark"
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1",
+        "d-pr-2",
+        "d-pr-3",
+        "d-pr-4"
+      ]
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#f59e0b",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🟡 #12 Add the billing page*\n*waiting for review → Arsh1a, mark, team Platform*",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "h1n054ur · `main` ← `feat/billing` · +120 −8 · 5 files · 3 commits",
+                "verbatim": true
+              },
+              {
+                "type": "mrkdwn",
+                "text": "Reviewers: 🟡 Arsh1a · 🟡 mark · 🟡 team Platform",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "<!date^1790244000^{date_short_pretty} at {time}|2026-09-24 10:00 UTC> opened by h1n054ur\n<!date^1790244300^{date_short_pretty} at {time}|2026-09-24 10:05 UTC> review requested → *Arsh1a*\n<!date^1790244300^{date_short_pretty} at {time}|2026-09-24 10:05 UTC> review requested → team Platform\n<!date^1790244360^{date_short_pretty} at {time}|2026-09-24 10:06 UTC> review requested → *mark*",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Review changes",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12/files",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open PR",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+                "action_id": "link-1"
+              }
+            ]
+          }
+        ],
+        "fallback": "🟡 #12 Add the billing page"
+      }
+    ]
+  }
+}

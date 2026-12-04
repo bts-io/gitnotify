@@ -1,0 +1,11 @@
+{
+  "name": "telegram/code-backticks",
+  "kind": "render.text",
+  "description": "Backticks dropped from inline code, HTML escaped where the platform needs it.",
+  "input": {
+    "platform": "telegram",
+    "fn": "code",
+    "text": "feat/`x`<b>&</b>"
+  },
+  "output": "<code>feat/`x`&lt;b&gt;&amp;&lt;/b&gt;</code>"
+}

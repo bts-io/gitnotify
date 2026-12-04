@@ -1,0 +1,336 @@
+{
+  "name": "core/digest-personal",
+  "kind": "core.digest",
+  "description": "A personal digest for h1n054ur: only what involves them.",
+  "input": {
+    "now": 1790251200000,
+    "since": 1790164800000,
+    "reader": "h1n054ur",
+    "prs": [
+      {
+        "kind": "pr",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "snapshotAt": 1790244000000,
+        "reviewers": {
+          "Arsh1a": {
+            "state": "requested",
+            "at": 1790240400000
+          }
+        },
+        "teams": [],
+        "timeline": [
+          {
+            "id": "d-pr-1",
+            "at": 1790244000000,
+            "event": {
+              "type": "opened",
+              "actor": "h1n054ur",
+              "draft": false
+            }
+          }
+        ],
+        "earlier": 0,
+        "applied": [
+          "d-pr-1"
+        ]
+      },
+      {
+        "kind": "pr",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 13,
+          "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/`evil`<b>",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "snapshotAt": 1790244000000,
+        "reviewers": {
+          "mark": {
+            "state": "changes_requested",
+            "at": 1790157600000
+          }
+        },
+        "teams": [],
+        "timeline": [
+          {
+            "id": "d-pr-1",
+            "at": 1790244000000,
+            "event": {
+              "type": "opened",
+              "actor": "h1n054ur",
+              "draft": false
+            }
+          }
+        ],
+        "earlier": 0,
+        "applied": [
+          "d-pr-1"
+        ]
+      },
+      {
+        "kind": "pr",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 14,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+          "author": "mark",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "snapshotAt": 1790244000000,
+        "reviewers": {
+          "h1n054ur": {
+            "state": "requested",
+            "at": 1790250000000
+          },
+          "Arsh1a": {
+            "state": "approved",
+            "at": 1790250600000
+          }
+        },
+        "teams": [],
+        "timeline": [
+          {
+            "id": "d-pr-1",
+            "at": 1790244000000,
+            "event": {
+              "type": "opened",
+              "actor": "h1n054ur",
+              "draft": false
+            }
+          }
+        ],
+        "earlier": 0,
+        "applied": [
+          "d-pr-1"
+        ]
+      },
+      {
+        "kind": "pr",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": true,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "snapshotAt": 1790244000000,
+        "reviewers": {
+          "Arsh1a": {
+            "state": "requested",
+            "at": 1790247600000
+          }
+        },
+        "teams": [],
+        "timeline": [
+          {
+            "id": "d-pr-1",
+            "at": 1790244000000,
+            "event": {
+              "type": "opened",
+              "actor": "h1n054ur",
+              "draft": true
+            }
+          }
+        ],
+        "earlier": 0,
+        "applied": [
+          "d-pr-1"
+        ]
+      }
+    ],
+    "incidents": [
+      {
+        "id": 1,
+        "key": "1234567890:ci:main-1",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "ci",
+        "scope": "main",
+        "label": null,
+        "status": "open",
+        "owner": "Arsh1a",
+        "merger": null,
+        "author": null,
+        "pr": 12,
+        "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "first_run": "run:1234567890:1:1",
+        "first_number": 51,
+        "last_run": "run:1234567890:1:1",
+        "failures": 3,
+        "opened_at": 1790233200000,
+        "resolved_run": null,
+        "resolved_number": null,
+        "resolved_at": null
+      },
+      {
+        "id": 2,
+        "key": "1234567890:ci:main-2",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "deploy",
+        "scope": "production",
+        "label": "Deploy to production",
+        "status": "open",
+        "owner": "h1n054ur",
+        "merger": null,
+        "author": null,
+        "pr": null,
+        "pr_url": null,
+        "first_run": "run:1234567890:2:1",
+        "first_number": 52,
+        "last_run": "run:1234567890:2:1",
+        "failures": 1,
+        "opened_at": 1790071200000,
+        "resolved_run": null,
+        "resolved_number": null,
+        "resolved_at": null
+      },
+      {
+        "id": 3,
+        "key": "1234567890:ci:main-3",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "ci",
+        "scope": "main",
+        "label": null,
+        "status": "resolved",
+        "owner": "h1n054ur",
+        "merger": null,
+        "author": null,
+        "pr": null,
+        "pr_url": null,
+        "first_run": "run:1234567890:3:1",
+        "first_number": 53,
+        "last_run": "run:1234567890:3:1",
+        "failures": 1,
+        "opened_at": 1790233200000,
+        "resolved_run": null,
+        "resolved_number": 60,
+        "resolved_at": 1790244000000
+      },
+      {
+        "id": 4,
+        "key": "1234567890:ci:main-4",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "ci",
+        "scope": "main",
+        "label": null,
+        "status": "resolved",
+        "owner": "Arsh1a",
+        "merger": null,
+        "author": null,
+        "pr": null,
+        "pr_url": null,
+        "first_run": "run:1234567890:4:1",
+        "first_number": 54,
+        "last_run": "run:1234567890:4:1",
+        "failures": 1,
+        "opened_at": 1790233200000,
+        "resolved_run": null,
+        "resolved_number": 61,
+        "resolved_at": 1790143200000
+      }
+    ]
+  },
+  "output": {
+    "at": 1790251200000,
+    "since": 1790164800000,
+    "reader": "h1n054ur",
+    "open": [
+      {
+        "id": 2,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "deploy",
+        "scope": "production",
+        "label": "Deploy to production",
+        "owner": "h1n054ur",
+        "failures": 1,
+        "openedAt": 1790071200000,
+        "yours": true
+      }
+    ],
+    "resolved": [
+      {
+        "id": 3,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "ci",
+        "scope": "main",
+        "owner": "h1n054ur",
+        "failures": 1,
+        "openedAt": 1790233200000,
+        "resolvedAt": 1790244000000,
+        "resolvedNumber": 60,
+        "yours": true
+      }
+    ],
+    "reviews": [
+      {
+        "repo": "Northwind-Co-Software/shipyard",
+        "number": 14,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+        "author": "mark",
+        "people": [
+          "h1n054ur"
+        ],
+        "since": 1790250000000
+      }
+    ],
+    "changes": [
+      {
+        "repo": "Northwind-Co-Software/shipyard",
+        "number": 13,
+        "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+        "author": "h1n054ur",
+        "people": [
+          "mark"
+        ],
+        "since": 1790157600000
+      }
+    ]
+  }
+}

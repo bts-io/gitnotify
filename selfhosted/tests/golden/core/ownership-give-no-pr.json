@@ -1,0 +1,81 @@
+{
+  "name": "core/ownership-give-no-pr",
+  "kind": "core.ownership",
+  "description": "An incident from a push (no PR): no PR line, one run fact (first and last run are the same).",
+  "input": {
+    "row": {
+      "id": 1,
+      "key": "1234567890:ci:main",
+      "repo_id": 1234567890,
+      "repo": "Northwind-Co-Software/shipyard",
+      "kind": "ci",
+      "scope": "main",
+      "label": null,
+      "status": "open",
+      "owner": "dana",
+      "merger": null,
+      "author": null,
+      "pr": null,
+      "pr_url": null,
+      "first_run": "run:1234567890:601:1",
+      "first_number": 57,
+      "last_run": "run:1234567890:601:1",
+      "failures": 1,
+      "opened_at": 1790244000000,
+      "resolved_run": null,
+      "resolved_number": null,
+      "resolved_at": null,
+      "updated_at": 1790244000000
+    },
+    "interaction": "i-3",
+    "clicker": "Arsh1a",
+    "newOwner": "dana"
+  },
+  "output": {
+    "facts": [
+      {
+        "entity": "run:1234567890:601:1",
+        "repoId": 1234567890,
+        "runId": 601,
+        "attempt": 1,
+        "fact": {
+          "kind": "run",
+          "id": "own:i-3:run:1234567890:601:1",
+          "at": 1790251200000,
+          "incident": {
+            "id": 1,
+            "kind": "ci",
+            "scope": "main",
+            "status": "open",
+            "owner": "dana",
+            "failures": 1,
+            "firstFailure": 57
+          }
+        }
+      }
+    ],
+    "intents": [
+      {
+        "kind": "incident_handed",
+        "key": "own:i-3:handed",
+        "to": {
+          "login": "dana"
+        },
+        "repo": {
+          "id": 1234567890,
+          "fullName": "Northwind-Co-Software/shipyard"
+        },
+        "by": "Arsh1a",
+        "incident": {
+          "id": 1,
+          "kind": "ci",
+          "scope": "main",
+          "owner": "dana",
+          "failures": 1,
+          "firstNumber": 57,
+          "openedAt": 1790244000000
+        }
+      }
+    ]
+  }
+}

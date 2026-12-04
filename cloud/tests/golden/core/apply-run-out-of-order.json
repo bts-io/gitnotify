@@ -1,0 +1,94 @@
+{
+  "name": "core/apply-run-out-of-order",
+  "kind": "core.apply",
+  "description": "The completed run arrives before the older in-progress event: it stays completed.",
+  "input": {
+    "entity": "run",
+    "state": null,
+    "ids": {
+      "runId": 555,
+      "attempt": 1
+    },
+    "facts": [
+      {
+        "kind": "run",
+        "id": "d-run-1",
+        "at": 1790244192000,
+        "run": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "kind": "deploy",
+          "ignored": false,
+          "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+          "number": 57,
+          "status": "completed",
+          "conclusion": "success",
+          "sha": "abcdef1234567890abcdef1234567890abcdef12",
+          "commitKnown": false,
+          "pr": 43,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+          "actor": "Arsh1a",
+          "startedAt": 1790244000000,
+          "updatedAt": 1790244192000,
+          "site": "https://shipyard-web.fly.dev",
+          "scope": "production"
+        }
+      },
+      {
+        "kind": "run",
+        "id": "d-late",
+        "at": 1790244030000,
+        "run": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "kind": "deploy",
+          "ignored": false,
+          "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+          "number": 57,
+          "status": "in_progress",
+          "sha": "abcdef1234567890abcdef1234567890abcdef12",
+          "commitKnown": false,
+          "pr": 43,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+          "actor": "Arsh1a",
+          "startedAt": 1790244000000,
+          "updatedAt": 1790244030000,
+          "site": "https://shipyard-web.fly.dev",
+          "scope": "production"
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {},
+      "applied": [
+        "d-run-1",
+        "d-late"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "success",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commitKnown": false,
+        "pr": 43,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    },
+    "visible": true
+  }
+}

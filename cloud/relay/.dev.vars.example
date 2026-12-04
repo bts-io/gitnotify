@@ -1,0 +1,6 @@
+# The shared secret `/digest email` showed you in Discord (once). GitNotify signs every request with it.
+GITNOTIFY_SECRET=
+# Who may receive digests: GitHub login → email address, as JSON. Nobody else can be emailed.
+RECIPIENTS={"your-github-login":"you@example.com"}
+# The sender, on a domain onboarded to Cloudflare Email Service, e.g. gitnotify@your-domain.com
+FROM=gitnotify@example.com

@@ -1,0 +1,116 @@
+{
+  "name": "core/apply-pr-review-keeps-size",
+  "kind": "core.apply",
+  "description": "A review's smaller pull request keeps the size fields an earlier snapshot had.",
+  "input": {
+    "entity": "pr",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    },
+    "facts": [
+      {
+        "kind": "pr",
+        "id": "d-pr-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "commits": 3
+        },
+        "at": 1790247600000,
+        "event": {
+          "type": "commented",
+          "reviewer": "Arsh1a",
+          "said": "ok"
+        },
+        "reviewer": {
+          "login": "Arsh1a",
+          "state": "commented"
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    },
+    "phase": {
+      "phase": "open"
+    }
+  }
+}

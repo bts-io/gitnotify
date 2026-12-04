@@ -1,0 +1,101 @@
+{
+  "name": "discord/pr-closed",
+  "kind": "render.pr",
+  "description": "Closed.",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "closed",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790247600000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        },
+        {
+          "id": "d-closed",
+          "at": 1790247600000,
+          "event": {
+            "type": "closed",
+            "actor": "h1n054ur"
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1",
+        "d-closed"
+      ]
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 7041664,
+        "components": [
+          {
+            "type": 10,
+            "content": "### ⚫ #12 Add the billing page\n**closed**\nh1n054ur · `main` ← `feat/billing` · +120 −8 · 5 files · 3 commits"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "<t:1790244000:R> opened by h1n054ur\n<t:1790247600:R> closed by h1n054ur"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

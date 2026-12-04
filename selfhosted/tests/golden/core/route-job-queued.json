@@ -1,0 +1,86 @@
+{
+  "name": "core/route-job-queued",
+  "kind": "core.route",
+  "description": "A queued job with no times: the fact time falls back to `now`.",
+  "input": {
+    "settings": {
+      "repoId": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "ciPath": ".github/workflows/ci.yml",
+      "deployPath": ".github/workflows/deploy.yml",
+      "sites": {
+        "production": "https://shipyard-web.fly.dev",
+        "staging": "https://shipyard-web-staging.fly.dev"
+      },
+      "branches": {
+        "main": "production",
+        "staging": "staging"
+      }
+    },
+    "event": "workflow_job",
+    "delivery": "delivery-job-queued",
+    "payload": {
+      "action": "queued",
+      "workflow_job": {
+        "id": 9001,
+        "run_id": 555,
+        "run_attempt": 1,
+        "workflow_name": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "name": "Migrate the database",
+        "status": "queued",
+        "conclusion": null,
+        "started_at": null,
+        "completed_at": null,
+        "html_url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+        "steps": []
+      },
+      "repository": {
+        "id": 1234567890,
+        "name": "shipyard",
+        "full_name": "Northwind-Co-Software/shipyard",
+        "private": true,
+        "owner": {
+          "login": "Northwind-Co-Software"
+        }
+      },
+      "installation": {
+        "id": 42
+      },
+      "sender": {
+        "login": "h1n054ur",
+        "id": 78293294,
+        "type": "User",
+        "html_url": "https://github.com/h1n054ur"
+      }
+    },
+    "now": 1790251200000
+  },
+  "output": {
+    "kind": "work",
+    "repo": {
+      "id": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "installationId": 42
+    },
+    "facts": [
+      {
+        "entity": "run:1234567890:555:1",
+        "repoId": 1234567890,
+        "runId": 555,
+        "attempt": 1,
+        "fact": {
+          "kind": "run",
+          "id": "delivery-job-queued",
+          "at": 1790251200000,
+          "job": {
+            "id": 9001,
+            "name": "Migrate the database",
+            "status": "queued",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001"
+          }
+        }
+      }
+    ],
+    "intents": []
+  }
+}

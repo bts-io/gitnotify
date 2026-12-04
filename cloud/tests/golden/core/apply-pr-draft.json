@@ -1,0 +1,79 @@
+{
+  "name": "core/apply-pr-draft",
+  "kind": "core.apply",
+  "description": "Opened as a draft.",
+  "input": {
+    "entity": "pr",
+    "state": null,
+    "facts": [
+      {
+        "kind": "pr",
+        "id": "d-pr-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": true,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "at": 1790244000000,
+        "event": {
+          "type": "opened",
+          "actor": "h1n054ur",
+          "draft": true
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": true,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": true
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    },
+    "phase": {
+      "phase": "draft"
+    }
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "name": "core/route-run-fallback-paths",
+  "kind": "core.route",
+  "description": "Settings without paths fall back to the conventional file names (deploy.yaml).",
+  "input": {
+    "settings": {
+      "repoId": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard"
+    },
+    "event": "workflow_run",
+    "delivery": "delivery-run-fallback-paths",
+    "payload": {
+      "action": "completed",
+      "workflow_run": {
+        "id": 555,
+        "run_number": 57,
+        "run_attempt": 1,
+        "name": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "display_title": "Ship it",
+        "path": ".github/workflows/deploy.yaml",
+        "event": "push",
+        "status": "completed",
+        "conclusion": "success",
+        "head_branch": "staging",
+        "head_sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "head_commit": {
+          "id": "abcdef1",
+          "message": "Add the billing page\n\nLonger body."
+        },
+        "html_url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "run_started_at": "2026-09-24T10:00:00Z",
+        "updated_at": "2026-09-24T10:03:12Z",
+        "actor": {
+          "login": "h1n054ur",
+          "id": 78293294,
+          "type": "User",
+          "html_url": "https://github.com/h1n054ur"
+        },
+        "triggering_actor": {
+          "login": "Arsh1a",
+          "id": 42667460,
+          "type": "User",
+          "html_url": "https://github.com/Arsh1a"
+        }
+      },
+      "workflow": {
+        "id": 7,
+        "name": "Deploy"
+      },
+      "repository": {
+        "id": 1234567890,
+        "name": "shipyard",
+        "full_name": "Northwind-Co-Software/shipyard",
+        "private": true,
+        "owner": {
+          "login": "Northwind-Co-Software"
+        }
+      },
+      "installation": {
+        "id": 42
+      },
+      "sender": {
+        "login": "h1n054ur",
+        "id": 78293294,
+        "type": "User",
+        "html_url": "https://github.com/h1n054ur"
+      }
+    },
+    "now": 1790251200000
+  },
+  "output": {
+    "kind": "work",
+    "repo": {
+      "id": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "installationId": 42
+    },
+    "facts": [
+      {
+        "entity": "run:1234567890:555:1",
+        "repoId": 1234567890,
+        "runId": 555,
+        "attempt": 1,
+        "fact": {
+          "kind": "run",
+          "id": "delivery-run-fallback-paths",
+          "at": 1790244192000,
+          "run": {
+            "repo": "Northwind-Co-Software/shipyard",
+            "repoId": 1234567890,
+            "kind": "deploy",
+            "ignored": false,
+            "title": "Ship it",
+            "number": 57,
+            "status": "completed",
+            "conclusion": "success",
+            "branch": "staging",
+            "sha": "abcdef1234567890abcdef1234567890abcdef12",
+            "commit": "Add the billing page",
+            "commitKnown": true,
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+            "actor": "Arsh1a",
+            "startedAt": 1790244000000,
+            "updatedAt": 1790244192000,
+            "scope": "staging"
+          }
+        }
+      }
+    ],
+    "intents": []
+  }
+}

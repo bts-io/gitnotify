@@ -1,0 +1,147 @@
+---
+import { Icon } from "@astrojs/starlight/components";
+import { description as defaultDescription, ogImage, ogImageAlt, repo, summary, tagline, title } from "../../site-config.mjs";
+import { sections } from "../../scripts/docs-map.mjs";
+import BrandMark from "../components/BrandMark.astro";
+import ThemeSwitch from "../components/ThemeSwitch.astro";
+import "../styles/global.css";
+import "../styles/marketing.css";
+
+interface Props {
+  missing?: boolean;
+  pageTitle?: string;
+  pageDescription?: string;
+}
+const { missing = false, pageTitle, pageDescription = defaultDescription } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+const documentTitle = missing ? `Page not found | ${title}` : pageTitle ? `${pageTitle} | ${title}` : `${title}: ${summary}`;
+const description = missing ? `This ${title} page could not be found.` : pageDescription;
+// The footer lists every docs section except the deep self-hosting pages, which have their own overview.
+const footerSections = sections.map(({ label, pages }) => ({
+  label,
+  pages: label === "Self-hosting" ? pages.slice(0, 3) : pages,
+}));
+// The top bar's links, shared by the desktop track and the mobile menu. `spy` names the section that marks a link current.
+const navLinks = [
+  { label: "Owners", href: "/#incidents", spy: "incidents" },
+  { label: "Integrations", href: "/#integrations", spy: "integrations" },
+  { label: "Privacy", href: "/#privacy", spy: "privacy" },
+  { label: "Docs", href: "/docs/" },
+];
+---
+
+<!doctype html>
+<html lang="en" class="marketing">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>{documentTitle}</title>
+    <meta name="description" content={description} />
+    {missing ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/icon-180.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content={title} />
+    <meta property="og:title" content={missing ? `${title}: ${summary}` : documentTitle} />
+    <meta property="og:description" content={description} />
+    {!missing && <meta property="og:url" content={canonical} />}
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:alt" content={ogImageAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content={ogImage} />
+    <meta name="twitter:image:alt" content={ogImageAlt} />
+    {/* Set the theme before first paint, with the same key and values as Starlight's theme picker. */}
+    <script is:inline>
+      (() => {
+        let choice = null;
+        try { choice = localStorage.getItem("starlight-theme"); } catch {}
+        const dark = choice === "dark" || (choice !== "light" && matchMedia("(prefers-color-scheme: dark)").matches);
+        document.documentElement.dataset.theme = dark ? "dark" : "light";
+      })();
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="topbar">
+      <div class="rail topbar-inner">
+        <a href="/" class="brand" aria-label={`${title} home`}><BrandMark reveal /></a>
+        <nav class="topnav" aria-label="Main">
+          <ul class="topnav-track" role="list">
+            {navLinks.map(({ label, href, spy }) => <li><a href={href} data-spy={spy}>{label}</a></li>)}
+          </ul>
+          <a href={repo} class="icon-link" aria-label={`${title} on GitHub`} title="GitHub"><Icon name="github" size="1.25rem" /></a>
+          <a href="/docs/getting-started/" class="btn btn-solid btn-small">Get started</a>
+          <!-- Below 56rem the track gives way to a menu. A popover closes itself on Escape and on a tap outside. -->
+          <button class="menu-toggle" type="button" popovertarget="site-menu" aria-label="Menu">
+            <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+          </button>
+        </nav>
+      </div>
+      <div id="site-menu" class="site-menu" popover>
+        <nav aria-label="Menu">
+          <ul role="list">
+            {navLinks.map(({ label, href, spy }) => (
+              <li><a href={href} data-spy={spy}>{label}<span class="site-menu-arrow" aria-hidden="true">→</span></a></li>
+            ))}
+            <li><a href={repo}><span class="site-menu-label"><Icon name="github" size="1.1em" />GitHub</span><span class="site-menu-arrow" aria-hidden="true">↗</span></a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <script>
+      // Marks the section in view, in the track and the menu: the last one whose top has passed the upper third of the screen.
+      const ids = ["incidents", "integrations", "privacy"];
+      const targets = ids.map((id) => document.getElementById(id));
+      const links = [...document.querySelectorAll<HTMLAnchorElement>("a[data-spy]")];
+      if (targets.every(Boolean)) {
+        let frame = 0;
+        const mark = () => {
+          frame = 0;
+          const line = innerHeight / 3;
+          let current = -1;
+          targets.forEach((t, i) => { if (t!.getBoundingClientRect().top < line) current = i; });
+          // The page bottom has no room to scroll the last section past the line, so it counts once reached.
+          if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) current = targets.length - 1;
+          for (const a of links) {
+            if (a.dataset.spy === ids[current]) a.setAttribute("aria-current", "location");
+            else a.removeAttribute("aria-current");
+          }
+        };
+        addEventListener("scroll", () => { frame ||= requestAnimationFrame(mark); }, { passive: true });
+        addEventListener("resize", mark);
+        mark();
+      }
+      // A link in the menu goes somewhere, so the menu gets out of the way.
+      const menu = document.getElementById("site-menu");
+      menu?.querySelectorAll("a").forEach((a) => a.addEventListener("click", () => menu.hidePopover()));
+    </script>
+    <main id="main"><slot /></main>
+    <footer class="footer">
+      <div class="rail footer-grid">
+        <div class="footer-brand">
+          <a href="/" class="brand" aria-label={`${title} home`}><BrandMark /></a>
+          <p>{tagline} GitHub pull requests, CI and deploys for Discord, Slack and Telegram. Free software under the GPL.</p>
+          <ThemeSwitch />
+        </div>
+        {footerSections.map(({ label, pages }) => (
+          <nav class="footer-col" aria-label={`${label} documentation`}>
+            <p class="footer-heading">{label}</p>
+            <ul role="list">
+              {pages.map(({ slug, label: pageLabel }: { slug: string; label: string }) => <li><a href={`/${slug}/`}>{pageLabel}</a></li>)}
+            </ul>
+          </nav>
+        ))}
+      </div>
+      <div class="rail footer-base">
+        <span>© {new Date().getFullYear()} {title} contributors · GPL-3.0-or-later</span>
+        <nav class="footer-policy" aria-label="Policies and support">
+          <a href="/privacy/">Privacy</a>
+          <a href="/terms/">Terms</a>
+          <a href="mailto:support@gitnotify.app">support@gitnotify.app</a>
+        </nav>
+        <a href={repo} class="footer-source"><Icon name="github" size="1.1em" />Source on GitHub</a>
+      </div>
+    </footer>
+  </body>
+</html>

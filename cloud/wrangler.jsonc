@@ -1,0 +1,82 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // The template for running GitNotify on your own Cloudflare account (Deploy to Cloudflare, or wrangler deploy).
+  // No account, domain or resource ids: wrangler creates the D1 database on the first deploy. Fill in the vars
+  // below for your own GitHub App and chat apps, and set the secrets from cloud/src/secrets.d.ts.
+  "name": "gitnotify",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-09-21",
+  // Your public address is <name>.<subdomain>.workers.dev unless you add a custom domain under "routes".
+  "workers_dev": true,
+  "observability": { "enabled": true, "logs": { "invocation_logs": true } },
+  "upload_source_maps": true,
+
+  // Built-in email: GitNotify sends digests itself, but only for the servers in EMAIL_GUILDS. Everyone else brings
+  // their own relay (relay/), so whoever runs GitNotify never pays for other teams' mail.
+  "send_email": [{ "name": "EMAIL" }],
+
+  "vars": {
+    // Built-in email: the sender (a domain onboarded to Cloudflare Email Service) and the Discord servers allowed to
+    // use it, comma separated. Leave both empty to use relays only. Addresses are the EMAIL_RECIPIENTS secret.
+    "EMAIL_FROM": "",
+    "EMAIL_GUILDS": "",
+    // Where this Worker answers, without a trailing slash: OAuth callbacks and links sent into chat point here.
+    "PUBLIC_URL": "",
+    // Your GitHub App (not secret): its OAuth client id and public slug, for connecting repositories.
+    "GITHUB_APP_CLIENT_ID": "",
+    "GITHUB_APP_SLUG": "",
+    // Your Discord application (not secret): commands are registered under it, and interactions are checked
+    // against its public key (Developer Portal → General Information).
+    "DISCORD_APPLICATION_ID": "",
+    "DISCORD_PUBLIC_KEY": "",
+    // "1" once the Interactions Endpoint URL points at this Worker: until then Discord would refuse interactive
+    // buttons on webhook messages, so none are sent.
+    "DISCORD_INTERACTIVE": "",
+    // Your Slack app's OAuth client id (not secret). Empty: /slack/install answers "not configured".
+    "SLACK_CLIENT_ID": "",
+    // Your Telegram bot's username (not secret): commands addressed to another bot (/help@otherbot) are ignored.
+    "TELEGRAM_BOT_USERNAME": ""
+  },
+
+  // Delivery ids (de-duplication), the DM "sent" ledger, and the live cards' state (what each card shows).
+  "d1_databases": [{ "binding": "DB", "database_name": "gitnotify", "migrations_dir": "./migrations" }],
+
+  // Card facts (what changed, already escaped) and rendered DMs; never the GitHub payload.
+  // After max_retries the message moves to the dead-letter queue, which has no consumer: it is kept for inspection.
+  "queues": {
+    "producers": [{ "binding": "NOTIFY", "queue": "gitnotify" }],
+    "consumers": [
+      {
+        "queue": "gitnotify",
+        "max_batch_size": 10,
+        "max_batch_timeout": 3,
+        // Parallel consumers are safe: entity saves are compare-and-swap, and each server's GuildDO serialises its edits.
+        "max_concurrency": 10,
+        "max_retries": 8,
+        "dead_letter_queue": "gitnotify-dlq"
+      }
+    ]
+  },
+
+  // One Durable Object per Discord server, Slack workspace and Telegram group: each serialises and paces its own
+  // card posts and edits, so a 429 in one never holds up another.
+  "durable_objects": {
+    "bindings": [
+      { "name": "GUILD_DO", "class_name": "GuildDO" },
+      { "name": "SLACK_WORKSPACE_DO", "class_name": "SlackWorkspaceDO" },
+      { "name": "TELEGRAM_GROUP_DO", "class_name": "TelegramGroupDO" }
+    ]
+  },
+  "migrations": [
+    { "tag": "v1", "new_sqlite_classes": ["GuildDO"] },
+    { "tag": "v2", "new_sqlite_classes": ["SlackWorkspaceDO"] },
+    { "tag": "v3", "new_sqlite_classes": ["TelegramGroupDO"] }
+  ],
+
+  // Limits /setup, /github connect and /link per server and person (a friendly reply when exceeded).
+  "ratelimits": [{ "name": "RL_COMMANDS", "namespace_id": "3001", "simple": { "limit": 5, "period": 60 } }],
+
+  // Daily: forget delivery ids after 7 days (GitHub only redelivers within 3) and cards after 30 days untouched.
+  // Every 15 minutes: due digests.
+  "triggers": { "crons": ["17 3 * * *", "*/15 * * * *"] }
+}

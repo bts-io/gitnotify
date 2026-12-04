@@ -1,0 +1,52 @@
+{
+  "name": "telegram/intent-approved",
+  "kind": "render.intent",
+  "description": "An approval sent to the author.",
+  "input": {
+    "platform": "telegram",
+    "intent": {
+      "kind": "review_result",
+      "key": "d2:result:h1n054ur",
+      "to": {
+        "login": "h1n054ur"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "state": "approved",
+      "reviewer": "Arsh1a",
+      "reviewUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-9"
+    }
+  },
+  "output": {
+    "text": "<b>✅ Approved: #12</b>\n<b>Add the billing page</b>\nby Arsh1a\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "Open PR",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+          }
+        ]
+      ]
+    }
+  }
+}

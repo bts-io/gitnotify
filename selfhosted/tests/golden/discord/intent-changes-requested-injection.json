@@ -1,0 +1,84 @@
+{
+  "name": "discord/intent-changes-requested-injection",
+  "kind": "render.intent",
+  "description": "Changes requested with a hostile review line: every platform escapes it.",
+  "input": {
+    "platform": "discord",
+    "intent": {
+      "kind": "review_result",
+      "key": "d3:result:h1n054ur",
+      "to": {
+        "login": "h1n054ur"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/`evil`<b>",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "state": "changes_requested",
+      "reviewer": "mark",
+      "said": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+      "reviewUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-10"
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 8330525,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 🔴 Changes requested: #12\n**\\*\\*bold\\*\\* \\@everyone \\<\\@123\\> \\<!channel\\> \\<script\\>alert\\(1\\)\\</script\\> & \\[x\\]\\(https\\://evil\\) \\`tick\\` \\@h1n054ur**\nby mark\n> \\*\\*bold\\*\\* \\@everyone \\<\\@123\\> \\<!channel\\> \\<script\\>alert\\(1\\)\\</script\\> & \\[x\\]\\(https\\://evil\\) \\`tick\\` \\@h1n054ur"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open review",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-10"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

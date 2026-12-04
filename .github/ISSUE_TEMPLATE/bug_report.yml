@@ -1,0 +1,64 @@
+name: Bug report
+description: Report something that is broken in GitNotify.
+body:
+  - type: checkboxes
+    id: checked-issues-and-docs
+    attributes:
+      label: Before reporting
+      options:
+        - label: I searched the [existing issues](https://github.com/bts-io/gitnotify/issues) and read the [docs](https://gitnotify.app/docs/).
+          required: true
+  - type: dropdown
+    id: deployment
+    attributes:
+      label: How do you run GitNotify?
+      options:
+        - Hosted
+        - Your own Cloudflare account
+        - Self-hosted
+    validations:
+      required: true
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platforms are affected?
+      multiple: true
+      options:
+        - Discord
+        - Slack
+        - Telegram
+        - Email digest
+        - GitHub App
+        - Other or unsure
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Self-hosted version or commit
+      description: If you run the self-hosted server, enter the release version or commit SHA.
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: List the steps that led to the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Relevant logs
+      description: Remove tokens, secrets and private repository names before pasting logs. This issue is public.
+      render: text

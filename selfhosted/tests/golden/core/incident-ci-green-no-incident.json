@@ -1,0 +1,58 @@
+{
+  "name": "core/incident-ci-green-no-incident",
+  "kind": "core.incident",
+  "description": "A green run with nothing broken does nothing.",
+  "input": {
+    "now": 1790251200000,
+    "runKey": "run:1234567890:603:1",
+    "state": {
+      "kind": "run",
+      "runId": 603,
+      "attempt": 1,
+      "jobs": {
+        "6030": {
+          "id": 6030,
+          "name": "Unit tests",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/6030",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1-603",
+        "d-run-2-603"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 59,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      }
+    },
+    "incidents": [],
+    "merges": []
+  },
+  "output": {
+    "outcome": {
+      "facts": [],
+      "intents": []
+    },
+    "incidents": []
+  }
+}

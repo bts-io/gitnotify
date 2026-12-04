@@ -1,0 +1,235 @@
+{
+  "name": "core/incident-deploy-via-ci-failure-by-pr",
+  "kind": "core.incident",
+  "description": "A deploy started by CI fails: the merge is found by the PR its title names, not by the reported commit.",
+  "input": {
+    "now": 1790251200000,
+    "runKey": "run:1234567890:555:1",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Deploy the web app",
+          "status": "completed",
+          "conclusion": "failure",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "failedStep": "fly deploy",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "failure",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commitKnown": false,
+        "pr": 43,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    },
+    "incidents": [],
+    "merges": [
+      {
+        "sha": "dddddddddddddddddddddddddddddddddddddddd",
+        "repo_id": 1234567890,
+        "pr": 43,
+        "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/43",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "merged_at": 1790243400000
+      }
+    ]
+  },
+  "output": {
+    "outcome": {
+      "view": {
+        "id": 1,
+        "kind": "deploy",
+        "scope": "production",
+        "status": "open",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 43,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/43",
+        "failures": 1,
+        "firstFailure": 57
+      },
+      "facts": [
+        {
+          "entity": "pr:1234567890:43",
+          "repoId": 1234567890,
+          "fact": {
+            "kind": "pr",
+            "id": "incident:1234567890:deploy:production:run:1234567890:555:1:pr",
+            "at": 1790251200000,
+            "pr": {
+              "repo": "Northwind-Co-Software/shipyard",
+              "repoId": 1234567890,
+              "number": 43,
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/43"
+            },
+            "event": {
+              "type": "incident_opened",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy to production",
+              "run": 57,
+              "owner": "Arsh1a"
+            },
+            "onlyIfExists": true
+          }
+        }
+      ],
+      "intents": [
+        {
+          "kind": "incident_opened",
+          "key": "incident:1234567890:deploy:production:run:1234567890:555:1:owner",
+          "to": {
+            "login": "Arsh1a"
+          },
+          "repo": {
+            "id": 1234567890,
+            "fullName": "Northwind-Co-Software/shipyard"
+          },
+          "role": "owner",
+          "incident": {
+            "id": 1,
+            "kind": "deploy",
+            "scope": "production",
+            "label": "Deploy to production",
+            "owner": "Arsh1a",
+            "merger": "Arsh1a",
+            "author": "h1n054ur",
+            "pr": 43,
+            "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/43",
+            "failures": 1,
+            "firstNumber": 57,
+            "openedAt": 1790251200000
+          },
+          "run": {
+            "repo": "Northwind-Co-Software/shipyard",
+            "repoId": 1234567890,
+            "kind": "deploy",
+            "ignored": false,
+            "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+            "number": 57,
+            "status": "completed",
+            "conclusion": "failure",
+            "sha": "abcdef1234567890abcdef1234567890abcdef12",
+            "commitKnown": false,
+            "pr": 43,
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+            "actor": "Arsh1a",
+            "startedAt": 1790244000000,
+            "updatedAt": 1790244192000,
+            "site": "https://shipyard-web.fly.dev",
+            "scope": "production"
+          },
+          "failedJobs": [
+            {
+              "name": "Deploy the web app",
+              "step": "fly deploy"
+            }
+          ]
+        },
+        {
+          "kind": "incident_opened",
+          "key": "incident:1234567890:deploy:production:run:1234567890:555:1:author",
+          "to": {
+            "login": "h1n054ur"
+          },
+          "repo": {
+            "id": 1234567890,
+            "fullName": "Northwind-Co-Software/shipyard"
+          },
+          "role": "author",
+          "incident": {
+            "id": 1,
+            "kind": "deploy",
+            "scope": "production",
+            "label": "Deploy to production",
+            "owner": "Arsh1a",
+            "merger": "Arsh1a",
+            "author": "h1n054ur",
+            "pr": 43,
+            "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/43",
+            "failures": 1,
+            "firstNumber": 57,
+            "openedAt": 1790251200000
+          },
+          "run": {
+            "repo": "Northwind-Co-Software/shipyard",
+            "repoId": 1234567890,
+            "kind": "deploy",
+            "ignored": false,
+            "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+            "number": 57,
+            "status": "completed",
+            "conclusion": "failure",
+            "sha": "abcdef1234567890abcdef1234567890abcdef12",
+            "commitKnown": false,
+            "pr": 43,
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+            "actor": "Arsh1a",
+            "startedAt": 1790244000000,
+            "updatedAt": 1790244192000,
+            "site": "https://shipyard-web.fly.dev",
+            "scope": "production"
+          },
+          "failedJobs": [
+            {
+              "name": "Deploy the web app",
+              "step": "fly deploy"
+            }
+          ]
+        }
+      ]
+    },
+    "incidents": [
+      {
+        "id": 1,
+        "key": "1234567890:deploy:production",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "deploy",
+        "scope": "production",
+        "label": "Deploy to production",
+        "status": "open",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 43,
+        "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/43",
+        "first_run": "run:1234567890:555:1",
+        "first_number": 57,
+        "last_run": "run:1234567890:555:1",
+        "failures": 1,
+        "opened_at": 1790251200000,
+        "resolved_run": null,
+        "resolved_number": null,
+        "resolved_at": null,
+        "updated_at": 1790251200000
+      }
+    ]
+  }
+}

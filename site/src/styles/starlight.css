@@ -1,0 +1,101 @@
+/* Street Bird for Starlight: cream and aubergine ink, Manrope headings, violet as the accent (acid lime on dark). */
+:root {
+  color-scheme: dark;
+  --sl-font: var(--font-gitnotify-sans);
+  --sl-font-mono: var(--font-gitnotify-mono);
+  --sl-nav-pad-y: 0.6rem;
+  --sl-nav-height: 4rem;
+  --sl-content-width: 46rem;
+  --sl-sidebar-width: 17.5rem;
+  --sl-color-white: light-dark(#2a0b33, #f6f0f7);
+  --sl-color-black: light-dark(#fbf6f0, #140a19);
+  --sl-color-gray-1: light-dark(#3a1f42, #eae2ec);
+  --sl-color-gray-2: light-dark(#4e3a54, #cec2d2);
+  --sl-color-gray-3: light-dark(#6c5b70, #ada0b2);
+  --sl-color-gray-4: light-dark(#94849a, #7f6f86);
+  --sl-color-gray-5: light-dark(#d8c8cc, #43314b);
+  --sl-color-gray-6: light-dark(#f4ece6, #22152a);
+  --sl-color-gray-7: light-dark(#fefbf8, #1c1022);
+  --sl-color-accent-high: light-dark(#4a14b8, #e6ffb0);
+  --sl-color-accent: light-dark(#7a35f5, #c6ff3c);
+  --sl-color-accent-low: light-dark(#efe6fe, #29301a);
+  /* The brand sheet's lavender pill, for the current page and callout titles. */
+  --gitnotify-pill: light-dark(#ece0fa, #2e1a40);
+  --gitnotify-pill-text: light-dark(#3c0455, #e6d7fb);
+  --sl-color-text-accent: light-dark(#7a35f5, #c6ff3c);
+  --sl-color-text-invert: light-dark(#ffffff, #2a0536);
+  --sl-color-bg-accent: light-dark(#7a35f5, #c6ff3c);
+  --sl-color-hairline: light-dark(#ebe0dc, #2e1f35);
+  --sl-color-hairline-light: light-dark(#f2eae5, #25182b);
+  --sl-color-bg-nav: light-dark(rgb(251 246 240 / 0.88), rgb(20 10 25 / 0.88));
+  --sl-color-bg-sidebar: var(--sl-color-black);
+}
+
+:root[data-theme="light"] { color-scheme: light; }
+
+header.header { border-bottom: 1px solid var(--sl-color-hairline); backdrop-filter: saturate(1.3) blur(14px); }
+/* The bird sits on the header's bottom line (see BrandMark). Starlight clips the title so long titles cannot cover the
+   search; this one is a fixed lockup that fits, and the clip would cut the bird off above the line. */
+header.header .title-wrapper { overflow: visible; }
+header.header .lockup { --perch-drop: calc((var(--sl-nav-height) - 2rem - 1px) / 2); }
+site-search button[data-open-modal] { border-radius: 999px; }
+header.header a[rel="me"] { color: var(--sl-color-gray-3); }
+header.header a[rel="me"]:hover { color: var(--sl-color-white); }
+.sidebar-content .top-level > li + li { margin-top: 0.4rem; }
+.sidebar-content .group-label .large { font-size: 0.875rem; font-weight: 800; color: var(--sl-color-white); }
+.sidebar-content a { border-radius: 999px; padding-inline: 0.85rem; }
+/* The current page is a lavender pill, as labels are on the brand sheet. */
+.sidebar-content a[aria-current="page"],
+.sidebar-content a[aria-current="page"]:hover,
+.sidebar-content a[aria-current="page"]:focus {
+  background: var(--gitnotify-pill);
+  color: var(--gitnotify-pill-text);
+  font-weight: 700;
+}
+.sidebar-content a:not([aria-current="page"]):hover { color: var(--sl-color-white); }
+.right-sidebar-panel h2 { font-size: 0.875rem; font-weight: 800; color: var(--sl-color-white); }
+.right-sidebar-panel a[aria-current="true"] { color: var(--sl-color-text-accent); font-weight: 700; }
+
+#_top {
+  font-size: clamp(2.2rem, 4.4vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+  text-wrap: balance;
+}
+.sl-markdown-content :is(h2, h3) { font-weight: 800; letter-spacing: -0.025em; }
+.sl-markdown-content h2 { padding-top: 0.25rem; }
+.sl-markdown-content a { color: var(--sl-color-text-accent); text-underline-offset: 0.2em; text-decoration-thickness: 1px; }
+.sl-markdown-content a:hover { text-decoration-thickness: 2px; }
+.sl-markdown-content code:not(pre code) { padding: 0.1em 0.38em; border-radius: 6px; font-size: 0.875em; }
+.sl-markdown-content table { font-size: 0.875rem; }
+.sl-markdown-content table:focus-visible { outline-offset: -2px; }
+.sl-markdown-content td { min-width: 5.75rem; }
+.sl-markdown-content td:first-child { min-width: 9.5rem; }
+.sl-markdown-content th { background: var(--sl-color-gray-6); font-weight: 700; }
+.sl-markdown-content td code { overflow-wrap: anywhere; }
+.sl-markdown-content .expressive-code { --ec-brdRad: 14px; }
+.sl-markdown-content hr { border-color: var(--sl-color-hairline); }
+/* Callouts are flat rounded panels with a pill title, no thick side border. Each keeps its own semantic colour. */
+.starlight-aside {
+  border: 0; border-radius: 16px; padding: 1rem 1.15rem;
+  background: color-mix(in srgb, var(--sl-color-asides-text-accent) 10%, var(--sl-color-black));
+}
+.starlight-aside--note { background: var(--gitnotify-pill); }
+.starlight-aside__title {
+  display: inline-flex; align-items: center; gap: 0.4rem; padding: 0.2rem 0.7rem; border-radius: 999px;
+  background: color-mix(in srgb, var(--sl-color-asides-text-accent) 16%, transparent); font-size: 0.875rem; font-weight: 800;
+}
+.starlight-aside--note .starlight-aside__title { background: var(--sl-color-black); color: var(--gitnotify-pill-text); }
+
+/* Starlight's mobile menu is scripted. Without scripting, keep the sidebar readable in the page flow. */
+@media (scripting: none) {
+  :root { color-scheme: light dark; }
+  site-search, starlight-menu-button, starlight-theme-select { display: none; }
+  @media (width < 50rem) {
+    nav.sidebar { margin-top: calc(var(--sl-nav-height) + var(--sl-mobile-toc-height)); }
+    .sidebar-pane { position: static; visibility: visible; border-bottom: 1px solid var(--sl-color-hairline); }
+    .sidebar-content { height: auto; }
+    .page:has(nav.sidebar) .main-frame { padding-top: 0; }
+  }
+}

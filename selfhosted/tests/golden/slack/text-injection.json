@@ -1,0 +1,11 @@
+{
+  "name": "slack/text-injection",
+  "kind": "render.text",
+  "description": "Mentions, markup and HTML from GitHub.",
+  "input": {
+    "platform": "slack",
+    "fn": "text",
+    "text": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur"
+  },
+  "output": "**bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur"
+}

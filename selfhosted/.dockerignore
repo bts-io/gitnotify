@@ -1,0 +1,12 @@
+target
+.env
+.env.*
+*.db*
+config
+tests
+scripts
+.git
+.github
+.gitignore
+*.md
+docker-compose.yml

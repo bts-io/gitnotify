@@ -1,0 +1,243 @@
+---
+// One pull request, from opened to merged, as GitNotify shows it. Each GitHub event travels from its source into the one
+// card, which is edited in place; when someone has to act, a notification travels on to that person.
+// The server renders the last step, so the card is complete without JavaScript; the script replays the steps.
+type Step = {
+  source: "pr" | "review" | "push" | "merge";
+  status: "open" | "waiting" | "changes" | "approved" | "merged";
+  label: string;
+  time: string;
+  event: string;
+  stats: { adds: number; dels: number; files: number; commits: number };
+  reviewer: { state: "none" | "requested" | "changes" | "approved"; text: string };
+  notify: "jonas" | "maya" | null;
+  note: string | null;
+};
+
+const steps: Step[] = [
+  { source: "pr", status: "open", label: "Open", time: "10:02", event: "maya opened the pull request", stats: { adds: 84, dels: 12, files: 6, commits: 3 }, reviewer: { state: "none", text: "none yet" }, notify: null, note: null },
+  { source: "review", status: "waiting", label: "Waiting for review", time: "10:04", event: "Review requested from jonas", stats: { adds: 84, dels: 12, files: 6, commits: 3 }, reviewer: { state: "requested", text: "jonas · requested" }, notify: "jonas", note: "Review requested on #142" },
+  { source: "review", status: "changes", label: "Changes requested", time: "11:40", event: "jonas requested changes", stats: { adds: 84, dels: 12, files: 6, commits: 3 }, reviewer: { state: "changes", text: "jonas · changes requested" }, notify: "maya", note: "Changes requested on #142" },
+  { source: "push", status: "changes", label: "Changes requested", time: "12:15", event: "maya pushed 1 commit", stats: { adds: 96, dels: 14, files: 7, commits: 4 }, reviewer: { state: "changes", text: "jonas · changes requested" }, notify: null, note: null },
+  { source: "review", status: "approved", label: "Approved", time: "13:20", event: "jonas approved", stats: { adds: 96, dels: 14, files: 7, commits: 4 }, reviewer: { state: "approved", text: "jonas · approved" }, notify: "maya", note: "jonas approved #142" },
+  { source: "merge", status: "merged", label: "Merged", time: "13:31", event: "maya merged into main", stats: { adds: 96, dels: 14, files: 7, commits: 4 }, reviewer: { state: "approved", text: "jonas · approved" }, notify: null, note: null },
+];
+const sources = [
+  { key: "pr", label: "Pull request" },
+  { key: "review", label: "Review" },
+  { key: "push", label: "Push" },
+  { key: "merge", label: "Merge" },
+];
+const last = steps[steps.length - 1];
+const silent = "Silent edit · nobody pinged";
+---
+
+<figure class="stage" data-demo data-steps={JSON.stringify(steps)} data-silent={silent}>
+  <canvas class="stage-lanes" aria-hidden="true" data-lanes></canvas>
+
+  <div class="stage-col stage-sources">
+    <p class="stage-label">From GitHub</p>
+    <ul role="list" class="chips">
+      {sources.map(({ key, label }) => (
+        <li class="chip" data-source={key}><span class="chip-dot" aria-hidden="true"></span>{label}</li>
+      ))}
+    </ul>
+  </div>
+
+  <div class="stage-card">
+    <div class="window" data-target>
+      <div class="window-bar">
+        <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="window-channel"><span aria-hidden="true">#</span> gn-web-activity</span>
+        <span class="window-lock">
+          <svg viewBox="0 0 24 24" width="12" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><rect x="5" y="11" width="14" height="9" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></svg>
+          Private
+        </span>
+      </div>
+      <div class="window-body">
+        <div class="post">
+          <img class="post-avatar" src="/logo-mark.png" alt="" width="40" height="40" />
+          <div class="post-main">
+            <p class="post-head">
+              <b>GitNotify</b><span class="app-tag">App</span><span class="post-time">10:02</span>
+              <span class="post-edited" data-edited>edited <span data-edits>{steps.length - 1}</span>×</span>
+            </p>
+            <article class="gn-card" data-card data-status={last.status} aria-label="Example pull request card">
+              <header class="gn-card-head">
+                <span class="status-pill"><i aria-hidden="true"></i><span data-label>{last.label}</span></span>
+                <span class="gn-card-repo">acme/web</span>
+              </header>
+              <p class="gn-card-title">#142 Retry webhook deliveries with backoff</p>
+              <p class="gn-card-meta">
+                <span>maya</span>
+                <code>main ← fix/retry</code>
+                <span><span class="add">+<span data-k="adds">{last.stats.adds}</span></span> <span class="del">−<span data-k="dels">{last.stats.dels}</span></span></span>
+                <span><span data-k="files">{last.stats.files}</span> files · <span data-k="commits">{last.stats.commits}</span> commits</span>
+              </p>
+              <p class="gn-card-reviewers">Reviewers <span class="rev" data-reviewer data-state={last.reviewer.state}>{last.reviewer.text}</span></p>
+              <ol class="gn-card-events" role="list">
+                {steps.map((step, index) => (
+                  <li data-step={index}><time>{step.time}</time><span>{step.event}</span></li>
+                ))}
+              </ol>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="stage-col stage-notes">
+    <p class="stage-label">Notification</p>
+    <p class="toast" data-toast data-loud={last.notify ? "" : undefined} aria-live="polite">
+      <span class="bell" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0" /></svg></span>
+      <span class="toast-text">
+        <b data-toast-who>{last.notify ? `@${last.notify}` : "Nobody"}</b>
+        <span data-toast-what>{last.note ?? silent}</span>
+      </span>
+    </p>
+    <button class="demo-toggle" type="button" data-toggle hidden>Pause</button>
+  </div>
+
+  <figcaption class="visually-hidden">An example: six GitHub events edit one card; only the person who has to act is notified.</figcaption>
+</figure>
+
+<script>
+  import { StreamField } from "../scripts/stream-field";
+
+  type Step = {
+    source: string;
+    status: string;
+    label: string;
+    stats: Record<string, number>;
+    reviewer: { state: string; text: string };
+    notify: string | null;
+    note: string | null;
+  };
+  const tone: Record<string, string> = { open: "--accent", waiting: "--st-wait", changes: "--st-changes", approved: "--st-ok", merged: "--st-merged" };
+
+  for (const root of document.querySelectorAll<HTMLElement>("[data-demo]")) {
+    const steps: Step[] = JSON.parse(root.dataset.steps ?? "[]");
+    const silent = root.dataset.silent ?? "";
+    const $ = <T extends Element>(selector: string) => root.querySelector<T>(selector)!;
+    const card = $<HTMLElement>("[data-card]");
+    const label = $<HTMLElement>("[data-label]");
+    const reviewer = $<HTMLElement>("[data-reviewer]");
+    const edited = $<HTMLElement>("[data-edited]");
+    const edits = $<HTMLElement>("[data-edits]");
+    const toast = $<HTMLElement>("[data-toast]");
+    const toastWho = $<HTMLElement>("[data-toast-who]");
+    const toastWhat = $<HTMLElement>("[data-toast-what]");
+    const toggle = $<HTMLButtonElement>("[data-toggle]");
+    const target = $<HTMLElement>("[data-target]");
+    const events = Array.from(root.querySelectorAll<HTMLElement>("[data-step]"));
+    const sources = Array.from(root.querySelectorAll<HTMLElement>("[data-source]"));
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const probe = document.createElement("span");
+    probe.hidden = true;
+    root.append(probe);
+    const colour = (name: string) => { probe.style.color = `var(${name})`; return getComputedStyle(probe).color; };
+
+    // Lanes: one from each source into the card, then one from the card to the notification.
+    const lanes = StreamField.create($<HTMLCanvasElement>("[data-lanes]"));
+    if (lanes) {
+      root.dataset.lanes = "on";
+      lanes.setGeometry(() => {
+        const box = target.getBoundingClientRect();
+        const vertical = sources[0].getBoundingClientRect().bottom <= box.top + 1;
+        const n = sources.length;
+        const into = sources.map((source, i) => ({ from: source.getBoundingClientRect(), to: box, vertical, spread: (i - (n - 1) / 2) * (vertical ? 22 : 10) }));
+        const from = vertical ? new DOMRect(box.left + box.width / 2, box.bottom - 1, 0, 1) : new DOMRect(box.right - 1, box.top + box.height / 2, 1, 0);
+        return [...into, { from, to: toast.getBoundingClientRect(), vertical, spread: 0 }];
+      });
+      new ResizeObserver(() => lanes.layout()).observe(root);
+      document.fonts?.ready.then(() => lanes.layout());
+    }
+
+    let index = steps.length - 1;
+    let run = 0;
+    let playing = false;
+    let visible = false;
+    let timer = 0;
+
+    function flash(element: HTMLElement, name: string) {
+      element.classList.remove(name);
+      void element.offsetWidth;
+      element.classList.add(name);
+    }
+
+    function show(next: number) {
+      index = next;
+      const step = steps[index];
+      card.dataset.status = step.status;
+      label.textContent = step.label;
+      for (const [key, value] of Object.entries(step.stats)) $<HTMLElement>(`[data-k="${key}"]`).textContent = String(value);
+      reviewer.dataset.state = step.reviewer.state;
+      reviewer.textContent = step.reviewer.text;
+      events.forEach((event, at) => {
+        // Pending rows keep their space, so the card (and the page) never changes height.
+        event.toggleAttribute("data-pending", at > index);
+        event.toggleAttribute("data-new", at === index && index > 0);
+      });
+      edited.hidden = index === 0;
+      edits.textContent = String(index);
+      flash(card, "is-flash");
+      for (const source of sources) source.toggleAttribute("data-active", source.dataset.source === step.source);
+      toast.removeAttribute("data-loud");
+      toastWho.textContent = step.notify ? `@${step.notify}` : "Nobody";
+      toastWhat.textContent = step.notify ? "…" : silent;
+    }
+
+    function notify(step: Step) {
+      if (!step.notify) return;
+      toastWhat.textContent = step.note ?? "";
+      toast.toggleAttribute("data-loud", true);
+      flash(toast, "is-ringing");
+    }
+
+    // One step: the event travels into the card, the card changes, then any notification travels to its person.
+    async function play(next: number) {
+      const mine = ++run;
+      const step = steps[next];
+      const lane = sources.findIndex((source) => source.dataset.source === step.source);
+      for (const source of sources) source.toggleAttribute("data-sending", source.dataset.source === step.source);
+      if (lanes) await lanes.send(lane, colour(tone[step.status]));
+      if (mine !== run) return;
+      for (const source of sources) source.removeAttribute("data-sending");
+      show(next);
+      if (step.notify && lanes) {
+        await new Promise((r) => setTimeout(r, 180));
+        if (mine !== run) return;
+        await lanes.send(sources.length, colour("--accent"), 800);
+        if (mine !== run) return;
+      }
+      notify(step);
+    }
+
+    function tick() {
+      const next = index === steps.length - 1 ? 0 : index + 1;
+      void play(next).then(() => {
+        if (playing && visible) timer = window.setTimeout(tick, next === steps.length - 1 ? 4200 : 1900);
+      });
+    }
+
+    function schedule() {
+      window.clearTimeout(timer);
+      if (playing && visible) timer = window.setTimeout(tick, 900);
+      else run++;
+    }
+
+    toggle.hidden = false;
+    toggle.addEventListener("click", () => {
+      playing = !playing;
+      toggle.textContent = playing ? "Pause" : "Play";
+      schedule();
+    });
+    playing = !reduced;
+    toggle.textContent = playing ? "Pause" : "Play";
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      schedule();
+    }, { threshold: 0.35 }).observe(root);
+  }
+</script>

@@ -1,0 +1,172 @@
+{
+  "name": "discord/run-ci-incident-interactive",
+  "kind": "render.run",
+  "description": "Failed CI with an open incident and ownership buttons (at most five).",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9101": {
+          "id": 9101,
+          "name": "Lint",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244005000,
+          "completedAt": 1790244040000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9101",
+          "seen": 1790244040000
+        },
+        "9102": {
+          "id": 9102,
+          "name": "Unit tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "failedStep": "Run vitest",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9102",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2",
+        "d-run-3"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      },
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "status": "open",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstFailure": 57
+      }
+    },
+    "options": {
+      "interactive": true,
+      "people": [
+        "Arsh1a",
+        "h1n054ur",
+        "mark",
+        "dana",
+        "eve",
+        "frank"
+      ]
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 8330525,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 🔴 CI on `main`\n**Add the billing page**\n**failure** · run #57 · by Arsh1a · started <t:1790244000:R> · took 3m 12s\n🔧 **owner: Arsh1a** · from #12 by h1n054ur, merged by Arsh1a · still failing (2 failed runs)\n`abcdef1` Add the billing page"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "✅ **Lint** · 35s\n❌ **Unit tests** · 48s · failed at “Run vitest”"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 1,
+                "label": "🔧 I'll take it",
+                "custom_id": "own:take:7"
+              },
+              {
+                "type": 2,
+                "style": 2,
+                "label": "↩️ Hand back to h1n054ur",
+                "custom_id": "own:give:h1n054ur:7"
+              },
+              {
+                "type": 2,
+                "style": 2,
+                "label": "👉 Hand to mark",
+                "custom_id": "own:give:mark:7"
+              },
+              {
+                "type": 2,
+                "style": 2,
+                "label": "👉 Hand to dana",
+                "custom_id": "own:give:dana:7"
+              },
+              {
+                "type": 2,
+                "style": 2,
+                "label": "👉 Hand to eve",
+                "custom_id": "own:give:eve:7"
+              }
+            ]
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "View run",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Commit",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "name": "discord/pr-injection",
+  "kind": "render.pr",
+  "description": "A hostile title and branch: escaped for each platform.",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/`evil`<b>",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 9741240,
+        "components": [
+          {
+            "type": 10,
+            "content": "### ⚪ #12 \\*\\*bold\\*\\* \\@everyone \\<\\@123\\> \\<!channel\\> \\<script\\>alert\\(1\\)\\</script\\> & \\[x\\]\\(https\\://evil\\) \\`tick\\` \\@h1n054ur\n**open**\nh1n054ur · `main` ← `feat/evil<b>` · +120 −8 · 5 files · 3 commits"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "<t:1790244000:R> opened by h1n054ur"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Review changes",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12/files"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

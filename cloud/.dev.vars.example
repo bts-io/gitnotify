@@ -1,0 +1,10 @@
+# Copy to .dev.vars for local development. In production these are Worker secrets
+# (`bunx wrangler secret put NAME`). Never commit real values.
+# The GitHub App's webhook secret.
+GITHUB_WEBHOOK_SECRET=
+# The Discord bot's token (DMs; the bot never connects to the gateway).
+DISCORD_BOT_TOKEN=
+# Encrypts per-server secrets (webhook URLs) at rest: "v1:<base64 of 32 random bytes>" (openssl rand -base64 32).
+GITNOTIFY_MASTER_KEY=
+# Bearer token for /admin/* operator tooling.
+ADMIN_TOKEN=

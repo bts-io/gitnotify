@@ -1,0 +1,506 @@
+{
+  "name": "core/apply-pr-timeline-overflow",
+  "kind": "core.apply",
+  "description": "Thirteen events: the timeline keeps ten and counts the rest as earlier.",
+  "input": {
+    "entity": "pr",
+    "state": null,
+    "facts": [
+      {
+        "kind": "pr",
+        "id": "d-pr-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "at": 1790244000000,
+        "event": {
+          "type": "opened",
+          "actor": "h1n054ur",
+          "draft": false
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-0",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 4
+        },
+        "at": 1790244060000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "0000000000000000000000000000000000000000",
+          "commits": 4
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 5
+        },
+        "at": 1790244120000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "1111111111111111111111111111111111111111",
+          "commits": 5
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-2",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 6
+        },
+        "at": 1790244180000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "2222222222222222222222222222222222222222",
+          "commits": 6
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-3",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 7
+        },
+        "at": 1790244240000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "3333333333333333333333333333333333333333",
+          "commits": 7
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-4",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 8
+        },
+        "at": 1790244300000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "4444444444444444444444444444444444444444",
+          "commits": 8
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-5",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 9
+        },
+        "at": 1790244360000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "5555555555555555555555555555555555555555",
+          "commits": 9
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-6",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 10
+        },
+        "at": 1790244420000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "6666666666666666666666666666666666666666",
+          "commits": 10
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-7",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 11
+        },
+        "at": 1790244480000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "7777777777777777777777777777777777777777",
+          "commits": 11
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-8",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 12
+        },
+        "at": 1790244540000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "8888888888888888888888888888888888888888",
+          "commits": 12
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-9",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 13
+        },
+        "at": 1790244600000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "9999999999999999999999999999999999999999",
+          "commits": 13
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-10",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 14
+        },
+        "at": 1790244660000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "10101010101010101010101010101010101010101010101010101010101010101010101010101010",
+          "commits": 14
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-push-11",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 15
+        },
+        "at": 1790244720000,
+        "event": {
+          "type": "pushed",
+          "actor": "h1n054ur",
+          "sha": "11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+          "commits": 15
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 15
+      },
+      "snapshotAt": 1790244720000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-push-2",
+          "at": 1790244180000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "2222222222222222222222222222222222222222",
+            "commits": 6
+          }
+        },
+        {
+          "id": "d-push-3",
+          "at": 1790244240000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "3333333333333333333333333333333333333333",
+            "commits": 7
+          }
+        },
+        {
+          "id": "d-push-4",
+          "at": 1790244300000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "4444444444444444444444444444444444444444",
+            "commits": 8
+          }
+        },
+        {
+          "id": "d-push-5",
+          "at": 1790244360000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "5555555555555555555555555555555555555555",
+            "commits": 9
+          }
+        },
+        {
+          "id": "d-push-6",
+          "at": 1790244420000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "6666666666666666666666666666666666666666",
+            "commits": 10
+          }
+        },
+        {
+          "id": "d-push-7",
+          "at": 1790244480000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "7777777777777777777777777777777777777777",
+            "commits": 11
+          }
+        },
+        {
+          "id": "d-push-8",
+          "at": 1790244540000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "8888888888888888888888888888888888888888",
+            "commits": 12
+          }
+        },
+        {
+          "id": "d-push-9",
+          "at": 1790244600000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "9999999999999999999999999999999999999999",
+            "commits": 13
+          }
+        },
+        {
+          "id": "d-push-10",
+          "at": 1790244660000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "10101010101010101010101010101010101010101010101010101010101010101010101010101010",
+            "commits": 14
+          }
+        },
+        {
+          "id": "d-push-11",
+          "at": 1790244720000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "commits": 15
+          }
+        }
+      ],
+      "earlier": 3,
+      "applied": [
+        "d-pr-1",
+        "d-push-0",
+        "d-push-1",
+        "d-push-2",
+        "d-push-3",
+        "d-push-4",
+        "d-push-5",
+        "d-push-6",
+        "d-push-7",
+        "d-push-8",
+        "d-push-9",
+        "d-push-10",
+        "d-push-11"
+      ]
+    },
+    "phase": {
+      "phase": "open"
+    }
+  }
+}

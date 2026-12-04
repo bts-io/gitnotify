@@ -1,0 +1,82 @@
+{
+  "name": "slack/intent-approved",
+  "kind": "render.intent",
+  "description": "An approval sent to the author.",
+  "input": {
+    "platform": "slack",
+    "intent": {
+      "kind": "review_result",
+      "key": "d2:result:h1n054ur",
+      "to": {
+        "login": "h1n054ur"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "state": "approved",
+      "reviewer": "Arsh1a",
+      "reviewUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-9"
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#22c55e",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*✅ Approved: #12*\n*Add the billing page*\nby Arsh1a",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open PR",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+                "action_id": "link-0"
+              }
+            ]
+          }
+        ],
+        "fallback": "✅ Approved: #12"
+      }
+    ]
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "name": "discord/intent-incident-handed-interactive",
+  "kind": "render.intent",
+  "description": "A hand-over DM, interactive, the author's button reads Hand back.",
+  "input": {
+    "platform": "discord",
+    "intent": {
+      "kind": "incident_handed",
+      "key": "own:i1:handed",
+      "to": {
+        "login": "mark"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "by": "Arsh1a",
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "owner": "mark",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstNumber": 57,
+        "openedAt": 1790244000000
+      }
+    },
+    "options": {
+      "interactive": true,
+      "people": [
+        "Arsh1a",
+        "h1n054ur",
+        "mark"
+      ]
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 8330525,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 👉 Arsh1a handed you: CI on `main`\n2 failed runs since run #57\nfrom #12 by h1n054ur\n-# Fix it or hand it on. It closes itself on the next green run of `main`."
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 1,
+                "label": "🔧 I'll take it",
+                "custom_id": "own:take:7"
+              },
+              {
+                "type": 2,
+                "style": 2,
+                "label": "👉 Hand to Arsh1a",
+                "custom_id": "own:give:Arsh1a:7"
+              },
+              {
+                "type": 2,
+                "style": 2,
+                "label": "↩️ Hand back to h1n054ur",
+                "custom_id": "own:give:h1n054ur:7"
+              }
+            ]
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR #12",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "name": "slack/digest-team",
+  "kind": "render.digest",
+  "description": "A team digest over every PR and incident. Rendered at a slot in Australia/Sydney.",
+  "input": {
+    "platform": "slack",
+    "digest": {
+      "at": 1790251200000,
+      "since": 1790164800000,
+      "open": [
+        {
+          "id": 2,
+          "repo": "Northwind-Co-Software/shipyard",
+          "kind": "deploy",
+          "scope": "production",
+          "label": "Deploy to production",
+          "owner": "h1n054ur",
+          "failures": 1,
+          "openedAt": 1790071200000,
+          "yours": false
+        },
+        {
+          "id": 1,
+          "repo": "Northwind-Co-Software/shipyard",
+          "kind": "ci",
+          "scope": "main",
+          "owner": "Arsh1a",
+          "pr": 12,
+          "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "failures": 3,
+          "openedAt": 1790233200000,
+          "yours": false
+        }
+      ],
+      "resolved": [
+        {
+          "id": 3,
+          "repo": "Northwind-Co-Software/shipyard",
+          "kind": "ci",
+          "scope": "main",
+          "owner": "h1n054ur",
+          "failures": 1,
+          "openedAt": 1790233200000,
+          "resolvedAt": 1790244000000,
+          "resolvedNumber": 60,
+          "yours": false
+        }
+      ],
+      "reviews": [
+        {
+          "repo": "Northwind-Co-Software/shipyard",
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "people": [
+            "Arsh1a"
+          ],
+          "since": 1790240400000
+        },
+        {
+          "repo": "Northwind-Co-Software/shipyard",
+          "number": 14,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+          "author": "mark",
+          "people": [
+            "h1n054ur"
+          ],
+          "since": 1790250000000
+        }
+      ],
+      "changes": [
+        {
+          "repo": "Northwind-Co-Software/shipyard",
+          "number": 13,
+          "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+          "author": "h1n054ur",
+          "people": [
+            "mark"
+          ],
+          "since": 1790157600000
+        }
+      ]
+    },
+    "tz": "Australia/Sydney",
+    "slot": 1790251200000
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#7f1d1d",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*📬 GitNotify digest · Thursday 22:00*\n🔴 2 broken · 👀 2 waiting for review · 🔧 1 PR with changes requested · ✅ 1 fixed",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔴 Broken*\n• Deploy to production in Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run\n• CI on `main` in Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*👀 Waiting for review*\n• Northwind-Co-Software/shipyard #12 Add the billing page · by h1n054ur · waiting on Arsh1a · 3h 0m\n• Northwind-Co-Software/shipyard #14 Add the billing page · by mark · waiting on h1n054ur · 20m",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔧 Changes requested*\n• Northwind-Co-Software/shipyard #13 **bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick`… · by h1n054ur · by mark · 26h 0m",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*✅ Fixed since the last digest*\n• CI on `main` in Northwind-Co-Software/shipyard · fixed by run #60",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Australia/Sydney · `/gitnotify digest team` changes it",
+                "verbatim": true
+              }
+            ]
+          }
+        ],
+        "fallback": "📬 GitNotify digest · Thursday 22:00"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "name": "discord/run-deploy-push",
+  "kind": "render.run",
+  "description": "A pushed deploy: commit and branch shown.",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy",
+        "number": 58,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 2278750,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 🟢 Deploy\n**success** · run #58 · by Arsh1a · started <t:1790244000:R> · took 3m 12s\n`abcdef1` Add the billing page · `main`"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "✅ **Deploy** · 48s"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "View run",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Commit",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open site",
+                "url": "https://shipyard-web.fly.dev"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

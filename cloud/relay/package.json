@@ -1,0 +1,20 @@
+{
+  "name": "gitnotify-email-relay",
+  "version": "1.0.0",
+  "private": true,
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "check": "wrangler types --strict-vars=false && tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@cloudflare/vitest-plugin": "^1.2.4",
+    "@types/node": "^26.6.1",
+    "typescript": "5",
+    "vitest": "^4.1.11",
+    "wrangler": "^4.137.0"
+  }
+}

@@ -1,0 +1,18 @@
+---
+import InstallButtons from "./InstallButtons.astro";
+---
+
+<section class="section closing" aria-labelledby="closing-title">
+  <div class="rail">
+    <div class="closing-card">
+      <!-- The bot avatar from the brand sheet: the bird rising from the panel's bottom edge. -->
+      <img class="closing-bird" src="/logo.svg" alt="" width="387" height="278" loading="lazy" />
+      <div class="closing-copy">
+        <h2 id="closing-title" class="display-2">Fewer messages. <span class="accent">Fixed sooner.</span></h2>
+        <p class="lede">Free software with no paid tier. Connect your first repository in a few minutes, from the chat you already use.</p>
+        <InstallButtons id="closing-install" />
+        <p class="closing-alt">Rather run it yourself? It ships as one Rust binary with SQLite. <a href="/docs/self-hosting/">Self-hosting guide <span aria-hidden="true">→</span></a></p>
+      </div>
+    </div>
+  </div>
+</section>

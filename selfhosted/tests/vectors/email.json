@@ -1,0 +1,1093 @@
+{
+  "emails": [
+    {
+      "name": "team-four-sections",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "digest",
+        "reader": "h1n054ur",
+        "tz": "Australia/Sydney",
+        "slot": 1790251200000,
+        "digest": {
+          "at": 1790251200000,
+          "since": 1790164800000,
+          "open": [
+            {
+              "id": 2,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy to production",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790071200000,
+              "yours": false
+            },
+            {
+              "id": 1,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "Arsh1a",
+              "pr": 12,
+              "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "failures": 3,
+              "openedAt": 1790233200000,
+              "yours": false
+            }
+          ],
+          "resolved": [
+            {
+              "id": 3,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790233200000,
+              "resolvedAt": 1790244000000,
+              "resolvedNumber": 60,
+              "yours": false
+            }
+          ],
+          "reviews": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 12,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "author": "h1n054ur",
+              "people": [
+                "Arsh1a"
+              ],
+              "since": 1790240400000
+            },
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 14,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+              "author": "mark",
+              "people": [
+                "h1n054ur"
+              ],
+              "since": 1790250000000
+            }
+          ],
+          "changes": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 13,
+              "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+              "author": "h1n054ur",
+              "people": [
+                "mark"
+              ],
+              "since": 1790157600000
+            }
+          ]
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Australia/Sydney\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"open\":[{\"id\":2,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy to production\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790071200000,\"yours\":false},{\"id\":1,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"Arsh1a\",\"pr\":12,\"prUrl\":\"https://github.com/Northwind-Co-Software/shipyard/pull/12\",\"failures\":3,\"openedAt\":1790233200000,\"yours\":false}],\"resolved\":[{\"id\":3,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790233200000,\"resolvedAt\":1790244000000,\"resolvedNumber\":60,\"yours\":false}],\"reviews\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":12,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/12\",\"author\":\"h1n054ur\",\"people\":[\"Arsh1a\"],\"since\":1790240400000},{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":14,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/14\",\"author\":\"mark\",\"people\":[\"h1n054ur\"],\"since\":1790250000000}],\"changes\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":13,\"title\":\"**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/13\",\"author\":\"h1n054ur\",\"people\":[\"mark\"],\"since\":1790157600000}]}}",
+      "subject": "GitNotify: 2 broken · 2 awaiting review · 1 changes requested · 1 fixed",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Thursday 22:00</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">2 broken, 2 awaiting review, 1 changes requested, 1 fixed</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">5 things need the team.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Thursday 22:00 (Australia/Sydney)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">BROKEN</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">AWAITING REVIEW</div></div></td></tr><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">CHANGES REQUESTED</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">FIXED</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">BROKEN</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/12\" style=\"color:#F9FAFC;text-decoration:none\">CI on main</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">WAITING FOR REVIEW</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/12\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #12 by h1n054ur · waiting on Arsh1a · 3h 0m</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/14\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #14 by mark · waiting on h1n054ur · 20m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">CHANGES REQUESTED</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/13\" style=\"color:#F9FAFC;text-decoration:none\">**bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #13 by h1n054ur · changes requested by mark · 26h 0m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">FIXED SINCE THE LAST DIGEST</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · fixed by run #60</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Thursday 22:00 (Australia/Sydney)\n\nBROKEN\n- Deploy to production · Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run\n- CI on main · Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12\n\nWAITING FOR REVIEW\n- Northwind-Co-Software/shipyard #12 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/12\n- Northwind-Co-Software/shipyard #14 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/14\n\nCHANGES REQUESTED\n- Northwind-Co-Software/shipyard #13 **bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur · https://github.com/Northwind-Co-Software/shipyard/pull/13\n\nFIXED\n- CI on main in Northwind-Co-Software/shipyard\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "slack-digest",
+      "payload": {
+        "version": 1,
+        "platform": "slack",
+        "kind": "digest",
+        "reader": "h1n054ur",
+        "tz": "Australia/Sydney",
+        "slot": 1790251200000,
+        "digest": {
+          "at": 1790251200000,
+          "since": 1790164800000,
+          "open": [
+            {
+              "id": 2,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy to production",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790071200000,
+              "yours": false
+            },
+            {
+              "id": 1,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "Arsh1a",
+              "pr": 12,
+              "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "failures": 3,
+              "openedAt": 1790233200000,
+              "yours": false
+            }
+          ],
+          "resolved": [
+            {
+              "id": 3,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790233200000,
+              "resolvedAt": 1790244000000,
+              "resolvedNumber": 60,
+              "yours": false
+            }
+          ],
+          "reviews": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 12,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "author": "h1n054ur",
+              "people": [
+                "Arsh1a"
+              ],
+              "since": 1790240400000
+            },
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 14,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+              "author": "mark",
+              "people": [
+                "h1n054ur"
+              ],
+              "since": 1790250000000
+            }
+          ],
+          "changes": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 13,
+              "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+              "author": "h1n054ur",
+              "people": [
+                "mark"
+              ],
+              "since": 1790157600000
+            }
+          ]
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"slack\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Australia/Sydney\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"open\":[{\"id\":2,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy to production\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790071200000,\"yours\":false},{\"id\":1,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"Arsh1a\",\"pr\":12,\"prUrl\":\"https://github.com/Northwind-Co-Software/shipyard/pull/12\",\"failures\":3,\"openedAt\":1790233200000,\"yours\":false}],\"resolved\":[{\"id\":3,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790233200000,\"resolvedAt\":1790244000000,\"resolvedNumber\":60,\"yours\":false}],\"reviews\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":12,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/12\",\"author\":\"h1n054ur\",\"people\":[\"Arsh1a\"],\"since\":1790240400000},{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":14,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/14\",\"author\":\"mark\",\"people\":[\"h1n054ur\"],\"since\":1790250000000}],\"changes\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":13,\"title\":\"**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/13\",\"author\":\"h1n054ur\",\"people\":[\"mark\"],\"since\":1790157600000}]}}",
+      "subject": "GitNotify: 2 broken · 2 awaiting review · 1 changes requested · 1 fixed",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Thursday 22:00</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">2 broken, 2 awaiting review, 1 changes requested, 1 fixed</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">5 things need the team.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Thursday 22:00 (Australia/Sydney)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">BROKEN</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">AWAITING REVIEW</div></div></td></tr><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">CHANGES REQUESTED</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">FIXED</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">BROKEN</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/12\" style=\"color:#F9FAFC;text-decoration:none\">CI on main</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">WAITING FOR REVIEW</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/12\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #12 by h1n054ur · waiting on Arsh1a · 3h 0m</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/14\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #14 by mark · waiting on h1n054ur · 20m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">CHANGES REQUESTED</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/13\" style=\"color:#F9FAFC;text-decoration:none\">**bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #13 by h1n054ur · changes requested by mark · 26h 0m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">FIXED SINCE THE LAST DIGEST</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · fixed by run #60</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Slack with <strong>/gitnotify digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Thursday 22:00 (Australia/Sydney)\n\nBROKEN\n- Deploy to production · Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run\n- CI on main · Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12\n\nWAITING FOR REVIEW\n- Northwind-Co-Software/shipyard #12 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/12\n- Northwind-Co-Software/shipyard #14 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/14\n\nCHANGES REQUESTED\n- Northwind-Co-Software/shipyard #13 **bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur · https://github.com/Northwind-Co-Software/shipyard/pull/13\n\nFIXED\n- CI on main in Northwind-Co-Software/shipyard\n\nGitNotify · sent from your team's own domain. Change or stop it in Slack with /gitnotify digest me."
+    },
+    {
+      "name": "telegram-digest",
+      "payload": {
+        "version": 1,
+        "platform": "telegram",
+        "kind": "digest",
+        "reader": "h1n054ur",
+        "tz": "Australia/Sydney",
+        "slot": 1790251200000,
+        "digest": {
+          "at": 1790251200000,
+          "since": 1790164800000,
+          "open": [
+            {
+              "id": 2,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy to production",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790071200000,
+              "yours": false
+            },
+            {
+              "id": 1,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "Arsh1a",
+              "pr": 12,
+              "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "failures": 3,
+              "openedAt": 1790233200000,
+              "yours": false
+            }
+          ],
+          "resolved": [
+            {
+              "id": 3,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790233200000,
+              "resolvedAt": 1790244000000,
+              "resolvedNumber": 60,
+              "yours": false
+            }
+          ],
+          "reviews": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 12,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "author": "h1n054ur",
+              "people": [
+                "Arsh1a"
+              ],
+              "since": 1790240400000
+            },
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 14,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+              "author": "mark",
+              "people": [
+                "h1n054ur"
+              ],
+              "since": 1790250000000
+            }
+          ],
+          "changes": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 13,
+              "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+              "author": "h1n054ur",
+              "people": [
+                "mark"
+              ],
+              "since": 1790157600000
+            }
+          ]
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"telegram\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Australia/Sydney\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"open\":[{\"id\":2,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy to production\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790071200000,\"yours\":false},{\"id\":1,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"Arsh1a\",\"pr\":12,\"prUrl\":\"https://github.com/Northwind-Co-Software/shipyard/pull/12\",\"failures\":3,\"openedAt\":1790233200000,\"yours\":false}],\"resolved\":[{\"id\":3,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790233200000,\"resolvedAt\":1790244000000,\"resolvedNumber\":60,\"yours\":false}],\"reviews\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":12,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/12\",\"author\":\"h1n054ur\",\"people\":[\"Arsh1a\"],\"since\":1790240400000},{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":14,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/14\",\"author\":\"mark\",\"people\":[\"h1n054ur\"],\"since\":1790250000000}],\"changes\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":13,\"title\":\"**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/13\",\"author\":\"h1n054ur\",\"people\":[\"mark\"],\"since\":1790157600000}]}}",
+      "subject": "GitNotify: 2 broken · 2 awaiting review · 1 changes requested · 1 fixed",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Thursday 22:00</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">2 broken, 2 awaiting review, 1 changes requested, 1 fixed</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">5 things need the team.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Thursday 22:00 (Australia/Sydney)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">BROKEN</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">AWAITING REVIEW</div></div></td></tr><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">CHANGES REQUESTED</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">FIXED</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">BROKEN</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/12\" style=\"color:#F9FAFC;text-decoration:none\">CI on main</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">WAITING FOR REVIEW</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/12\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #12 by h1n054ur · waiting on Arsh1a · 3h 0m</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/14\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #14 by mark · waiting on h1n054ur · 20m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">CHANGES REQUESTED</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/13\" style=\"color:#F9FAFC;text-decoration:none\">**bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #13 by h1n054ur · changes requested by mark · 26h 0m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">FIXED SINCE THE LAST DIGEST</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · fixed by run #60</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Telegram with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Thursday 22:00 (Australia/Sydney)\n\nBROKEN\n- Deploy to production · Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run\n- CI on main · Northwind-Co-Software/shipyard · owner Arsh1a · broken 5h 0m · 3 failed runs · from #12\n\nWAITING FOR REVIEW\n- Northwind-Co-Software/shipyard #12 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/12\n- Northwind-Co-Software/shipyard #14 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/14\n\nCHANGES REQUESTED\n- Northwind-Co-Software/shipyard #13 **bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur · https://github.com/Northwind-Co-Software/shipyard/pull/13\n\nFIXED\n- CI on main in Northwind-Co-Software/shipyard\n\nGitNotify · sent from your team's own domain. Change or stop it in Telegram with /digest me."
+    },
+    {
+      "name": "personal-sydney",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "digest",
+        "reader": "h1n054ur",
+        "tz": "Australia/Sydney",
+        "slot": 1790251200000,
+        "digest": {
+          "at": 1790251200000,
+          "since": 1790164800000,
+          "reader": "h1n054ur",
+          "open": [
+            {
+              "id": 2,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy to production",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790071200000,
+              "yours": true
+            }
+          ],
+          "resolved": [
+            {
+              "id": 3,
+              "repo": "Northwind-Co-Software/shipyard",
+              "kind": "ci",
+              "scope": "main",
+              "owner": "h1n054ur",
+              "failures": 1,
+              "openedAt": 1790233200000,
+              "resolvedAt": 1790244000000,
+              "resolvedNumber": 60,
+              "yours": true
+            }
+          ],
+          "reviews": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 14,
+              "title": "Add the billing page",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+              "author": "mark",
+              "people": [
+                "h1n054ur"
+              ],
+              "since": 1790250000000
+            }
+          ],
+          "changes": [
+            {
+              "repo": "Northwind-Co-Software/shipyard",
+              "number": 13,
+              "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+              "author": "h1n054ur",
+              "people": [
+                "mark"
+              ],
+              "since": 1790157600000
+            }
+          ]
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Australia/Sydney\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"reader\":\"h1n054ur\",\"open\":[{\"id\":2,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy to production\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790071200000,\"yours\":true}],\"resolved\":[{\"id\":3,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790233200000,\"resolvedAt\":1790244000000,\"resolvedNumber\":60,\"yours\":true}],\"reviews\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":14,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/14\",\"author\":\"mark\",\"people\":[\"h1n054ur\"],\"since\":1790250000000}],\"changes\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":13,\"title\":\"**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/13\",\"author\":\"h1n054ur\",\"people\":[\"mark\"],\"since\":1790157600000}]}}",
+      "subject": "GitNotify: 1 yours, broken · 1 awaiting review · 1 changes requested · 1 fixed",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Thursday 22:00</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">1 yours, broken, 1 awaiting review, 1 changes requested, 1 fixed</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">3 things need you.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Thursday 22:00 (Australia/Sydney)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">YOURS, BROKEN</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">AWAITING REVIEW</div></div></td></tr><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">CHANGES REQUESTED</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">FIXED</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">BROKEN, AND YOURS TO FIX</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">WAITING FOR YOUR REVIEW</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/14\" style=\"color:#F9FAFC;text-decoration:none\">Add the billing page</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #14 by mark · asked of you · 20m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">YOUR PRS WITH CHANGES REQUESTED</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/Northwind-Co-Software/shipyard/pull/13\" style=\"color:#F9FAFC;text-decoration:none\">**bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · #13 by h1n054ur · changes requested by mark · 26h 0m</div></td></tr></table></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">FIXED SINCE THE LAST DIGEST</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">Northwind-Co-Software/shipyard · fixed by run #60</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Thursday 22:00 (Australia/Sydney)\n\nBROKEN\n- Deploy to production · Northwind-Co-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run\n\nWAITING FOR REVIEW\n- Northwind-Co-Software/shipyard #14 Add the billing page · https://github.com/Northwind-Co-Software/shipyard/pull/14\n\nCHANGES REQUESTED\n- Northwind-Co-Software/shipyard #13 **bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur · https://github.com/Northwind-Co-Software/shipyard/pull/13\n\nFIXED\n- CI on main in Northwind-Co-Software/shipyard\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "test-utc",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "test",
+        "reader": "h1n054ur",
+        "tz": "UTC",
+        "slot": 1790251200000
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"test\",\"reader\":\"h1n054ur\",\"tz\":\"UTC\",\"slot\":1790251200000}",
+      "subject": "GitNotify: email digests work",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify relay test</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">Email digests for h1n054ur will arrive at this address.</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 30px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">Email digests work.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Email digests for h1n054ur will arrive at this address.</p></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "Your GitNotify email digests work.\nEmail digests for h1n054ur will arrive at this address.\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "test-gmt-5",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "test",
+        "reader": "o'brien <x>",
+        "tz": "Etc/GMT-5",
+        "slot": 1790251200000
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"test\",\"reader\":\"o'brien <x>\",\"tz\":\"Etc/GMT-5\",\"slot\":1790251200000}",
+      "subject": "GitNotify: email digests work",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify relay test</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">Email digests for o&#39;brien &lt;x&gt; will arrive at this address.</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 30px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">Email digests work.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Email digests for o&#39;brien &lt;x&gt; will arrive at this address.</p></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "Your GitNotify email digests work.\nEmail digests for o'brien <x> will arrive at this address.\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "slack-test",
+      "payload": {
+        "version": 1,
+        "platform": "slack",
+        "kind": "test",
+        "reader": "h1n054ur",
+        "tz": "UTC",
+        "slot": 1790251200000
+      },
+      "body": "{\"version\":1,\"platform\":\"slack\",\"kind\":\"test\",\"reader\":\"h1n054ur\",\"tz\":\"UTC\",\"slot\":1790251200000}",
+      "subject": "GitNotify: email digests work",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify relay test</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">Email digests for h1n054ur will arrive at this address.</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 30px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">Email digests work.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Email digests for h1n054ur will arrive at this address.</p></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Slack with <strong>/gitnotify digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "Your GitNotify email digests work.\nEmail digests for h1n054ur will arrive at this address.\n\nGitNotify · sent from your team's own domain. Change or stop it in Slack with /gitnotify digest me."
+    },
+    {
+      "name": "telegram-test",
+      "payload": {
+        "version": 1,
+        "platform": "telegram",
+        "kind": "test",
+        "reader": "h1n054ur",
+        "tz": "UTC",
+        "slot": 1790251200000
+      },
+      "body": "{\"version\":1,\"platform\":\"telegram\",\"kind\":\"test\",\"reader\":\"h1n054ur\",\"tz\":\"UTC\",\"slot\":1790251200000}",
+      "subject": "GitNotify: email digests work",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify relay test</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">Email digests for h1n054ur will arrive at this address.</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 30px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">Email digests work.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Email digests for h1n054ur will arrive at this address.</p></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Telegram with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "Your GitNotify email digests work.\nEmail digests for h1n054ur will arrive at this address.\n\nGitNotify · sent from your team's own domain. Change or stop it in Telegram with /digest me."
+    },
+    {
+      "name": "missing-platform",
+      "payload": {
+        "version": 1,
+        "kind": "test",
+        "reader": "h1n054ur",
+        "tz": "UTC",
+        "slot": 1790251200000
+      },
+      "body": "{\"version\":1,\"kind\":\"test\",\"reader\":\"h1n054ur\",\"tz\":\"UTC\",\"slot\":1790251200000}",
+      "subject": "GitNotify: email digests work",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify relay test</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">Email digests for h1n054ur will arrive at this address.</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 30px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">Email digests work.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Email digests for h1n054ur will arrive at this address.</p></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "Your GitNotify email digests work.\nEmail digests for h1n054ur will arrive at this address.\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "all-fixed-evening",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "digest",
+        "reader": "mark",
+        "tz": "Europe/London",
+        "slot": 1793039400000,
+        "digest": {
+          "at": 1793039400000,
+          "since": 1792953000000,
+          "reader": "mark",
+          "open": [],
+          "resolved": [
+            {
+              "id": 1,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "failures": 1,
+              "openedAt": 1790226000000,
+              "yours": true,
+              "resolvedAt": 1793016000000,
+              "resolvedNumber": 61
+            },
+            {
+              "id": 2,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "failures": 2,
+              "openedAt": 1790200800000,
+              "yours": true,
+              "resolvedAt": 1793019600000
+            }
+          ],
+          "reviews": [],
+          "changes": []
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"digest\",\"reader\":\"mark\",\"tz\":\"Europe/London\",\"slot\":1793039400000,\"digest\":{\"at\":1793039400000,\"since\":1792953000000,\"reader\":\"mark\",\"open\":[],\"resolved\":[{\"id\":1,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"failures\":1,\"openedAt\":1790226000000,\"yours\":true,\"resolvedAt\":1793016000000,\"resolvedNumber\":61},{\"id\":2,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"failures\":2,\"openedAt\":1790200800000,\"yours\":true,\"resolvedAt\":1793019600000}],\"reviews\":[],\"changes\":[]}}",
+      "subject": "GitNotify: 2 fixed",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Monday 18:30</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">2 fixed</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">All fixed. Nice work.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Monday 18:30 (Europe/London)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"100%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">02</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">FIXED</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">FIXED SINCE THE LAST DIGEST</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · fixed by run #61</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · fixed</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Monday 18:30 (Europe/London)\n\nFIXED\n- CI on main in h1n054ur/PingFlare\n- Deploy to production in h1n054ur/PingFlare\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "one-thing-team",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "digest",
+        "reader": "h1n054ur",
+        "tz": "Etc/GMT-5",
+        "slot": 1790251200000,
+        "digest": {
+          "at": 1790251200000,
+          "since": 1790164800000,
+          "open": [
+            {
+              "id": 4,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "owner": "o'brien",
+              "failures": 4,
+              "openedAt": 1790150400000,
+              "yours": false
+            }
+          ],
+          "resolved": [],
+          "reviews": [],
+          "changes": []
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Etc/GMT-5\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"open\":[{\"id\":4,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"owner\":\"o'brien\",\"failures\":4,\"openedAt\":1790150400000,\"yours\":false}],\"resolved\":[],\"reviews\":[],\"changes\":[]}}",
+      "subject": "GitNotify: 1 broken",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Thursday 17:00</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">1 broken</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">One thing needs the team.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Thursday 17:00 (Etc/GMT-5)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"100%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">01</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">BROKEN</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">BROKEN</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · owner o&#39;brien · broken 28h 0m · 4 failed runs</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Thursday 17:00 (Etc/GMT-5)\n\nBROKEN\n- Deploy to production · h1n054ur/PingFlare · owner o'brien · broken 28h 0m · 4 failed runs\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    },
+    {
+      "name": "twelve-broken-and-more",
+      "payload": {
+        "version": 1,
+        "platform": "discord",
+        "kind": "digest",
+        "reader": "h1n054ur",
+        "tz": "Etc/GMT-5",
+        "slot": 1790251200000,
+        "digest": {
+          "at": 1790251200000,
+          "since": 1790164800000,
+          "open": [
+            {
+              "id": 1,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "failures": 1,
+              "openedAt": 1790226000000,
+              "yours": false
+            },
+            {
+              "id": 2,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "failures": 2,
+              "openedAt": 1790200800000,
+              "yours": false
+            },
+            {
+              "id": 3,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "label": "Deploy <3> & \"co\"",
+              "failures": 3,
+              "openedAt": 1790175600000,
+              "yours": false
+            },
+            {
+              "id": 4,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "owner": "o'brien",
+              "failures": 4,
+              "openedAt": 1790150400000,
+              "yours": false
+            },
+            {
+              "id": 5,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "pr": 5,
+              "prUrl": "http://github.com/x/y/pull/5",
+              "failures": 5,
+              "openedAt": 1790125200000,
+              "yours": false
+            },
+            {
+              "id": 6,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy <6> & \"co\"",
+              "failures": 6,
+              "openedAt": 1790100000000,
+              "yours": false
+            },
+            {
+              "id": 7,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "failures": 7,
+              "openedAt": 1790074800000,
+              "yours": false
+            },
+            {
+              "id": 8,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "owner": "o'brien",
+              "failures": 8,
+              "openedAt": 1790049600000,
+              "yours": false
+            },
+            {
+              "id": 9,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "label": "Deploy <9> & \"co\"",
+              "failures": 9,
+              "openedAt": 1790024400000,
+              "yours": false
+            },
+            {
+              "id": 10,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "pr": 10,
+              "prUrl": "https://github.com/x/y/pull/10",
+              "failures": 10,
+              "openedAt": 1789999200000,
+              "yours": false
+            },
+            {
+              "id": 11,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "ci",
+              "scope": "main",
+              "failures": 11,
+              "openedAt": 1789974000000,
+              "yours": false
+            },
+            {
+              "id": 12,
+              "repo": "h1n054ur/PingFlare",
+              "kind": "deploy",
+              "scope": "production",
+              "label": "Deploy <12> & \"co\"",
+              "owner": "o'brien",
+              "failures": 12,
+              "openedAt": 1789948800000,
+              "yours": false
+            }
+          ],
+          "resolved": [],
+          "reviews": [
+            {
+              "repo": "h1n054ur/PingFlare",
+              "number": 20,
+              "title": "Fix <b>0</b> & 'quote' 日本 🌍",
+              "url": "https://github.com/h1n054ur/PingFlare/pull/20",
+              "author": "mark",
+              "people": [
+                "h1n054ur",
+                "arsh"
+              ],
+              "since": 1790071200000
+            },
+            {
+              "repo": "h1n054ur/PingFlare",
+              "number": 21,
+              "title": "Fix <b>1</b> & 'quote' 日本 🌍",
+              "url": "https://gitlab.com/x/y/merge_requests/1",
+              "author": "mark",
+              "people": [
+                "h1n054ur",
+                "arsh"
+              ],
+              "since": 1789891200000
+            },
+            {
+              "repo": "h1n054ur/PingFlare",
+              "number": 22,
+              "title": "Fix <b>2</b> & 'quote' 日本 🌍",
+              "url": "https://github.com/h1n054ur/PingFlare/pull/22",
+              "author": "mark",
+              "people": [
+                "h1n054ur",
+                "arsh"
+              ],
+              "since": 1789711200000
+            }
+          ],
+          "changes": []
+        }
+      },
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Etc/GMT-5\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"open\":[{\"id\":1,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"failures\":1,\"openedAt\":1790226000000,\"yours\":false},{\"id\":2,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"failures\":2,\"openedAt\":1790200800000,\"yours\":false},{\"id\":3,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"label\":\"Deploy <3> & \\\"co\\\"\",\"failures\":3,\"openedAt\":1790175600000,\"yours\":false},{\"id\":4,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"owner\":\"o'brien\",\"failures\":4,\"openedAt\":1790150400000,\"yours\":false},{\"id\":5,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"pr\":5,\"prUrl\":\"http://github.com/x/y/pull/5\",\"failures\":5,\"openedAt\":1790125200000,\"yours\":false},{\"id\":6,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy <6> & \\\"co\\\"\",\"failures\":6,\"openedAt\":1790100000000,\"yours\":false},{\"id\":7,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"failures\":7,\"openedAt\":1790074800000,\"yours\":false},{\"id\":8,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"owner\":\"o'brien\",\"failures\":8,\"openedAt\":1790049600000,\"yours\":false},{\"id\":9,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"label\":\"Deploy <9> & \\\"co\\\"\",\"failures\":9,\"openedAt\":1790024400000,\"yours\":false},{\"id\":10,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"pr\":10,\"prUrl\":\"https://github.com/x/y/pull/10\",\"failures\":10,\"openedAt\":1789999200000,\"yours\":false},{\"id\":11,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"ci\",\"scope\":\"main\",\"failures\":11,\"openedAt\":1789974000000,\"yours\":false},{\"id\":12,\"repo\":\"h1n054ur/PingFlare\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy <12> & \\\"co\\\"\",\"owner\":\"o'brien\",\"failures\":12,\"openedAt\":1789948800000,\"yours\":false}],\"resolved\":[],\"reviews\":[{\"repo\":\"h1n054ur/PingFlare\",\"number\":20,\"title\":\"Fix <b>0</b> & 'quote' 日本 🌍\",\"url\":\"https://github.com/h1n054ur/PingFlare/pull/20\",\"author\":\"mark\",\"people\":[\"h1n054ur\",\"arsh\"],\"since\":1790071200000},{\"repo\":\"h1n054ur/PingFlare\",\"number\":21,\"title\":\"Fix <b>1</b> & 'quote' 日本 🌍\",\"url\":\"https://gitlab.com/x/y/merge_requests/1\",\"author\":\"mark\",\"people\":[\"h1n054ur\",\"arsh\"],\"since\":1789891200000},{\"repo\":\"h1n054ur/PingFlare\",\"number\":22,\"title\":\"Fix <b>2</b> & 'quote' 日本 🌍\",\"url\":\"https://github.com/h1n054ur/PingFlare/pull/22\",\"author\":\"mark\",\"people\":[\"h1n054ur\",\"arsh\"],\"since\":1789711200000}],\"changes\":[]}}",
+      "subject": "GitNotify: 12 broken · 3 awaiting review",
+      "html": "<!doctype html>\n<html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"viewport\" content=\"width=device-width,initial-scale=1\"><meta name=\"color-scheme\" content=\"light dark\"><title>GitNotify digest · Thursday 17:00</title></head>\n<body style=\"margin:0;padding:0;background:#F3EEE4;font-family:Arial,Helvetica,sans-serif;color:#F9FAFC\">\n<div style=\"display:none;font-size:1px;color:#F3EEE4;max-height:0;opacity:0;overflow:hidden\">12 broken, 3 awaiting review</div>\n<table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#F3EEE4\"><tr><td align=\"center\" style=\"padding:28px 12px\">\n<table role=\"presentation\" width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"width:100%;max-width:600px;background:#1B2029;border-radius:18px;overflow:hidden\">\n<tr><td style=\"padding:28px 34px 8px\"><div style=\"font-size:11px;letter-spacing:2px;font-weight:800;color:#F6B956\">GITNOTIFY  /  DIGEST</div></td></tr>\n<tr><td style=\"padding:24px 34px 8px\"><h1 style=\"margin:0;font-size:30px;line-height:1.14;letter-spacing:-1px;color:#F9FAFC\">15 things need the team.</h1><p style=\"margin:12px 0 0;color:#C9CFD9;font-size:14px;line-height:1.5\">Evening digest · Thursday 17:00 (Etc/GMT-5)</p></td></tr>\n<tr><td style=\"padding:16px 34px 22px\"><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">12</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">BROKEN</div></div></td><td width=\"50%\" valign=\"top\" style=\"padding:6px 8px 6px 0\"><div style=\"background:#453724;border-radius:10px;padding:16px;min-height:62px\"><div style=\"font-size:27px;font-weight:800;color:#F6B956;line-height:1\">03</div><div style=\"color:#F9FAFC;font-size:11px;font-weight:700;letter-spacing:0.5px;padding-top:8px\">AWAITING REVIEW</div></div></td></tr></table></td></tr>\n<tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">BROKEN</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 7h 0m · 1 failed run</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 14h 0m · 2 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 21h 0m · 3 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · owner o&#39;brien · broken 28h 0m · 4 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 35h 0m · 5 failed runs · from #5</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy &lt;6&gt; &amp; &quot;co&quot;</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 42h 0m · 6 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 2d 1h · 7 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Deploy to production</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · owner o&#39;brien · broken 2d 8h · 8 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">CI on main</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 2d 15h · 9 failed runs</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/x/y/pull/10\" style=\"color:#F9FAFC;text-decoration:none\">Deploy to production</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · broken 2d 22h · 10 failed runs · from #10</div></td></tr></table><div style=\"font-size:12px;color:#C9CFD9;padding-top:10px\">… and 2 more</div></td></tr><tr><td style=\"padding:0 34px 26px\"><div style=\"border-top:3px solid #F6B956;padding-top:19px;font-size:12px;letter-spacing:1.5px;font-weight:800;color:#F6B956\">WAITING FOR REVIEW</div><table role=\"presentation\" width=\"100%\" cellpadding=\"0\" cellspacing=\"0\"><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/h1n054ur/PingFlare/pull/20\" style=\"color:#F9FAFC;text-decoration:none\">Fix &lt;b&gt;0&lt;/b&gt; &amp; &#39;quote&#39; 日本 🌍</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · #20 by mark · waiting on h1n054ur, arsh · 2d 2h</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\">Fix &lt;b&gt;1&lt;/b&gt; &amp; &#39;quote&#39; 日本 🌍</div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · #21 by mark · waiting on h1n054ur, arsh · 4d 4h</div></td></tr><tr><td style=\"padding:15px 0;border-bottom:1px solid #2C384A\"><div style=\"font-size:15px;font-weight:700;line-height:1.4\"><a href=\"https://github.com/h1n054ur/PingFlare/pull/22\" style=\"color:#F9FAFC;text-decoration:none\">Fix &lt;b&gt;2&lt;/b&gt; &amp; &#39;quote&#39; 日本 🌍</a></div><div style=\"font-size:12px;color:#C9CFD9;padding-top:5px;line-height:1.5\">h1n054ur/PingFlare · #22 by mark · waiting on h1n054ur, arsh · 6d 6h</div></td></tr></table></td></tr>\n<tr><td style=\"padding:22px 34px;background:#453724;font-size:11px;font-weight:700;letter-spacing:0.5px;line-height:1.7;color:#C9CFD9\">GitNotify · sent from your team's own domain<br>Change or stop it in Discord with <strong>/digest me</strong>.</td></tr></table></td></tr></table></body></html>",
+      "text": "GitNotify evening digest · Thursday 17:00 (Etc/GMT-5)\n\nBROKEN\n- CI on main · h1n054ur/PingFlare · broken 7h 0m · 1 failed run\n- Deploy to production · h1n054ur/PingFlare · broken 14h 0m · 2 failed runs\n- CI on main · h1n054ur/PingFlare · broken 21h 0m · 3 failed runs\n- Deploy to production · h1n054ur/PingFlare · owner o'brien · broken 28h 0m · 4 failed runs\n- CI on main · h1n054ur/PingFlare · broken 35h 0m · 5 failed runs · from #5\n- Deploy <6> & \"co\" · h1n054ur/PingFlare · broken 42h 0m · 6 failed runs\n- CI on main · h1n054ur/PingFlare · broken 2d 1h · 7 failed runs\n- Deploy to production · h1n054ur/PingFlare · owner o'brien · broken 2d 8h · 8 failed runs\n- CI on main · h1n054ur/PingFlare · broken 2d 15h · 9 failed runs\n- Deploy to production · h1n054ur/PingFlare · broken 2d 22h · 10 failed runs · from #10\n\nWAITING FOR REVIEW\n- h1n054ur/PingFlare #20 Fix <b>0</b> & 'quote' 日本 🌍 · https://github.com/h1n054ur/PingFlare/pull/20\n- h1n054ur/PingFlare #21 Fix <b>1</b> & 'quote' 日本 🌍 · https://gitlab.com/x/y/merge_requests/1\n- h1n054ur/PingFlare #22 Fix <b>2</b> & 'quote' 日本 🌍 · https://github.com/h1n054ur/PingFlare/pull/22\n\nGitNotify · sent from your team's own domain. Change or stop it in Discord with /digest me."
+    }
+  ],
+  "signatures": [
+    {
+      "secret": "fake-relay-secret-made-for-tests",
+      "ts": "1790251200",
+      "id": "digest:7:1790251200000",
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"digest\",\"reader\":\"h1n054ur\",\"tz\":\"Australia/Sydney\",\"slot\":1790251200000,\"digest\":{\"at\":1790251200000,\"since\":1790164800000,\"reader\":\"h1n054ur\",\"open\":[{\"id\":2,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"deploy\",\"scope\":\"production\",\"label\":\"Deploy to production\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790071200000,\"yours\":true}],\"resolved\":[{\"id\":3,\"repo\":\"Northwind-Co-Software/shipyard\",\"kind\":\"ci\",\"scope\":\"main\",\"owner\":\"h1n054ur\",\"failures\":1,\"openedAt\":1790233200000,\"resolvedAt\":1790244000000,\"resolvedNumber\":60,\"yours\":true}],\"reviews\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":14,\"title\":\"Add the billing page\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/14\",\"author\":\"mark\",\"people\":[\"h1n054ur\"],\"since\":1790250000000}],\"changes\":[{\"repo\":\"Northwind-Co-Software/shipyard\",\"number\":13,\"title\":\"**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur\",\"url\":\"https://github.com/Northwind-Co-Software/shipyard/pull/13\",\"author\":\"h1n054ur\",\"people\":[\"mark\"],\"since\":1790157600000}]}}",
+      "header": "v1=7c29808de2298fa7fb23129d8613c05340e9abdab613710b9726fdd426f448f9"
+    },
+    {
+      "secret": "fake-relay-secret-made-for-tests",
+      "ts": "1790251200",
+      "id": "test:800000000000000008:1790251200000",
+      "body": "{\"version\":1,\"platform\":\"discord\",\"kind\":\"test\",\"reader\":\"h1n054ur\",\"tz\":\"UTC\",\"slot\":1790251200000}",
+      "header": "v1=eea89d5c8144fb01776b2772a0742c0564d73abb356264ac7348f6b72594bc0a"
+    },
+    {
+      "secret": "fake-relay-secret-made-for-tests",
+      "ts": "999999999",
+      "id": "slack-digest:1:2",
+      "body": "{}",
+      "header": "v1=bde10cb7bfbdbf1ecfb3ce0371deafc67b13279e2f5769954de1d7ec11ea53ad"
+    }
+  ],
+  "zones": [
+    {
+      "tz": "UTC",
+      "canonical": "UTC"
+    },
+    {
+      "tz": "utc",
+      "canonical": "UTC"
+    },
+    {
+      "tz": "Etc/UTC",
+      "canonical": "Etc/UTC"
+    },
+    {
+      "tz": "GMT",
+      "canonical": "GMT"
+    },
+    {
+      "tz": "Etc/GMT-5",
+      "canonical": "Etc/GMT-5"
+    },
+    {
+      "tz": "etc/gmt-5",
+      "canonical": "Etc/GMT-5"
+    },
+    {
+      "tz": "europe/london",
+      "canonical": "Europe/London"
+    },
+    {
+      "tz": "Europe/London",
+      "canonical": "Europe/London"
+    },
+    {
+      "tz": "Mars/Olympus",
+      "canonical": null
+    },
+    {
+      "tz": "",
+      "canonical": null
+    },
+    {
+      "tz": " UTC",
+      "canonical": null
+    }
+  ],
+  "urls": [
+    {
+      "url": "not a url",
+      "problem": "That isn't a URL."
+    },
+    {
+      "url": "http://relay.example.com",
+      "problem": "The relay must use https://."
+    },
+    {
+      "url": "https://user:pw@relay.example.com",
+      "problem": "The URL can't carry a username or password."
+    },
+    {
+      "url": "https://relay.example.com:8443",
+      "problem": "Use the relay's normal HTTPS address, without a port."
+    },
+    {
+      "url": "https://203.0.113.9",
+      "problem": "Use the relay's host name, not an IP address."
+    },
+    {
+      "url": "https://[2001:db8::1]",
+      "problem": "Use the relay's host name, not an IP address."
+    },
+    {
+      "url": "https://localhost",
+      "problem": "That host isn't reachable on the public internet."
+    },
+    {
+      "url": "https://relay",
+      "problem": "That host isn't reachable on the public internet."
+    },
+    {
+      "url": "https://relay.internal",
+      "problem": "That host isn't reachable on the public internet."
+    },
+    {
+      "url": "https://relay.home.arpa",
+      "problem": "That host isn't reachable on the public internet."
+    },
+    {
+      "url": "https://Relay.Example.com/path/",
+      "problem": null
+    },
+    {
+      "url": "https://relay.example.com",
+      "problem": null
+    }
+  ],
+  "answers": [
+    {
+      "answer": {
+        "status": 202
+      },
+      "text": "sent"
+    },
+    {
+      "answer": {
+        "status": 301
+      },
+      "text": "the address redirects; use the relay's own address"
+    },
+    {
+      "answer": {
+        "status": 401
+      },
+      "text": "the relay refused the signature: set GITNOTIFY_SECRET on it to the secret from `/digest email`"
+    },
+    {
+      "answer": {
+        "status": 404,
+        "error": "no recipient"
+      },
+      "text": "your GitHub login isn't in the relay's RECIPIENTS, so it has nowhere to send the test"
+    },
+    {
+      "answer": {
+        "status": 404,
+        "error": "not found"
+      },
+      "text": "nothing answered at /digest there: is it the relay's address?"
+    },
+    {
+      "answer": {
+        "status": 503
+      },
+      "text": "the relay isn't configured yet (GITNOTIFY_SECRET, RECIPIENTS and FROM)"
+    },
+    {
+      "answer": {
+        "status": 429
+      },
+      "text": "the relay's daily cap for you is reached; try tomorrow"
+    },
+    {
+      "answer": {
+        "status": 502,
+        "reason": "550 mailbox unavailable"
+      },
+      "text": "Cloudflare refused the email: 550 mailbox unavailable"
+    },
+    {
+      "answer": {
+        "status": 502
+      },
+      "text": "Cloudflare refused the email"
+    },
+    {
+      "answer": {
+        "status": 0,
+        "error": "timeout"
+      },
+      "text": "the relay didn't answer in time"
+    },
+    {
+      "answer": {
+        "status": 0,
+        "error": "unreachable"
+      },
+      "text": "the relay couldn't be reached"
+    },
+    {
+      "answer": {
+        "status": 418
+      },
+      "text": "the relay answered 418"
+    }
+  ],
+  "args": [
+    {
+      "args": [],
+      "parsed": {
+        "sub": "usage",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "team",
+        "Etc/GMT-5"
+      ],
+      "parsed": {
+        "sub": "team",
+        "tz": "Etc/GMT-5",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "TEAM",
+        "utc",
+        "09:00",
+        "21:00"
+      ],
+      "parsed": {
+        "sub": "team",
+        "tz": "utc",
+        "times": [
+          "09:00",
+          "21:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "me",
+        "Europe/London",
+        "8:30",
+        "email"
+      ],
+      "parsed": {
+        "sub": "me",
+        "tz": "Europe/London",
+        "times": [
+          "08:30"
+        ],
+        "via": "email"
+      }
+    },
+    {
+      "args": [
+        "me",
+        "Europe/London",
+        "DM"
+      ],
+      "parsed": {
+        "sub": "me",
+        "tz": "Europe/London",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "me",
+        "UTC",
+        "25:00"
+      ],
+      "parsed": {
+        "sub": "me",
+        "tz": "UTC",
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "me",
+        "UTC",
+        "1:00",
+        "2:00",
+        "3:00",
+        "4:00",
+        "5:00"
+      ],
+      "parsed": {
+        "sub": "me",
+        "tz": "UTC",
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "email"
+      ],
+      "parsed": {
+        "sub": "email",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "email",
+        "https://relay.example.com"
+      ],
+      "parsed": {
+        "sub": "email",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm",
+        "url": "https://relay.example.com"
+      }
+    },
+    {
+      "args": [
+        "off"
+      ],
+      "parsed": {
+        "sub": "off",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "off",
+        "TEAM"
+      ],
+      "parsed": {
+        "sub": "off",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm",
+        "which": "team"
+      }
+    },
+    {
+      "args": [
+        "off",
+        "nope"
+      ],
+      "parsed": {
+        "sub": "off",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "preview"
+      ],
+      "parsed": {
+        "sub": "preview",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    },
+    {
+      "args": [
+        "weekly"
+      ],
+      "parsed": {
+        "sub": "usage",
+        "tz": "",
+        "times": [
+          "09:00"
+        ],
+        "via": "dm"
+      }
+    }
+  ]
+}

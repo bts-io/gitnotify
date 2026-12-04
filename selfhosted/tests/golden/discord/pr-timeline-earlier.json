@@ -1,0 +1,201 @@
+{
+  "name": "discord/pr-timeline-earlier",
+  "kind": "render.pr",
+  "description": "A long timeline with the earlier marker.",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 15
+      },
+      "snapshotAt": 1790244720000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-push-2",
+          "at": 1790244180000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "2222222222222222222222222222222222222222",
+            "commits": 6
+          }
+        },
+        {
+          "id": "d-push-3",
+          "at": 1790244240000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "3333333333333333333333333333333333333333",
+            "commits": 7
+          }
+        },
+        {
+          "id": "d-push-4",
+          "at": 1790244300000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "4444444444444444444444444444444444444444",
+            "commits": 8
+          }
+        },
+        {
+          "id": "d-push-5",
+          "at": 1790244360000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "5555555555555555555555555555555555555555",
+            "commits": 9
+          }
+        },
+        {
+          "id": "d-push-6",
+          "at": 1790244420000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "6666666666666666666666666666666666666666",
+            "commits": 10
+          }
+        },
+        {
+          "id": "d-push-7",
+          "at": 1790244480000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "7777777777777777777777777777777777777777",
+            "commits": 11
+          }
+        },
+        {
+          "id": "d-push-8",
+          "at": 1790244540000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "8888888888888888888888888888888888888888",
+            "commits": 12
+          }
+        },
+        {
+          "id": "d-push-9",
+          "at": 1790244600000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "9999999999999999999999999999999999999999",
+            "commits": 13
+          }
+        },
+        {
+          "id": "d-push-10",
+          "at": 1790244660000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "10101010101010101010101010101010101010101010101010101010101010101010101010101010",
+            "commits": 14
+          }
+        },
+        {
+          "id": "d-push-11",
+          "at": 1790244720000,
+          "event": {
+            "type": "pushed",
+            "actor": "h1n054ur",
+            "sha": "11111111111111111111111111111111111111111111111111111111111111111111111111111111",
+            "commits": 15
+          }
+        }
+      ],
+      "earlier": 3,
+      "applied": [
+        "d-pr-1",
+        "d-push-0",
+        "d-push-1",
+        "d-push-2",
+        "d-push-3",
+        "d-push-4",
+        "d-push-5",
+        "d-push-6",
+        "d-push-7",
+        "d-push-8",
+        "d-push-9",
+        "d-push-10",
+        "d-push-11"
+      ]
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 9741240,
+        "components": [
+          {
+            "type": 10,
+            "content": "### ⚪ #12 Add the billing page\n**open**\nh1n054ur · `main` ← `feat/billing` · +120 −8 · 5 files · 15 commits"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "-# … 3 earlier · full history on GitHub\n<t:1790244180:R> h1n054ur pushed `2222222` · 6 commits in total\n<t:1790244240:R> h1n054ur pushed `3333333` · 7 commits in total\n<t:1790244300:R> h1n054ur pushed `4444444` · 8 commits in total\n<t:1790244360:R> h1n054ur pushed `5555555` · 9 commits in total\n<t:1790244420:R> h1n054ur pushed `6666666` · 10 commits in total\n<t:1790244480:R> h1n054ur pushed `7777777` · 11 commits in total\n<t:1790244540:R> h1n054ur pushed `8888888` · 12 commits in total\n<t:1790244600:R> h1n054ur pushed `9999999` · 13 commits in total\n<t:1790244660:R> h1n054ur pushed `1010101` · 14 commits in total\n<t:1790244720:R> h1n054ur pushed `1111111` · 15 commits in total"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Review changes",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12/files"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

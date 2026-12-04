@@ -1,0 +1,251 @@
+{
+  "name": "core/incident-ci-green-resolves",
+  "kind": "core.incident",
+  "description": "The next green run resolves it: an intent for the owner, facts for the failed runs and the PR.",
+  "input": {
+    "now": 1790251200000,
+    "runKey": "run:1234567890:603:1",
+    "state": {
+      "kind": "run",
+      "runId": 603,
+      "attempt": 1,
+      "jobs": {
+        "6030": {
+          "id": 6030,
+          "name": "Unit tests",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/6030",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1-603",
+        "d-run-2-603"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 59,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      }
+    },
+    "incidents": [
+      {
+        "id": 1,
+        "key": "1234567890:ci:main",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "ci",
+        "scope": "main",
+        "label": null,
+        "status": "open",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "first_run": "run:1234567890:601:1",
+        "first_number": 57,
+        "last_run": "run:1234567890:602:1",
+        "failures": 2,
+        "opened_at": 1790244000000,
+        "resolved_run": null,
+        "resolved_number": null,
+        "resolved_at": null,
+        "updated_at": 1790244000000
+      }
+    ],
+    "merges": [
+      {
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "repo_id": 1234567890,
+        "pr": 12,
+        "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "merged_at": 1790243400000
+      }
+    ]
+  },
+  "output": {
+    "outcome": {
+      "view": {
+        "id": 1,
+        "kind": "ci",
+        "scope": "main",
+        "status": "resolved",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "resolvedBy": 59,
+        "firstFailure": 57
+      },
+      "facts": [
+        {
+          "entity": "run:1234567890:601:1",
+          "repoId": 1234567890,
+          "runId": 601,
+          "attempt": 1,
+          "fact": {
+            "kind": "run",
+            "id": "incident:1234567890:ci:main:run:1234567890:603:1:run:1234567890:601:1",
+            "at": 1790251200000,
+            "incident": {
+              "id": 1,
+              "kind": "ci",
+              "scope": "main",
+              "status": "resolved",
+              "owner": "Arsh1a",
+              "merger": "Arsh1a",
+              "author": "h1n054ur",
+              "pr": 12,
+              "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "failures": 2,
+              "resolvedBy": 59,
+              "firstFailure": 57
+            }
+          }
+        },
+        {
+          "entity": "run:1234567890:602:1",
+          "repoId": 1234567890,
+          "runId": 602,
+          "attempt": 1,
+          "fact": {
+            "kind": "run",
+            "id": "incident:1234567890:ci:main:run:1234567890:603:1:run:1234567890:602:1",
+            "at": 1790251200000,
+            "incident": {
+              "id": 1,
+              "kind": "ci",
+              "scope": "main",
+              "status": "resolved",
+              "owner": "Arsh1a",
+              "merger": "Arsh1a",
+              "author": "h1n054ur",
+              "pr": 12,
+              "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+              "failures": 2,
+              "resolvedBy": 59,
+              "firstFailure": 57
+            }
+          }
+        },
+        {
+          "entity": "pr:1234567890:12",
+          "repoId": 1234567890,
+          "fact": {
+            "kind": "pr",
+            "id": "incident:1234567890:ci:main:run:1234567890:603:1:pr",
+            "at": 1790251200000,
+            "pr": {
+              "repo": "Northwind-Co-Software/shipyard",
+              "repoId": 1234567890,
+              "number": 12,
+              "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+            },
+            "event": {
+              "type": "incident_fixed",
+              "kind": "ci",
+              "scope": "main",
+              "run": 59
+            },
+            "onlyIfExists": true
+          }
+        }
+      ],
+      "intents": [
+        {
+          "kind": "incident_resolved",
+          "key": "incident:1234567890:ci:main:run:1234567890:603:1:resolved",
+          "to": {
+            "login": "Arsh1a"
+          },
+          "repo": {
+            "id": 1234567890,
+            "fullName": "Northwind-Co-Software/shipyard"
+          },
+          "incident": {
+            "id": 1,
+            "kind": "ci",
+            "scope": "main",
+            "owner": "Arsh1a",
+            "merger": "Arsh1a",
+            "author": "h1n054ur",
+            "pr": 12,
+            "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+            "failures": 2,
+            "firstNumber": 57,
+            "openedAt": 1790244000000,
+            "resolvedNumber": 59,
+            "resolvedAt": 1790251200000
+          },
+          "run": {
+            "repo": "Northwind-Co-Software/shipyard",
+            "repoId": 1234567890,
+            "kind": "ci",
+            "ignored": false,
+            "title": "Add the billing page",
+            "number": 59,
+            "status": "completed",
+            "conclusion": "success",
+            "branch": "main",
+            "sha": "abcdef1234567890abcdef1234567890abcdef12",
+            "commit": "Add the billing page",
+            "commitKnown": true,
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+            "actor": "Arsh1a",
+            "startedAt": 1790244000000,
+            "updatedAt": 1790244192000,
+            "scope": "main"
+          }
+        }
+      ]
+    },
+    "incidents": [
+      {
+        "id": 1,
+        "key": "1234567890:ci:main",
+        "repo_id": 1234567890,
+        "repo": "Northwind-Co-Software/shipyard",
+        "kind": "ci",
+        "scope": "main",
+        "label": null,
+        "status": "resolved",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "first_run": "run:1234567890:601:1",
+        "first_number": 57,
+        "last_run": "run:1234567890:602:1",
+        "failures": 2,
+        "opened_at": 1790244000000,
+        "resolved_run": "run:1234567890:603:1",
+        "resolved_number": 59,
+        "resolved_at": 1790251200000,
+        "updated_at": 1790251200000
+      }
+    ]
+  }
+}

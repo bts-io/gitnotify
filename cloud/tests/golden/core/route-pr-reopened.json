@@ -1,0 +1,119 @@
+{
+  "name": "core/route-pr-reopened",
+  "kind": "core.route",
+  "description": "Reopened.",
+  "input": {
+    "settings": {
+      "repoId": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "ciPath": ".github/workflows/ci.yml",
+      "deployPath": ".github/workflows/deploy.yml",
+      "sites": {
+        "production": "https://shipyard-web.fly.dev",
+        "staging": "https://shipyard-web-staging.fly.dev"
+      },
+      "branches": {
+        "main": "production",
+        "staging": "staging"
+      }
+    },
+    "event": "pull_request",
+    "delivery": "delivery-pr-reopened",
+    "payload": {
+      "action": "reopened",
+      "number": 12,
+      "pull_request": {
+        "url": "https://api.github.com/repos/Northwind-Co-Software/shipyard/pulls/12",
+        "id": 1234,
+        "number": 12,
+        "state": "open",
+        "title": "Add the billing page",
+        "body": "Long description that must never reach logs.",
+        "html_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "draft": false,
+        "user": {
+          "login": "h1n054ur",
+          "id": 78293294,
+          "type": "User",
+          "html_url": "https://github.com/h1n054ur"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "head": {
+          "ref": "feat/billing",
+          "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "additions": 120,
+        "deletions": 8,
+        "changed_files": 5,
+        "merged": false,
+        "merged_by": null,
+        "commits": 3,
+        "created_at": "2026-09-24T10:00:00Z",
+        "updated_at": "2026-09-24T10:05:00Z",
+        "closed_at": null
+      },
+      "repository": {
+        "id": 1234567890,
+        "name": "shipyard",
+        "full_name": "Northwind-Co-Software/shipyard",
+        "private": true,
+        "owner": {
+          "login": "Northwind-Co-Software"
+        }
+      },
+      "installation": {
+        "id": 42
+      },
+      "sender": {
+        "login": "h1n054ur",
+        "id": 78293294,
+        "type": "User",
+        "html_url": "https://github.com/h1n054ur"
+      }
+    },
+    "now": 1790251200000
+  },
+  "output": {
+    "kind": "work",
+    "repo": {
+      "id": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "installationId": 42
+    },
+    "facts": [
+      {
+        "entity": "pr:1234567890:12",
+        "repoId": 1234567890,
+        "fact": {
+          "kind": "pr",
+          "id": "delivery-pr-reopened",
+          "pr": {
+            "repo": "Northwind-Co-Software/shipyard",
+            "repoId": 1234567890,
+            "number": 12,
+            "title": "Add the billing page",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+            "author": "h1n054ur",
+            "base": "main",
+            "head": "feat/billing",
+            "draft": false,
+            "status": "open",
+            "additions": 120,
+            "deletions": 8,
+            "changedFiles": 5,
+            "commits": 3
+          },
+          "at": 1790244300000,
+          "event": {
+            "type": "reopened",
+            "actor": "h1n054ur"
+          }
+        }
+      }
+    ],
+    "intents": []
+  }
+}

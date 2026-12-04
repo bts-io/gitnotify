@@ -1,0 +1,65 @@
+{
+  "name": "telegram/run-deploy-cancelled",
+  "kind": "render.run",
+  "description": "A cancelled deploy.",
+  "input": {
+    "platform": "telegram",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "cancelled",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commitKnown": false,
+        "pr": 43,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    }
+  },
+  "output": {
+    "text": "<b>⚪ Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging</b>\n<b>cancelled</b> · run #57 · by Arsh1a · started <tg-time unix=\"1790244000\" format=\"r\">2026-09-24 10:00 UTC</tg-time> · took 3m 12s\nfrom #43\n\n⏹️ <b>Deploy</b> · cancelled\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "View run",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+          },
+          {
+            "text": "Open PR #43",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/43"
+          }
+        ]
+      ]
+    }
+  }
+}

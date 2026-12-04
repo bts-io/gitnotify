@@ -1,0 +1,11 @@
+# GitNotify
+
+The brand is **Street Bird**, from `brand-sheet.png`: a deadpan violet bird with acid lime wings and beak, heavy-lidded and unimpressed, next to chunky hand-cut lettering. It is the bot that has seen every failing build and still tells the right person.
+
+Use `readme-banner.png` for the repository header, `og-image.png` for Open Graph, and `social-preview.png` for a 2:1 repository card. All three are the banner from the sheet: the bird rising from the bottom edge of an aubergine field, the wordmark in lime and the tagline in cream. Use `horizontal-light.png` (aubergine wordmark) on light surfaces and `horizontal-dark.png` (lime wordmark) on dark ones. The site's top bar, footer and docs header pair the master `logo.png` (resized at build time) with `wordmark.svg`, recoloured by theme; the small icons are for the browser tab, the touch icon and other tiny places.
+
+Use `icon-500.png` for a profile avatar (the Discord, Slack and Telegram bot pictures), `app-icon-1024.png` for the app icon, `icon-180.png` for Apple touch, and `favicon.ico` for browser tabs. Every icon is the bot avatar: the bird large on a dark aubergine square (#140A19), cut off at the bottom edge. The large icons are full-bleed squares, because each platform rounds or circles them itself. `icon-16`, `icon-32`, `icon-48` and `favicon.ico` have rounded corners and zoom in on the face, so the eyes and beak still read at tab size. `logo-mark.png` is the 256 px avatar.
+
+The masters are vectors: `logo.svg` (the whole bird), `wordmark.svg` (the lettering) and `logo-mono.svg` (the bird in one colour, `currentColor`, with the eyes, beak and wing edges knocked out, for stamps, embossing and single-colour print). They were traced from the sheet; render any new size from them rather than scaling a PNG. `logo.png` is the bird centred on a transparent 1254 px square.
+
+The palette is violet (#7A35F5), acid lime (#C6FF3C) and aubergine (#3C0455), on cream (#FBF6F0). Violet is the body and the accent on light surfaces; lime is the accent on dark ones and never carries text on a light background; aubergine is the ink and the banner field. The tagline is "Less noise. Clear ownership.", set in Manrope Bold.

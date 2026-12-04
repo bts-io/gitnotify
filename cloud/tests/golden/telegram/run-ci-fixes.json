@@ -1,0 +1,67 @@
+{
+  "name": "telegram/run-ci-fixes",
+  "kind": "render.run",
+  "description": "The green run's card says what it fixed.",
+  "input": {
+    "platform": "telegram",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {},
+      "applied": [
+        "d-run-1"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 59,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      },
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "status": "resolved",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstFailure": 57,
+        "resolvedBy": 59
+      }
+    }
+  },
+  "output": {
+    "text": "<b>🟢 CI on <code>main</code></b>\n<b>Add the billing page</b>\n<b>success</b> · run #59 · by Arsh1a · started <tg-time unix=\"1790244000\" format=\"r\">2026-09-24 10:00 UTC</tg-time> · took 3m 12s\n✅ <b>fixes</b> the failure since run #57 · owner was Arsh1a\n<code>abcdef1</code> Add the billing page\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "View run",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+          },
+          {
+            "text": "Commit",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12"
+          }
+        ]
+      ]
+    }
+  }
+}

@@ -1,0 +1,46 @@
+---
+import { Icon } from "@astrojs/starlight/components";
+import { install } from "../../site-config.mjs";
+
+// Where it works, and why it is safe to add: one compact band instead of separate integration, privacy and hosting sections.
+const platforms = [
+  { name: "Discord", icon: "discord", href: "/docs/discord/", add: { label: "Add to Discord", href: install.discord }, builds: "A private category per repository.", command: "/github connect" },
+  { name: "Slack", icon: "slack", href: "/docs/slack/", add: { label: "Add to Slack", href: install.slack }, builds: "Two private channels per repository.", command: "/gitnotify connect" },
+  { name: "Telegram", icon: "telegram", href: "/docs/telegram/", add: { label: "Add to Telegram", href: install.telegram }, builds: "A pair of topics in your private group.", command: "/connect" },
+] as const;
+const promises = [
+  { title: "Never reads your chat", body: "No message access on any platform. Only commands and button presses." },
+  { title: "Private by default", body: "Every channel it builds is private, and repair never widens access." },
+  { title: "Proof, not trust", body: "Only someone who administers both the chat and the repository can connect them." },
+  { title: "People opt in", body: "Nobody is pinged until they link their own GitHub account." },
+];
+---
+
+<section id="integrations" class="section" aria-labelledby="integrations-title">
+  <div class="rail">
+    <div class="section-heading">
+      <h2 id="integrations-title" class="display-2">Same cards in Discord, Slack and Telegram.</h2>
+    </div>
+    <ul class="platforms" role="list">
+      {platforms.map(({ name, icon, href, add, builds, command }) => (
+        <li class="platform">
+          <h3><Icon name={icon} size="1.1em" class="platform-icon" />{name}</h3>
+          <p class="platform-builds">{builds} Start with <code>{command}</code>.</p>
+          <p class="platform-links">
+            <a href={add.href} class="btn btn-small btn-chat">{add.label} <span aria-hidden="true">↗</span></a>
+            <a href={href} class="quiet-link">Guide <span aria-hidden="true">→</span></a>
+          </p>
+        </li>
+      ))}
+    </ul>
+    <ul id="privacy" class="promises" role="list" aria-label="Security and privacy">
+      {promises.map(({ title, body }) => (
+        <li>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5" /></svg>
+          <div><h3>{title}</h3><p>{body}</p></div>
+        </li>
+      ))}
+    </ul>
+    <p class="section-more"><a href="/docs/security/privacy/">What GitNotify reads <span aria-hidden="true">→</span></a></p>
+  </div>
+</section>

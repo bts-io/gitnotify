@@ -1,0 +1,11 @@
+{
+  "name": "telegram/text-telegram-mention",
+  "kind": "render.text",
+  "description": "A plain @name and a tg:// link.",
+  "input": {
+    "platform": "telegram",
+    "fn": "text",
+    "text": "ping @alice tg://user?id=1 <a href=\"x\">y</a>"
+  },
+  "output": "ping @⁠alice tg://user?id=1 &lt;a href=\"x\"&gt;y&lt;/a&gt;"
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Static assets, plus a few lines of script (worker/index.js) that redirect www.gitnotify.app to gitnotify.app.
+  // The script runs first so it sees the host; everything else goes straight to the assets.
+  "name": "gitnotify-site",
+  "main": "worker/index.js",
+  "compatibility_date": "2026-11-21",
+  "workers_dev": false,
+  "preview_urls": false,
+  "routes": [
+    { "pattern": "gitnotify.app", "custom_domain": true },
+    { "pattern": "www.gitnotify.app", "custom_domain": true }
+  ],
+  "assets": {
+    "binding": "ASSETS",
+    "run_worker_first": true,
+    "directory": "./dist",
+    "html_handling": "force-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}

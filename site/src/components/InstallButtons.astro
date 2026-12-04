@@ -1,0 +1,62 @@
+---
+import { Icon } from "@astrojs/starlight/components";
+import { install } from "../../site-config.mjs";
+
+// The hosted setup in its real order: the GitHub App first, then the chat. Each button is the live install link.
+const chats = [
+  { name: "Discord", icon: "discord", href: install.discord },
+  { name: "Slack", icon: "slack", href: install.slack },
+  { name: "Telegram", icon: "telegram", href: install.telegram },
+] as const;
+
+// `steps` lays the two steps out as a numbered list (the hero's setup card); without it, a compact group.
+// The group is used more than once on a page, so its labels need unique ids.
+interface Props { id: string; steps?: boolean }
+const { id, steps = false } = Astro.props;
+const labelId = `${id}-then`;
+---
+
+{steps ? (
+  <ol class="setup-steps" role="list">
+    <li>
+      <p class="setup-step"><span class="setup-num" aria-hidden="true">1</span>Connect GitHub</p>
+      <a class="btn btn-solid btn-install btn-block" href={install.githubApp}>
+        <Icon name="github" size="1.15em" />
+        Install the GitHub App
+      </a>
+    </li>
+    <li>
+      <p class="setup-step" id={labelId}><span class="setup-num" aria-hidden="true">2</span>Add it to your chat</p>
+      <ul class="setup-chats" role="list" aria-labelledby={labelId}>
+        {chats.map(({ name, icon, href }) => (
+          <li>
+            <a class="btn btn-chat btn-block" href={href} aria-label={`Add to ${name}`}>
+              <Icon name={icon} size="1.1em" />
+              {name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </li>
+  </ol>
+) : (
+  <div class="install">
+    <a class="btn btn-solid btn-install" href={install.githubApp}>
+      <Icon name="github" size="1.15em" />
+      Install the GitHub App
+    </a>
+    <div class="install-chats">
+      <p class="install-then" id={labelId}>Then add it to your chat</p>
+      <ul role="list" aria-labelledby={labelId}>
+        {chats.map(({ name, icon, href }) => (
+          <li>
+            <a class="btn btn-chat" href={href} aria-label={`Add to ${name}`}>
+              <Icon name={icon} size="1.1em" />
+              {name}
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </div>
+)}

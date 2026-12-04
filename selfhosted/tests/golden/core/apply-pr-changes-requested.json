@@ -1,0 +1,201 @@
+{
+  "name": "core/apply-pr-changes-requested",
+  "kind": "core.apply",
+  "description": "Approved by one, changes requested by another: changes win the phase.",
+  "input": {
+    "entity": "pr",
+    "state": null,
+    "facts": [
+      {
+        "kind": "pr",
+        "id": "d-pr-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "at": 1790244000000,
+        "event": {
+          "type": "opened",
+          "actor": "h1n054ur",
+          "draft": false
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-pr-2",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "at": 1790244300000,
+        "event": {
+          "type": "review_requested",
+          "reviewer": "Arsh1a"
+        },
+        "reviewer": {
+          "login": "Arsh1a",
+          "state": "requested"
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-approve",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "commits": 3
+        },
+        "at": 1790247600000,
+        "event": {
+          "type": "approved",
+          "reviewer": "Arsh1a"
+        },
+        "reviewer": {
+          "login": "Arsh1a",
+          "state": "approved"
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-changes",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "commits": 3
+        },
+        "at": 1790247660000,
+        "event": {
+          "type": "changes_requested",
+          "reviewer": "mark",
+          "said": "Please split this up."
+        },
+        "reviewer": {
+          "login": "mark",
+          "state": "changes_requested"
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790247660000,
+      "reviewers": {
+        "Arsh1a": {
+          "state": "approved",
+          "at": 1790247600000
+        },
+        "mark": {
+          "state": "changes_requested",
+          "at": 1790247660000
+        }
+      },
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        },
+        {
+          "id": "d-pr-2",
+          "at": 1790244300000,
+          "event": {
+            "type": "review_requested",
+            "reviewer": "Arsh1a"
+          }
+        },
+        {
+          "id": "d-approve",
+          "at": 1790247600000,
+          "event": {
+            "type": "approved",
+            "reviewer": "Arsh1a"
+          }
+        },
+        {
+          "id": "d-changes",
+          "at": 1790247660000,
+          "event": {
+            "type": "changes_requested",
+            "reviewer": "mark",
+            "said": "Please split this up."
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1",
+        "d-pr-2",
+        "d-approve",
+        "d-changes"
+      ]
+    },
+    "phase": {
+      "phase": "changes_requested",
+      "by": [
+        "mark"
+      ]
+    }
+  }
+}

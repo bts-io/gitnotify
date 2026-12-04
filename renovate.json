@@ -1,0 +1,26 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended", "docker:pinDigests", ":dependencyDashboard"],
+  "timezone": "UTC",
+  "schedule": ["before 6am on monday"],
+  "automerge": false,
+  "dependencyDashboardTitle": "Dependency dashboard (Renovate)",
+  "ignorePaths": ["**/node_modules/**"],
+  "github-actions": {
+    "managerFilePatterns": ["/^\\.(?:forgejo|gitea|github)/workflows/[^/]+\\.ya?ml$/"]
+  },
+  "packageRules": [
+    {
+      "description": "One pull request for every minor, patch and digest update. Majors get their own.",
+      "matchUpdateTypes": ["minor", "patch", "digest", "pin", "pinDigest"],
+      "groupName": "minor and patch updates",
+      "groupSlug": "minor-patch"
+    },
+    {
+      "description": "actions/checkout stays on v4 until a move is tested.",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["actions/checkout"],
+      "allowedVersions": "<5"
+    }
+  ]
+}

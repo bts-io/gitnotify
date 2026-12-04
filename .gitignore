@@ -1,0 +1,19 @@
+node_modules
+.wrangler
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
+.env
+.env.*
+!selfhosted/.env.example
+selfhosted/config/
+*.log
+.DS_Store
+worker-configuration.d.ts
+coverage
+
+# Site build output and the docs collection generated from docs/
+/site/.astro/
+/site/.wrangler/
+/site/dist/
+/site/src/content/docs/docs/

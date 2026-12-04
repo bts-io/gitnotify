@@ -1,0 +1,63 @@
+---
+import MarketingLayout from "./MarketingLayout.astro";
+
+interface Props {
+  frontmatter: {
+    title: string;
+    description: string;
+  };
+}
+
+const { title, description } = Astro.props.frontmatter;
+---
+
+<MarketingLayout pageTitle={title} pageDescription={description}>
+  <article class="rail policy" aria-labelledby="policy-title">
+    <header>
+      <h1 id="policy-title" class="display-2">{title}</h1>
+      <p class="fine">Last updated <time datetime="2026-12-04">4 December 2026</time></p>
+    </header>
+    <div class="policy-content"><slot /></div>
+  </article>
+</MarketingLayout>
+
+<style>
+  .policy {
+    max-width: 44rem;
+    padding-block: clamp(2.75rem, 8vw, 6rem);
+    line-height: 1.75;
+    overflow-wrap: anywhere;
+  }
+  .policy header {
+    padding-bottom: 1.5rem;
+    border-bottom: 1px solid var(--line);
+    margin-bottom: 1.5rem;
+  }
+  .fine {
+    margin-top: 0.75rem;
+  }
+  .policy-content > :global(* + *) {
+    margin-top: 1rem;
+  }
+  .policy-content :global(h2) {
+    margin-top: 2.25rem;
+    font-size: 1.375rem;
+    line-height: 1.3;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    scroll-margin-top: 5rem;
+  }
+  .policy-content :global(ul) {
+    padding-inline-start: 1.25rem;
+  }
+  .policy-content :global(li + li) {
+    margin-top: 0.5rem;
+  }
+  .policy-content :global(a) {
+    text-decoration-color: var(--accent);
+    text-underline-offset: 0.2em;
+  }
+  .policy-content :global(a:hover) {
+    color: var(--accent);
+  }
+</style>

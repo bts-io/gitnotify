@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: GitHub Discussions
+    url: https://github.com/bts-io/gitnotify/discussions
+    about: Ask questions about setting up or using GitNotify.
+  - name: GitNotify docs
+    url: https://gitnotify.app/docs/
+    about: Find setup guides, reference material and troubleshooting steps.
+  - name: Private vulnerability reporting
+    url: https://github.com/bts-io/gitnotify/security/advisories/new
+    about: Report a security vulnerability privately.

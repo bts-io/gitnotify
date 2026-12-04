@@ -1,0 +1,31 @@
+{
+  "name": "core/route-no-repository-unparsed",
+  "kind": "core.route",
+  "description": "A payload without a repository.",
+  "input": {
+    "settings": {
+      "repoId": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "ciPath": ".github/workflows/ci.yml",
+      "deployPath": ".github/workflows/deploy.yml",
+      "sites": {
+        "production": "https://shipyard-web.fly.dev",
+        "staging": "https://shipyard-web-staging.fly.dev"
+      },
+      "branches": {
+        "main": "production",
+        "staging": "staging"
+      }
+    },
+    "event": "ping",
+    "delivery": "delivery-no-repository-unparsed",
+    "payload": {
+      "zen": "Keep it logically awesome."
+    },
+    "now": 1790251200000
+  },
+  "output": {
+    "kind": "ignored",
+    "reason": "unparsed"
+  }
+}

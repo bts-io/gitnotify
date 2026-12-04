@@ -1,0 +1,101 @@
+{
+  "name": "discord/run-deploy-cancelled",
+  "kind": "render.run",
+  "description": "A cancelled deploy.",
+  "input": {
+    "platform": "discord",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "completed",
+          "conclusion": "cancelled",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "cancelled",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commitKnown": false,
+        "pr": 43,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 7041664,
+        "components": [
+          {
+            "type": 10,
+            "content": "### ⚪ Deploy to production · Merge pull request \\#43 from Northwind\\-Co\\-Software/staging\n**cancelled** · run #57 · by Arsh1a · started <t:1790244000:R> · took 3m 12s\nfrom #43"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "⏹️ **Deploy** · cancelled"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "View run",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR #43",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/43"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

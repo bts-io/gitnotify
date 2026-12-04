@@ -1,0 +1,33 @@
+name: Feature request
+description: Suggest a change to GitNotify.
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: How should GitNotify behave?
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What else have you tried or considered?
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Which platforms would this change affect?
+      multiple: true
+      options:
+        - Discord
+        - Slack
+        - Telegram
+        - Email digest
+        - GitHub App
+        - Other or unsure
+    validations:
+      required: true

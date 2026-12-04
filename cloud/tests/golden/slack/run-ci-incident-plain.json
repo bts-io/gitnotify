@@ -1,0 +1,152 @@
+{
+  "name": "slack/run-ci-incident-plain",
+  "kind": "render.run",
+  "description": "The same incident without interactive buttons.",
+  "input": {
+    "platform": "slack",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9101": {
+          "id": 9101,
+          "name": "Lint",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244005000,
+          "completedAt": 1790244040000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9101",
+          "seen": 1790244040000
+        },
+        "9102": {
+          "id": 9102,
+          "name": "Unit tests",
+          "status": "completed",
+          "conclusion": "failure",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "failedStep": "Run vitest",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9102",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2",
+        "d-run-3"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      },
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "status": "open",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 1,
+        "firstFailure": 57
+      }
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#7f1d1d",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔴 CI on `main`*\n*Add the billing page*\n*failure*\n🔧 *owner: Arsh1a* · from #12 by h1n054ur, merged by Arsh1a",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "run #57 · by Arsh1a · started <!date^1790244000^{date_short_pretty} at {time}|2026-09-24 10:00 UTC> · took 3m 12s",
+                "verbatim": true
+              },
+              {
+                "type": "mrkdwn",
+                "text": "`abcdef1` Add the billing page",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "✅ *Lint* · 35s\n❌ *Unit tests* · 48s · failed at “Run vitest”",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "View run",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Commit",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12",
+                "action_id": "link-1"
+              }
+            ]
+          }
+        ],
+        "fallback": "🔴 CI on main"
+      }
+    ]
+  }
+}

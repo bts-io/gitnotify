@@ -1,0 +1,23 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Your GitNotify email relay: it runs in YOUR Cloudflare account and sends from YOUR domain. See README.md.
+  "name": "gitnotify-email-relay",
+  "main": "./src/index.ts",
+  "compatibility_date": "2026-09-21",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+
+  // Sends through Cloudflare Email Service. To lock it down further, list your recipients here as well:
+  //   "send_email": [{ "name": "EMAIL", "allowed_destination_addresses": ["you@example.com"] }]
+  // Cloudflare then refuses any other address, whatever the code does. On the Workers Free plan this list is
+  // required, and each address must be a verified Email Routing destination (README → "Free or paid").
+  "send_email": [{ "name": "EMAIL" }],
+
+  // Delivery ids already handled, so a replayed request is refused. Created for you on first deploy.
+  "kv_namespaces": [{ "binding": "SEEN" }],
+
+  "vars": {
+    // At most this many emails per recipient per day, whatever GitNotify asks.
+    "DAILY_CAP": "6"
+  }
+}

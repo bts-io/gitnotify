@@ -1,0 +1,65 @@
+{
+  "name": "core/apply-run-job-out-of-order",
+  "kind": "core.apply",
+  "description": "A completed job is not moved back by its older in-progress event.",
+  "input": {
+    "entity": "run",
+    "state": null,
+    "ids": {
+      "runId": 555,
+      "attempt": 1
+    },
+    "facts": [
+      {
+        "kind": "run",
+        "id": "d-run-1",
+        "at": 1790244058000,
+        "job": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001"
+        }
+      },
+      {
+        "kind": "run",
+        "id": "d-late-job",
+        "at": 1790244010000,
+        "job": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "in_progress",
+          "startedAt": 1790244010000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001"
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-late-job"
+      ]
+    },
+    "visible": false
+  }
+}

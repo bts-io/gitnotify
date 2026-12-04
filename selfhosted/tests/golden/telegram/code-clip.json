@@ -1,0 +1,12 @@
+{
+  "name": "telegram/code-clip",
+  "kind": "render.text",
+  "description": "Inline code clipped.",
+  "input": {
+    "platform": "telegram",
+    "fn": "code",
+    "text": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "max": 10
+  },
+  "output": "<code>bbbbbbbbb…</code>"
+}

@@ -1,0 +1,110 @@
+{
+  "name": "core/ownership-take",
+  "kind": "core.ownership",
+  "description": "Someone takes an incident: run and PR facts, no intent (they clicked it themselves).",
+  "input": {
+    "row": {
+      "id": 1,
+      "key": "1234567890:ci:main",
+      "repo_id": 1234567890,
+      "repo": "Northwind-Co-Software/shipyard",
+      "kind": "ci",
+      "scope": "main",
+      "label": null,
+      "status": "open",
+      "owner": "h1n054ur",
+      "merger": "Arsh1a",
+      "author": "h1n054ur",
+      "pr": 12,
+      "pr_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+      "first_run": "run:1234567890:601:1",
+      "first_number": 57,
+      "last_run": "run:1234567890:602:1",
+      "failures": 2,
+      "opened_at": 1790244000000,
+      "resolved_run": null,
+      "resolved_number": null,
+      "resolved_at": null,
+      "updated_at": 1790244000000
+    },
+    "interaction": "i-1",
+    "clicker": "h1n054ur",
+    "newOwner": "h1n054ur"
+  },
+  "output": {
+    "facts": [
+      {
+        "entity": "run:1234567890:601:1",
+        "repoId": 1234567890,
+        "runId": 601,
+        "attempt": 1,
+        "fact": {
+          "kind": "run",
+          "id": "own:i-1:run:1234567890:601:1",
+          "at": 1790251200000,
+          "incident": {
+            "id": 1,
+            "kind": "ci",
+            "scope": "main",
+            "status": "open",
+            "owner": "h1n054ur",
+            "merger": "Arsh1a",
+            "author": "h1n054ur",
+            "pr": 12,
+            "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+            "failures": 2,
+            "firstFailure": 57
+          }
+        }
+      },
+      {
+        "entity": "run:1234567890:602:1",
+        "repoId": 1234567890,
+        "runId": 602,
+        "attempt": 1,
+        "fact": {
+          "kind": "run",
+          "id": "own:i-1:run:1234567890:602:1",
+          "at": 1790251200000,
+          "incident": {
+            "id": 1,
+            "kind": "ci",
+            "scope": "main",
+            "status": "open",
+            "owner": "h1n054ur",
+            "merger": "Arsh1a",
+            "author": "h1n054ur",
+            "pr": 12,
+            "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+            "failures": 2,
+            "firstFailure": 57
+          }
+        }
+      },
+      {
+        "entity": "pr:1234567890:12",
+        "repoId": 1234567890,
+        "fact": {
+          "kind": "pr",
+          "id": "own:i-1:pr",
+          "at": 1790251200000,
+          "pr": {
+            "repo": "Northwind-Co-Software/shipyard",
+            "repoId": 1234567890,
+            "number": 12,
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+          },
+          "event": {
+            "type": "incident_owner",
+            "kind": "ci",
+            "scope": "main",
+            "by": "h1n054ur",
+            "to": "h1n054ur"
+          },
+          "onlyIfExists": true
+        }
+      }
+    ],
+    "intents": []
+  }
+}

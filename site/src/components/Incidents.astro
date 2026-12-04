@@ -1,0 +1,217 @@
+---
+// Four moments of one incident. Each step button shows that moment on the card; without JavaScript the list reads as
+// prose and the card shows the open incident.
+const flow = [
+  { title: "A run fails", body: "CI or a deploy breaks on a pushed branch or an environment. GitNotify opens an incident." },
+  { title: "It has an owner", body: "Whoever merged the change, or else whoever pushed it. They are told, and the PR's author gets an FYI." },
+  { title: "Take it or hand it over", body: "Buttons on the card: I'll take it, Hand to a teammate, Hand back. More failures say \"still failing\" without pinging anyone." },
+  { title: "Green again", body: "The next passing run resolves it. The cards say who fixed it, and the owner hears it is over." },
+];
+
+type Job = { name: string; state: "ok" | "fail" | "skip"; time: string; note?: string };
+type Moment = {
+  status: "failed" | "passed";
+  label: string;
+  run: string;
+  meta: string;
+  jobs: Job[];
+  incident: { tone: "open" | "resolved"; head: string; owner: string; ownerNote: string; age: string };
+  buttons: string[];
+  ping: { loud: boolean; text: string };
+};
+
+const failing: Job[] = [
+  { name: "build", state: "ok", time: "1m 48s" },
+  { name: "migrate", state: "ok", time: "22s" },
+  { name: "deploy", state: "fail", time: "1m 54s", note: "failed at Upload assets" },
+  { name: "smoke", state: "skip", time: "skipped" },
+];
+const moments: Moment[] = [
+  {
+    status: "failed", label: "Deploy failed", run: "Deploy #319 · production", meta: "Merge pull request #151 · maya", jobs: failing,
+    incident: { tone: "open", head: "Incident open", owner: "maya", ownerNote: "merged #151", age: "just now · 1 failed run" },
+    buttons: ["I'll take it", "Hand to…", "View run"],
+    ping: { loud: false, text: "Incident opened for production." },
+  },
+  {
+    status: "failed", label: "Deploy failed", run: "Deploy #319 · production", meta: "Merge pull request #151 · maya", jobs: failing,
+    incident: { tone: "open", head: "Incident open", owner: "maya", ownerNote: "merged #151", age: "1 min · 1 failed run" },
+    buttons: ["I'll take it", "Hand to…", "View run"],
+    ping: { loud: true, text: "maya was mentioned · lee, the PR's author, got an FYI" },
+  },
+  {
+    status: "failed", label: "Deploy failed", run: "Deploy #320 · production", meta: "Merge pull request #152 · priya", jobs: failing,
+    incident: { tone: "open", head: "Incident open · still failing", owner: "jonas", ownerNote: "took it", age: "9 min · 2 failed runs" },
+    buttons: ["Hand back to lee", "Hand to…", "View run"],
+    ping: { loud: false, text: "jonas pressed I'll take it. The second failure pinged nobody." },
+  },
+  {
+    status: "passed", label: "Deployed", run: "Deploy #321 · production", meta: "Merge pull request #153 · jonas",
+    jobs: [
+      { name: "build", state: "ok", time: "1m 51s" },
+      { name: "migrate", state: "ok", time: "20s" },
+      { name: "deploy", state: "ok", time: "2m 02s" },
+      { name: "smoke", state: "ok", time: "38s" },
+    ],
+    incident: { tone: "resolved", head: "Resolved · fixed by run #321", owner: "jonas", ownerNote: "owner", age: "22 min · 2 failed runs" },
+    buttons: ["View run", "Open site"],
+    ping: { loud: true, text: "jonas was told it is fixed" },
+  },
+];
+const start = 1;
+const now = moments[start];
+const mark = { ok: "✓", fail: "✕", skip: "–" } as const;
+---
+
+<section id="incidents" class="section section-band" aria-labelledby="incidents-title">
+  <div class="rail">
+  <div class="band split">
+    <div class="split-copy">
+      <h2 id="incidents-title" class="display-2">When main breaks, <span class="accent">someone has it.</span></h2>
+      <p class="lede">A red build that everyone can see is a red build nobody fixes. GitNotify names an owner the moment it breaks.</p>
+      <ol class="flow" role="list" data-flow>
+        {flow.map(({ title, body }, index) => (
+          <li data-flow-step={index} aria-current={index === start ? "step" : undefined}>
+            <span class="flow-num" aria-hidden="true">{String(index + 1).padStart(2, "0")}</span>
+            <div>
+              <h3><button type="button" class="flow-button" data-goto={index} disabled>{title}</button></h3>
+              <p>{body}</p>
+            </div>
+            <span class="flow-progress" aria-hidden="true"></span>
+          </li>
+        ))}
+      </ol>
+    </div>
+    <div class="split-art" data-incident data-moments={JSON.stringify(moments)} data-start={start}>
+      <article class="gn-card gn-card-large" data-card data-status={now.status} aria-label="Example deploy card with an incident" aria-live="polite">
+        <header class="gn-card-head">
+          <span class="status-pill"><i aria-hidden="true"></i><span data-f="label">{now.label}</span></span>
+          <span class="gn-card-repo">acme/web</span>
+        </header>
+        <p class="gn-card-title" data-f="run">{now.run}</p>
+        <p class="gn-card-meta" data-f="meta">{now.meta}</p>
+        <ul class="gn-jobs" role="list" data-jobs>
+          {now.jobs.map((job) => (
+            <li data-state={job.state}><b aria-hidden="true">{mark[job.state]}</b><span>{job.name}{job.note && <em>{job.note}</em>}</span><time>{job.time}</time></li>
+          ))}
+        </ul>
+        <div class="incident" data-tone={now.incident.tone} data-incident-box>
+          <p class="incident-head"><span class="incident-dot" aria-hidden="true"></span><span data-f="head">{now.incident.head}</span></p>
+          <dl>
+            <div><dt>Owner</dt><dd><span data-f="owner">{now.incident.owner}</span> <span class="muted">(<span data-f="ownerNote">{now.incident.ownerNote}</span>)</span></dd></div>
+            <div><dt>Open for</dt><dd data-f="age">{now.incident.age}</dd></div>
+          </dl>
+        </div>
+        <p class="gn-card-buttons gn-card-buttons-strong" data-buttons>{now.buttons.map((label) => <span>{label}</span>)}</p>
+      </article>
+      <p class="demo-ping" data-ping data-loud={now.ping.loud ? "" : undefined}>
+        <span class="bell" aria-hidden="true"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9M10.3 21a1.94 1.94 0 0 0 3.4 0" /></svg></span>
+        <span data-f="ping">{now.ping.text}</span>
+      </p>
+      <p class="art-note">The buttons change GitNotify's owner only. Nothing in chat approves, merges, re-runs or deploys anything on GitHub.</p>
+    </div>
+  </div>
+  </div>
+</section>
+
+<script>
+  type Job = { name: string; state: "ok" | "fail" | "skip"; time: string; note?: string };
+  type Moment = {
+    status: string;
+    label: string;
+    run: string;
+    meta: string;
+    jobs: Job[];
+    incident: { tone: string; head: string; owner: string; ownerNote: string; age: string };
+    buttons: string[];
+    ping: { loud: boolean; text: string };
+  };
+  const mark = { ok: "✓", fail: "✕", skip: "–" };
+  const STEP_MS = 4200;
+
+  for (const art of document.querySelectorAll<HTMLElement>("[data-incident]")) {
+    const section = art.closest("section")!;
+    const moments: Moment[] = JSON.parse(art.dataset.moments ?? "[]");
+    const steps = Array.from(section.querySelectorAll<HTMLElement>("[data-flow-step]"));
+    const buttons = Array.from(section.querySelectorAll<HTMLButtonElement>("[data-goto]"));
+    const card = art.querySelector<HTMLElement>("[data-card]")!;
+    const box = art.querySelector<HTMLElement>("[data-incident-box]")!;
+    const ping = art.querySelector<HTMLElement>("[data-ping]")!;
+    const jobs = art.querySelector<HTMLElement>("[data-jobs]")!;
+    const actions = art.querySelector<HTMLElement>("[data-buttons]")!;
+    const field = (name: string) => art.querySelector<HTMLElement>(`[data-f="${name}"]`)!;
+    const reduced = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let index = Number(art.dataset.start ?? 0);
+    let auto = !reduced;
+    let visible = false;
+    let timer = 0;
+
+    function li(job: Job) {
+      const item = document.createElement("li");
+      item.dataset.state = job.state;
+      const b = document.createElement("b");
+      b.setAttribute("aria-hidden", "true");
+      b.textContent = mark[job.state];
+      const name = document.createElement("span");
+      name.textContent = job.name;
+      if (job.note) {
+        const em = document.createElement("em");
+        em.textContent = job.note;
+        name.append(em);
+      }
+      const time = document.createElement("time");
+      time.textContent = job.time;
+      item.append(b, name, time);
+      return item;
+    }
+
+    function show(next: number) {
+      index = next;
+      const m = moments[index];
+      card.dataset.status = m.status;
+      field("label").textContent = m.label;
+      field("run").textContent = m.run;
+      field("meta").textContent = m.meta;
+      field("head").textContent = m.incident.head;
+      field("owner").textContent = m.incident.owner;
+      field("ownerNote").textContent = m.incident.ownerNote;
+      field("age").textContent = m.incident.age;
+      field("ping").textContent = m.ping.text;
+      box.dataset.tone = m.incident.tone;
+      jobs.replaceChildren(...m.jobs.map(li));
+      actions.replaceChildren(...m.buttons.map((label) => Object.assign(document.createElement("span"), { textContent: label })));
+      ping.toggleAttribute("data-loud", m.ping.loud);
+      ping.classList.remove("is-ringing");
+      card.classList.remove("is-flash");
+      void card.offsetWidth;
+      card.classList.add("is-flash");
+      if (m.ping.loud) ping.classList.add("is-ringing");
+      steps.forEach((step, at) => {
+        if (at === index) step.setAttribute("aria-current", "step");
+        else step.removeAttribute("aria-current");
+        step.toggleAttribute("data-auto", auto && at === index);
+      });
+    }
+
+    function schedule() {
+      window.clearTimeout(timer);
+      steps.forEach((step, at) => step.toggleAttribute("data-auto", auto && visible && at === index));
+      if (auto && visible) timer = window.setTimeout(() => { show((index + 1) % moments.length); schedule(); }, STEP_MS);
+    }
+
+    section.dataset.interactive = "";
+    for (const button of buttons) {
+      button.disabled = false;
+      // Choosing a step stops the tour, so the reader stays where they chose.
+      button.addEventListener("click", () => {
+        auto = false;
+        show(Number(button.dataset.goto));
+        schedule();
+      });
+    }
+    new IntersectionObserver(([entry]) => {
+      visible = entry.isIntersecting;
+      schedule();
+    }, { threshold: 0.4 }).observe(art);
+  }
+</script>

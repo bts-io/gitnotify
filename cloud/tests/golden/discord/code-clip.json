@@ -1,0 +1,12 @@
+{
+  "name": "discord/code-clip",
+  "kind": "render.text",
+  "description": "Inline code clipped.",
+  "input": {
+    "platform": "discord",
+    "fn": "code",
+    "text": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+    "max": 10
+  },
+  "output": "`bbbbbbbbb…`"
+}

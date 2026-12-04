@@ -1,0 +1,53 @@
+{
+  "display_information": {
+    "name": "GitNotify",
+    "description": "GitHub activity and incidents in Slack",
+    "background_color": "#171717"
+  },
+  "features": {
+    "bot_user": {
+      "display_name": "GitNotify",
+      "always_online": false
+    },
+    "slash_commands": [
+      {
+        "command": "/gitnotify",
+        "url": "https://your.host/slack/commands",
+        "description": "GitHub activity, incidents, and digests",
+        "usage_hint": "help",
+        "should_escape": false
+      }
+    ]
+  },
+  "oauth_config": {
+    "redirect_urls": [
+      "https://your.host/slack/oauth"
+    ],
+    "scopes": {
+      "bot": [
+        "chat:write",
+        "commands",
+        "im:write",
+        "groups:read",
+        "groups:write",
+        "users:read"
+      ]
+    }
+  },
+  "settings": {
+    "event_subscriptions": {
+      "request_url": "https://your.host/slack/events",
+      "bot_events": [
+        "app_uninstalled",
+        "tokens_revoked"
+      ]
+    },
+    "interactivity": {
+      "is_enabled": true,
+      "request_url": "https://your.host/slack/interactions"
+    },
+    "org_deploy_enabled": false,
+    "socket_mode_enabled": false,
+    "token_rotation_enabled": false
+  }
+}

@@ -1,0 +1,25 @@
+services:
+  gitnotify:
+    image: ghcr.io/bts-io/gitnotify:latest
+    # Replace the image line with this to build locally.
+    # build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    env_file: .env
+    volumes:
+      - gitnotify-data:/data
+    restart: unless-stopped
+
+  cloudflared:
+    image: cloudflare/cloudflared:2026.11.2
+    restart: unless-stopped
+    command: tunnel --config /etc/cloudflared/config.yml run
+    volumes:
+      - ./config/cloudflared:/etc/cloudflared
+    profiles:
+      - tunnel
+    depends_on:
+      - gitnotify
+
+volumes:
+  gitnotify-data:

@@ -1,0 +1,33 @@
+{
+  "name": "gitnotify-site",
+  "license": "GPL-3.0-or-later",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "sync:docs": "node scripts/sync-docs.mjs",
+    "dev": "bun run sync:docs && astro dev",
+    "check": "bun run sync:docs && astro check",
+    "build": "bun run sync:docs && astro build",
+    "check:links": "node scripts/check-links.mjs",
+    "verify": "bun run sync:docs && astro check && astro build && bun run check:links",
+    "deploy": "wrangler deploy"
+  },
+  "dependencies": {
+    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/starlight": "~0.37.7",
+    "@fontsource-variable/jetbrains-mono": "^5.2.8",
+    "@fontsource-variable/manrope": "^5.2.8",
+    "astro": "^5.18.2",
+    "sharp": "^0.34.5"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^5.9.3",
+    "wrangler": "^4.166.0"
+  }
+}

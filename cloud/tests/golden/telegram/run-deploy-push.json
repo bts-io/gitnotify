@@ -1,0 +1,70 @@
+{
+  "name": "telegram/run-deploy-push",
+  "kind": "render.run",
+  "description": "A pushed deploy: commit and branch shown.",
+  "input": {
+    "platform": "telegram",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9001": {
+          "id": 9001,
+          "name": "Deploy",
+          "status": "completed",
+          "conclusion": "success",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9001",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy",
+        "number": 58,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      }
+    }
+  },
+  "output": {
+    "text": "<b>🟢 Deploy</b>\n<b>success</b> · run #58 · by Arsh1a · started <tg-time unix=\"1790244000\" format=\"r\">2026-09-24 10:00 UTC</tg-time> · took 3m 12s\n<code>abcdef1</code> Add the billing page · <code>main</code>\n\n✅ <b>Deploy</b> · 48s\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "View run",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555"
+          },
+          {
+            "text": "Commit",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12"
+          },
+          {
+            "text": "Open site",
+            "url": "https://shipyard-web.fly.dev"
+          }
+        ]
+      ]
+    }
+  }
+}

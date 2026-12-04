@@ -1,0 +1,11 @@
+{
+  "name": "discord/text-injection",
+  "kind": "render.text",
+  "description": "Mentions, markup and HTML from GitHub.",
+  "input": {
+    "platform": "discord",
+    "fn": "text",
+    "text": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur"
+  },
+  "output": "\\*\\*bold\\*\\* \\@everyone \\<\\@123\\> \\<!channel\\> \\<script\\>alert\\(1\\)\\</script\\> & \\[x\\]\\(https\\://evil\\) \\`tick\\` \\@h1n054ur"
+}

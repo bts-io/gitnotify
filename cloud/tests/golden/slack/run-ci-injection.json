@@ -1,0 +1,128 @@
+{
+  "name": "slack/run-ci-injection",
+  "kind": "render.run",
+  "description": "Hostile title, branch, commit, job and step names.",
+  "input": {
+    "platform": "slack",
+    "state": {
+      "kind": "run",
+      "runId": 555,
+      "attempt": 1,
+      "jobs": {
+        "9105": {
+          "id": 9105,
+          "name": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+          "status": "completed",
+          "conclusion": "failure",
+          "startedAt": 1790244010000,
+          "completedAt": 1790244058000,
+          "failedStep": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur step",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9105",
+          "seen": 1790244058000
+        }
+      },
+      "applied": [
+        "d-run-1",
+        "d-run-2"
+      ],
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "fix/`x`<y>",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "fix/`x`<y>"
+      }
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#7f1d1d",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔴 CI on `fix/x&lt;y&gt;`*\n***bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur*\n*failure*",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "run #57 · by Arsh1a · started <!date^1790244000^{date_short_pretty} at {time}|2026-09-24 10:00 UTC> · took 3m 12s",
+                "verbatim": true
+              },
+              {
+                "type": "mrkdwn",
+                "text": "`abcdef1` **bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @h1n054ur",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "divider"
+          },
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "❌ ***bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://ev…* · 48s · failed at “**bold** @everyone &lt;@123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://ev…”",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "View run",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Commit",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12",
+                "action_id": "link-1"
+              }
+            ]
+          }
+        ],
+        "fallback": "🔴 CI on fix/x&lt;y&gt;"
+      }
+    ]
+  }
+}

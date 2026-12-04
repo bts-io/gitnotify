@@ -1,0 +1,126 @@
+{
+  "name": "discord/digest-personal",
+  "kind": "render.digest",
+  "description": "A personal digest for h1n054ur: only what involves them. Rendered at a slot in Australia/Sydney.",
+  "input": {
+    "platform": "discord",
+    "digest": {
+      "at": 1790251200000,
+      "since": 1790164800000,
+      "reader": "h1n054ur",
+      "open": [
+        {
+          "id": 2,
+          "repo": "Northwind-Co-Software/shipyard",
+          "kind": "deploy",
+          "scope": "production",
+          "label": "Deploy to production",
+          "owner": "h1n054ur",
+          "failures": 1,
+          "openedAt": 1790071200000,
+          "yours": true
+        }
+      ],
+      "resolved": [
+        {
+          "id": 3,
+          "repo": "Northwind-Co-Software/shipyard",
+          "kind": "ci",
+          "scope": "main",
+          "owner": "h1n054ur",
+          "failures": 1,
+          "openedAt": 1790233200000,
+          "resolvedAt": 1790244000000,
+          "resolvedNumber": 60,
+          "yours": true
+        }
+      ],
+      "reviews": [
+        {
+          "repo": "Northwind-Co-Software/shipyard",
+          "number": 14,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/14",
+          "author": "mark",
+          "people": [
+            "h1n054ur"
+          ],
+          "since": 1790250000000
+        }
+      ],
+      "changes": [
+        {
+          "repo": "Northwind-Co-Software/shipyard",
+          "number": 13,
+          "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/13",
+          "author": "h1n054ur",
+          "people": [
+            "mark"
+          ],
+          "since": 1790157600000
+        }
+      ]
+    },
+    "tz": "Australia/Sydney",
+    "slot": 1790251200000
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 8330525,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 📬 Your GitNotify digest · Thursday 22:00\n🔴 1 broken · 👀 1 waiting for review · 🔧 1 PR with changes requested · ✅ 1 fixed"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "**🔴 Broken, and yours to fix**\n• Deploy to production in Northwind\\-Co\\-Software/shipyard · owner h1n054ur · broken 2d 2h · 1 failed run"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "**👀 Waiting for your review**\n• Northwind\\-Co\\-Software/shipyard #14 Add the billing page · by mark · asked h1n054ur · 20m"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "**🔧 Your PRs with changes requested**\n• Northwind\\-Co\\-Software/shipyard #13 \\*\\*bold\\*\\* \\@everyone \\<\\@123\\> \\<!channel\\> \\<script\\>alert\\(1\\)\\</script\\> & \\[x\\]\\(https\\://evil\\) \\`tick\\`… · by h1n054ur · by mark · 26h 0m"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 10,
+            "content": "**✅ Fixed since the last digest**\n• CI on `main` in Northwind\\-Co\\-Software/shipyard · fixed by run #60"
+          },
+          {
+            "type": 10,
+            "content": "-# Australia/Sydney · `/digest me` changes it"
+          }
+        ]
+      }
+    ]
+  }
+}

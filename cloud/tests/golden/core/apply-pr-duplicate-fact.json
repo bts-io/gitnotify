@@ -1,0 +1,105 @@
+{
+  "name": "core/apply-pr-duplicate-fact",
+  "kind": "core.apply",
+  "description": "The same delivery applied twice changes nothing the second time.",
+  "input": {
+    "entity": "pr",
+    "state": null,
+    "facts": [
+      {
+        "kind": "pr",
+        "id": "d-pr-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "at": 1790244000000,
+        "event": {
+          "type": "opened",
+          "actor": "h1n054ur",
+          "draft": false
+        }
+      },
+      {
+        "kind": "pr",
+        "id": "d-pr-1",
+        "pr": {
+          "repo": "Northwind-Co-Software/shipyard",
+          "repoId": 1234567890,
+          "number": 12,
+          "title": "Add the billing page",
+          "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+          "author": "h1n054ur",
+          "base": "main",
+          "head": "feat/billing",
+          "draft": false,
+          "status": "open",
+          "additions": 120,
+          "deletions": 8,
+          "changedFiles": 5,
+          "commits": 3
+        },
+        "at": 1790244000000,
+        "event": {
+          "type": "opened",
+          "actor": "h1n054ur",
+          "draft": false
+        }
+      }
+    ]
+  },
+  "output": {
+    "state": {
+      "kind": "pr",
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "snapshotAt": 1790244000000,
+      "reviewers": {},
+      "teams": [],
+      "timeline": [
+        {
+          "id": "d-pr-1",
+          "at": 1790244000000,
+          "event": {
+            "type": "opened",
+            "actor": "h1n054ur",
+            "draft": false
+          }
+        }
+      ],
+      "earlier": 0,
+      "applied": [
+        "d-pr-1"
+      ]
+    },
+    "phase": {
+      "phase": "open"
+    }
+  }
+}

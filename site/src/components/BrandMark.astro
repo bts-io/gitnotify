@@ -1,0 +1,66 @@
+---
+// The street bird and the lettering, both traced from the brand sheet (assets/logo.svg, assets/wordmark.svg).
+// The bird is a bust, cut flat at the bottom, so it never floats: like the banners, it rises from an edge. The bar that
+// holds the lockup sets --perch-drop, the distance from the lockup's bottom to its bottom line, and the bird sits on it.
+// With `reveal` (the top bars) the bird stands alone and the lettering slides out from behind it on hover or focus.
+interface Props { reveal?: boolean }
+const { reveal = false } = Astro.props;
+---
+
+<span class:list={["lockup", { reveal }]}>
+  <span class="lockup-perch"><img src="/logo.svg" alt="" width="387" height="278" /></span>
+  <span class="lockup-name" aria-hidden="true"></span>
+</span>
+
+<style>
+  .lockup {
+    --perch-size: 3.2rem;
+    --perch-sink: 4px;
+    display: inline-flex; align-items: center; gap: 0.6rem;
+    height: 2rem; min-width: 0; color: inherit;
+  }
+  /* The perch reserves the bird's width; the clip cuts the bird off at the bar's line, so a few pixels of it always
+     sit below the line, out of sight, and it can rise on hover without its cut edge showing. */
+  .lockup-perch {
+    position: relative; flex: none; align-self: stretch;
+    width: calc(var(--perch-size) * 387 / 278);
+    clip-path: inset(-4rem -1rem calc(-1 * var(--perch-drop, 0px)) -1rem);
+  }
+  .lockup-perch img {
+    position: absolute; left: 0; bottom: calc(-1 * var(--perch-drop, 0px) - var(--perch-sink));
+    display: block; width: 100%; height: auto;
+    transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+  }
+  .lockup:hover .lockup-perch img { transform: translateY(calc(1px - var(--perch-sink))); }
+  @media (prefers-reduced-motion: reduce) {
+    .lockup-perch img { transition: none; }
+  }
+  /* The lettering is a mask so it takes the theme's colour: aubergine on light, acid lime on dark.
+     The link around the lockup carries the name for screen readers. */
+  .lockup-name {
+    flex: none;
+    width: calc(1.9rem * 595 / 154);
+    height: 1.9rem;
+    background: light-dark(#3c0455, #c6ff3c);
+    -webkit-mask: url("/wordmark.svg") center / contain no-repeat;
+    mask: url("/wordmark.svg") center / contain no-repeat;
+  }
+  /* Revealed, the lettering grows from no width with its mask pinned left, so it wipes in letter by letter just after
+     the bird rises. The negative margin takes back the gap while it is hidden. */
+  .reveal .lockup-name {
+    width: 0; margin-left: -0.6rem; opacity: 0;
+    -webkit-mask-position: left center; mask-position: left center;
+    -webkit-mask-size: calc(1.9rem * 595 / 154) 1.9rem; mask-size: calc(1.9rem * 595 / 154) 1.9rem;
+    transition: width 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.05s, margin-left 0.4s cubic-bezier(0.2, 0.8, 0.2, 1) 0.05s, opacity 0.2s 0.05s;
+  }
+  .reveal:hover .lockup-name, :global(a:focus-visible) > .reveal .lockup-name {
+    width: calc(1.9rem * 595 / 154); margin-left: 0; opacity: 1;
+  }
+  :global(a:focus-visible) > .reveal .lockup-perch img { transform: translateY(calc(1px - var(--perch-sink))); }
+  @media (prefers-reduced-motion: reduce) {
+    .reveal .lockup-name { transition: none; }
+  }
+  @media (max-width: 22.4375rem) {
+    .lockup-name { display: none; }
+  }
+</style>

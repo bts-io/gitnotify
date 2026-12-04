@@ -1,0 +1,103 @@
+{
+  "name": "core/route-job-failed-step",
+  "kind": "core.route",
+  "description": "A failed job: the first failed step's name travels.",
+  "input": {
+    "settings": {
+      "repoId": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "ciPath": ".github/workflows/ci.yml",
+      "deployPath": ".github/workflows/deploy.yml",
+      "sites": {
+        "production": "https://shipyard-web.fly.dev",
+        "staging": "https://shipyard-web-staging.fly.dev"
+      },
+      "branches": {
+        "main": "production",
+        "staging": "staging"
+      }
+    },
+    "event": "workflow_job",
+    "delivery": "delivery-job-failed-step",
+    "payload": {
+      "action": "completed",
+      "workflow_job": {
+        "id": 9102,
+        "run_id": 555,
+        "run_attempt": 1,
+        "workflow_name": "Deploy to production · Merge pull request #43 from Northwind-Co-Software/staging",
+        "name": "Unit tests",
+        "status": "completed",
+        "conclusion": "failure",
+        "started_at": "2026-09-24T10:00:10Z",
+        "completed_at": "2026-09-24T10:00:58Z",
+        "html_url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9102",
+        "steps": [
+          {
+            "name": "Set up job",
+            "status": "completed",
+            "conclusion": "success",
+            "number": 1
+          },
+          {
+            "name": "Run vitest",
+            "status": "completed",
+            "conclusion": "failure",
+            "number": 2
+          }
+        ]
+      },
+      "repository": {
+        "id": 1234567890,
+        "name": "shipyard",
+        "full_name": "Northwind-Co-Software/shipyard",
+        "private": true,
+        "owner": {
+          "login": "Northwind-Co-Software"
+        }
+      },
+      "installation": {
+        "id": 42
+      },
+      "sender": {
+        "login": "h1n054ur",
+        "id": 78293294,
+        "type": "User",
+        "html_url": "https://github.com/h1n054ur"
+      }
+    },
+    "now": 1790251200000
+  },
+  "output": {
+    "kind": "work",
+    "repo": {
+      "id": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "installationId": 42
+    },
+    "facts": [
+      {
+        "entity": "run:1234567890:555:1",
+        "repoId": 1234567890,
+        "runId": 555,
+        "attempt": 1,
+        "fact": {
+          "kind": "run",
+          "id": "delivery-job-failed-step",
+          "at": 1790244058000,
+          "job": {
+            "id": 9102,
+            "name": "Unit tests",
+            "status": "completed",
+            "conclusion": "failure",
+            "startedAt": 1790244010000,
+            "completedAt": 1790244058000,
+            "failedStep": "Run vitest",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555/job/9102"
+          }
+        }
+      }
+    ],
+    "intents": []
+  }
+}

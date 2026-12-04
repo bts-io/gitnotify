@@ -1,0 +1,169 @@
+{
+  "name": "slack/intent-incident-opened-owner-interactive",
+  "kind": "render.intent",
+  "description": "The owner's DM for a new CI incident, with ownership buttons for the linked people.",
+  "input": {
+    "platform": "slack",
+    "intent": {
+      "kind": "incident_opened",
+      "key": "incident:x:owner",
+      "to": {
+        "login": "Arsh1a"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "role": "owner",
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "owner": "Arsh1a",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstNumber": 57,
+        "openedAt": 1790244000000
+      },
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "ci",
+        "ignored": false,
+        "title": "Add the billing page",
+        "number": 57,
+        "status": "completed",
+        "conclusion": "failure",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "scope": "main"
+      },
+      "failedJobs": [
+        {
+          "name": "Unit tests",
+          "step": "Run vitest"
+        },
+        {
+          "name": "Lint"
+        }
+      ]
+    },
+    "options": {
+      "interactive": true,
+      "people": [
+        "Arsh1a",
+        "h1n054ur",
+        "mark"
+      ]
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#7f1d1d",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔴 CI on `main` failed: you own this*\nrun #57 · `abcdef1` Add the billing page\nfrom #12 by h1n054ur, merged by Arsh1a\n❌ *Unit tests* · failed at “Run vitest”\n❌ *Lint*\n_Fix it or hand it back. The incident closes itself on the next green run._",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "View run",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Open PR #12",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+                "action_id": "link-1"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Commit",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12",
+                "action_id": "link-2"
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "🔧 I'll take it",
+                  "emoji": true
+                },
+                "action_id": "own:take:7",
+                "value": "own:take:7",
+                "style": "primary"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "↩️ Hand back to h1n054ur",
+                  "emoji": true
+                },
+                "action_id": "own:give:h1n054ur:7",
+                "value": "own:give:h1n054ur:7"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "👉 Hand to mark",
+                  "emoji": true
+                },
+                "action_id": "own:give:mark:7",
+                "value": "own:give:mark:7"
+              }
+            ]
+          }
+        ],
+        "fallback": "🔴 CI on main failed: you own this"
+      }
+    ]
+  }
+}

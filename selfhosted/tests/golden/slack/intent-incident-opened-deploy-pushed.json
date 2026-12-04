@@ -1,0 +1,105 @@
+{
+  "name": "slack/intent-incident-opened-deploy-pushed",
+  "kind": "render.intent",
+  "description": "A deploy incident with no PR: the line says who pushed it, the buttons have no PR.",
+  "input": {
+    "platform": "slack",
+    "intent": {
+      "kind": "incident_opened",
+      "key": "incident:y:owner",
+      "to": {
+        "login": "h1n054ur"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "role": "owner",
+      "incident": {
+        "id": 8,
+        "kind": "deploy",
+        "scope": "production",
+        "label": "Deploy to production",
+        "owner": "h1n054ur",
+        "failures": 1,
+        "firstNumber": 57,
+        "openedAt": 1790244000000
+      },
+      "run": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "kind": "deploy",
+        "ignored": false,
+        "title": "Deploy",
+        "number": 58,
+        "status": "completed",
+        "conclusion": "success",
+        "branch": "main",
+        "sha": "abcdef1234567890abcdef1234567890abcdef12",
+        "commit": "Add the billing page",
+        "commitKnown": true,
+        "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+        "actor": "Arsh1a",
+        "startedAt": 1790244000000,
+        "updatedAt": 1790244192000,
+        "site": "https://shipyard-web.fly.dev",
+        "scope": "production"
+      },
+      "failedJobs": []
+    }
+  },
+  "output": {
+    "attachments": [
+      {
+        "color": "#7f1d1d",
+        "blocks": [
+          {
+            "type": "section",
+            "text": {
+              "type": "mrkdwn",
+              "text": "*🔴 Deploy to production failed: you own this*\nrun #58 · `abcdef1` Add the billing page\npushed by h1n054ur\n_Fix it or hand it back. The incident closes itself on the next green run._",
+              "verbatim": true
+            }
+          },
+          {
+            "type": "context",
+            "elements": [
+              {
+                "type": "mrkdwn",
+                "text": "Northwind-Co-Software/shipyard",
+                "verbatim": true
+              }
+            ]
+          },
+          {
+            "type": "actions",
+            "elements": [
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "View run",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/actions/runs/555",
+                "action_id": "link-0"
+              },
+              {
+                "type": "button",
+                "text": {
+                  "type": "plain_text",
+                  "text": "Commit",
+                  "emoji": true
+                },
+                "url": "https://github.com/Northwind-Co-Software/shipyard/commit/abcdef1234567890abcdef1234567890abcdef12",
+                "action_id": "link-1"
+              }
+            ]
+          }
+        ],
+        "fallback": "🔴 Deploy to production failed: you own this"
+      }
+    ]
+  }
+}

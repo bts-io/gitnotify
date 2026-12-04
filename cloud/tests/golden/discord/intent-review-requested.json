@@ -1,0 +1,81 @@
+{
+  "name": "discord/intent-review-requested",
+  "kind": "render.intent",
+  "description": "A review request DM with the PR's size.",
+  "input": {
+    "platform": "discord",
+    "intent": {
+      "kind": "review_requested",
+      "key": "d1:review:Arsh1a",
+      "to": {
+        "login": "Arsh1a",
+        "id": 42667460
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "Add the billing page",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/billing",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      }
+    }
+  },
+  "output": {
+    "flags": 32768,
+    "allowed_mentions": {
+      "parse": []
+    },
+    "components": [
+      {
+        "type": 17,
+        "accent_color": 16096779,
+        "components": [
+          {
+            "type": 10,
+            "content": "### 🟡 Review requested: #12\n**Add the billing page**\nh1n054ur → Arsh1a · `main` ← `feat/billing` · +120 −8 · 5 files"
+          },
+          {
+            "type": 10,
+            "content": "-# Northwind\\-Co\\-Software/shipyard"
+          },
+          {
+            "type": 14,
+            "divider": true,
+            "spacing": 1
+          },
+          {
+            "type": 1,
+            "components": [
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Review changes",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12/files"
+              },
+              {
+                "type": 2,
+                "style": 5,
+                "label": "Open PR",
+                "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

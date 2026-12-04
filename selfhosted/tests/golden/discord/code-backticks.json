@@ -1,0 +1,11 @@
+{
+  "name": "discord/code-backticks",
+  "kind": "render.text",
+  "description": "Backticks dropped from inline code, HTML escaped where the platform needs it.",
+  "input": {
+    "platform": "discord",
+    "fn": "code",
+    "text": "feat/`x`<b>&</b>"
+  },
+  "output": "`feat/x<b>&</b>`"
+}

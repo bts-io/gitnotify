@@ -1,0 +1,97 @@
+{
+  "name": "core/route-review-edited",
+  "kind": "core.route",
+  "description": "An edited review is unhandled.",
+  "input": {
+    "settings": {
+      "repoId": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "ciPath": ".github/workflows/ci.yml",
+      "deployPath": ".github/workflows/deploy.yml",
+      "sites": {
+        "production": "https://shipyard-web.fly.dev",
+        "staging": "https://shipyard-web-staging.fly.dev"
+      },
+      "branches": {
+        "main": "production",
+        "staging": "staging"
+      }
+    },
+    "event": "pull_request_review",
+    "delivery": "delivery-review-edited",
+    "payload": {
+      "action": "edited",
+      "review": {
+        "id": 9,
+        "user": {
+          "login": "Arsh1a",
+          "id": 42667460,
+          "type": "User",
+          "html_url": "https://github.com/Arsh1a"
+        },
+        "body": null,
+        "state": "approved",
+        "html_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-9",
+        "submitted_at": "2026-09-24T11:00:00Z"
+      },
+      "pull_request": {
+        "url": "https://api.github.com/repos/Northwind-Co-Software/shipyard/pulls/12",
+        "id": 1234,
+        "number": 12,
+        "state": "open",
+        "title": "Add the billing page",
+        "body": "Long description that must never reach logs.",
+        "html_url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "draft": false,
+        "user": {
+          "login": "h1n054ur",
+          "id": 78293294,
+          "type": "User",
+          "html_url": "https://github.com/h1n054ur"
+        },
+        "base": {
+          "ref": "main",
+          "sha": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+        },
+        "head": {
+          "ref": "feat/billing",
+          "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+        },
+        "merged": false,
+        "merged_by": null,
+        "commits": 3,
+        "created_at": "2026-09-24T10:00:00Z",
+        "updated_at": "2026-09-24T10:05:00Z",
+        "closed_at": null
+      },
+      "repository": {
+        "id": 1234567890,
+        "name": "shipyard",
+        "full_name": "Northwind-Co-Software/shipyard",
+        "private": true,
+        "owner": {
+          "login": "Northwind-Co-Software"
+        }
+      },
+      "installation": {
+        "id": 42
+      },
+      "sender": {
+        "login": "Arsh1a",
+        "id": 42667460,
+        "type": "User",
+        "html_url": "https://github.com/Arsh1a"
+      }
+    },
+    "now": 1790251200000
+  },
+  "output": {
+    "kind": "ignored",
+    "repo": {
+      "id": 1234567890,
+      "fullName": "Northwind-Co-Software/shipyard",
+      "installationId": 42
+    },
+    "reason": "unhandled"
+  }
+}

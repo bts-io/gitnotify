@@ -1,0 +1,19 @@
+---
+import { logo } from "../../site-config.mjs";
+import BrandMark from "./BrandMark.astro";
+---
+
+<a href="/" class="gitnotify-site-title" aria-label={`${logo.alt} home`}>
+  <BrandMark reveal />
+</a>
+
+<style>
+  .gitnotify-site-title {
+    display: flex;
+    align-items: center;
+    flex: 0 1 auto;
+    min-width: 0;
+    color: var(--sl-color-white);
+    text-decoration: none;
+  }
+</style>

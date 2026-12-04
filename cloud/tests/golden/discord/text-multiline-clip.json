@@ -1,0 +1,12 @@
+{
+  "name": "discord/text-multiline-clip",
+  "kind": "render.text",
+  "description": "Whitespace folded to one line, clipped to 20.",
+  "input": {
+    "platform": "discord",
+    "fn": "text",
+    "text": "line one\n\n  line two\tand three, longer",
+    "max": 20
+  },
+  "output": "line one line two a…"
+}

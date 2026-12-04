@@ -1,0 +1,28 @@
+---
+import InstallButtons from "./InstallButtons.astro";
+import LiveCard from "./LiveCard.astro";
+---
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="rail">
+    <div class="hero-copy">
+      <div class="hero-lead">
+        <h1 id="hero-title" class="display">Live cards. <span class="accent">Clear owners.</span></h1>
+        <p class="deck">
+          Every pull request, CI run and deploy gets one card in Discord, Slack or Telegram, edited as it changes. Only the
+          person who has to act is pinged. A broken run gets an owner.
+        </p>
+      </div>
+      <!-- The setup card: the two real steps, each a live install link. The bird peeks over its top edge. -->
+      <div class="setup">
+        <img class="setup-bird" src="/logo.svg" alt="" width="387" height="278" />
+        <div class="setup-card">
+          <h2 class="setup-title">Set up in two steps</h2>
+          <InstallButtons id="hero-install" steps />
+          <p class="setup-note">Free, no paid tier. <a class="quiet-link" href="/docs/getting-started/">Setup guide <span aria-hidden="true">→</span></a></p>
+        </div>
+      </div>
+    </div>
+    <LiveCard />
+  </div>
+</section>

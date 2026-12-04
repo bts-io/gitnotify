@@ -1,0 +1,71 @@
+{
+  "name": "telegram/intent-incident-handed-interactive",
+  "kind": "render.intent",
+  "description": "A hand-over DM, interactive, the author's button reads Hand back.",
+  "input": {
+    "platform": "telegram",
+    "intent": {
+      "kind": "incident_handed",
+      "key": "own:i1:handed",
+      "to": {
+        "login": "mark"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "by": "Arsh1a",
+      "incident": {
+        "id": 7,
+        "kind": "ci",
+        "scope": "main",
+        "owner": "mark",
+        "merger": "Arsh1a",
+        "author": "h1n054ur",
+        "pr": 12,
+        "prUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "failures": 2,
+        "firstNumber": 57,
+        "openedAt": 1790244000000
+      }
+    },
+    "options": {
+      "interactive": true,
+      "people": [
+        "Arsh1a",
+        "h1n054ur",
+        "mark"
+      ]
+    }
+  },
+  "output": {
+    "text": "<b>👉 Arsh1a handed you: CI on <code>main</code></b>\n2 failed runs since run #57\nfrom #12 by h1n054ur\n<i>Fix it or hand it on. It closes itself on the next green run of <code>main</code>.</i>\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "Open PR #12",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+          }
+        ],
+        [
+          {
+            "text": "🔧 I'll take it",
+            "callback_data": "own:take:7"
+          }
+        ],
+        [
+          {
+            "text": "👉 Hand to Arsh1a",
+            "callback_data": "own:give:Arsh1a:7"
+          },
+          {
+            "text": "↩️ Hand back to h1n054ur",
+            "callback_data": "own:give:h1n054ur:7"
+          }
+        ]
+      ]
+    }
+  }
+}

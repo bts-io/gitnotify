@@ -1,0 +1,57 @@
+{
+  "name": "telegram/intent-changes-requested-injection",
+  "kind": "render.intent",
+  "description": "Changes requested with a hostile review line: every platform escapes it.",
+  "input": {
+    "platform": "telegram",
+    "intent": {
+      "kind": "review_result",
+      "key": "d3:result:h1n054ur",
+      "to": {
+        "login": "h1n054ur"
+      },
+      "repo": {
+        "id": 1234567890,
+        "fullName": "Northwind-Co-Software/shipyard",
+        "installationId": 42
+      },
+      "pr": {
+        "repo": "Northwind-Co-Software/shipyard",
+        "repoId": 1234567890,
+        "number": 12,
+        "title": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+        "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12",
+        "author": "h1n054ur",
+        "base": "main",
+        "head": "feat/`evil`<b>",
+        "draft": false,
+        "status": "open",
+        "additions": 120,
+        "deletions": 8,
+        "changedFiles": 5,
+        "commits": 3
+      },
+      "state": "changes_requested",
+      "reviewer": "mark",
+      "said": "**bold** @everyone <@123> <!channel> <script>alert(1)</script> & [x](https://evil) `tick` @h1n054ur",
+      "reviewUrl": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-10"
+    }
+  },
+  "output": {
+    "text": "<b>🔴 Changes requested: #12</b>\n<b>**bold** @⁠everyone &lt;@⁠123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @⁠h1n054ur</b>\nby mark\n<blockquote>**bold** @⁠everyone &lt;@⁠123&gt; &lt;!channel&gt; &lt;script&gt;alert(1)&lt;/script&gt; &amp; [x](https://evil) `tick` @⁠h1n054ur</blockquote>\n\n<i>Northwind-Co-Software/shipyard</i>",
+    "reply_markup": {
+      "inline_keyboard": [
+        [
+          {
+            "text": "Open review",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12#pullrequestreview-10"
+          },
+          {
+            "text": "Open PR",
+            "url": "https://github.com/Northwind-Co-Software/shipyard/pull/12"
+          }
+        ]
+      ]
+    }
+  }
+}
