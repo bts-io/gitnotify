@@ -8,7 +8,12 @@ import { z } from "zod";
 
 const installationEvent = z.object({
   action: z.string(),
-  installation: z.object({ id: z.number(), account: z.object({ login: z.string() }).nullish() }),
+  installation: z.object({
+    id: z.number(),
+    account: z.object({ login: z.string() }).nullish(),
+    repository_selection: z.string().nullish(),
+  }),
+  repositories: z.array(z.object({ id: z.number() })).nullish(),
   repositories_removed: z.array(z.object({ id: z.number(), full_name: z.string() })).nullish(),
 });
 
@@ -43,18 +48,31 @@ export async function onInstallationEvent(
       )
       .bind(id, installation.account?.login ?? null, status, now)
       .run();
+  // Core stays free of the shared helpers, so the audit row (read by the operator notices) is written here.
+  const record = (what: string, subject = String(id)) =>
+    db
+      .prepare("INSERT INTO audit (at, actor, action, subject) VALUES (?, 'github', ?, ?)")
+      .bind(now, `install.${what}`, subject)
+      .run();
 
   if (event === "installation") {
     if (action === "deleted") {
       await setStatus("deleted");
+      await record("deleted");
       return { kind: "removed", installationId: id, repoIds: await repoIds() };
     }
     if (action === "suspend") {
       await setStatus("suspended");
+      await record("suspended");
       return { kind: "suspended", installationId: id, repoIds: await repoIds() };
     }
     if (action === "unsuspend" || action === "created" || action === "new_permissions_accepted") {
       await setStatus("active");
+      if (action === "created") {
+        const repos =
+          installation.repository_selection === "all" ? "all" : String(p.data.repositories?.length ?? 0);
+        await record("created", `${id}:${repos}`);
+      } else if (action === "unsuspend") await record("unsuspended");
       return action === "unsuspend"
         ? { kind: "unsuspended", installationId: id, repoIds: await repoIds() }
         : { kind: "none", installationId: id };

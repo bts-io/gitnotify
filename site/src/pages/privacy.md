@@ -2,6 +2,7 @@
 layout: ../layouts/PolicyLayout.astro
 title: Privacy Policy
 description: What hosted GitNotify receives, what it keeps, and how to access or delete your information.
+updated: "2026-12-08"
 ---
 
 Borderless Technology Solutions (BTS) operates hosted GitNotify at api.gitnotify.app and the website at gitnotify.app. For privacy questions or requests, email [support@gitnotify.app](mailto:support@gitnotify.app).
@@ -43,6 +44,8 @@ Discord webhook URLs, Slack bot tokens and email relay shared secrets are encryp
 
 Routine application logs record IDs and operational outcomes, such as whether a delivery was sent or dropped. They also include operational details such as event types, repository names and error descriptions. Cloudflare Workers records request and invocation details. A separate audit trail records when an administrative action happened, who acted and what it affected.
 
+BTS also receives operational notices in a private Discord channel. When a GitHub account installs, suspends or removes the GitHub App, or a Discord server, Slack workspace or Telegram group adds or removes GitNotify, the notice shows the account login or the space's name, the member count for a Discord server, the id and the new total. A daily summary shows install and space totals, how many deliveries arrived and cards were sent, merges, incidents and the public repository's star, fork and download counts. These notices contain no GitHub activity such as titles, branches or messages, and nothing about the people in a space.
+
 The public website does not set cookies or use advertising or tracking scripts. It can save your theme choice in your browser's local storage. The hosted API uses short-lived security cookies during sign-in and Slack installation to tie the process to your browser.
 
 ## How long we keep data
@@ -65,7 +68,7 @@ Remove GitNotify from a Discord server, Slack workspace or Telegram group to sta
 
 ## Who processes data and where
 
-Cloudflare hosts the service and stores its records. GitHub supplies activity and handles GitHub sign-in. Discord, Slack and Telegram send interactions to GitNotify and receive the cards, notifications and chat digests intended for them. Cloudflare Email Service delivers built-in email, and a relay you choose receives the information needed to send your team's digests. Each platform also handles data under its own privacy policy.
+Cloudflare hosts the service and stores its records. GitHub supplies activity and handles GitHub sign-in. Discord, Slack and Telegram send interactions to GitNotify and receive the cards, notifications and chat digests intended for them. Discord also receives the operational notices described above, in a private BTS channel. Cloudflare Email Service delivers built-in email, and a relay you choose receives the information needed to send your team's digests. Each platform also handles data under its own privacy policy.
 
 Cloudflare runs on a global network. These providers may process information outside the country you live in, including in the United States. For transfers covered by EU or UK rules, we use a valid transfer mechanism where one is required. [Cloudflare's data processing addendum](https://www.cloudflare.com/cloudflare-customer-dpa/) describes its standard contractual clauses and the UK addendum for restricted transfers. Where the Australian Privacy Principles apply to overseas disclosures, we take the steps they require to protect your information. Email us for details about a transfer or a copy of the relevant safeguards.
 

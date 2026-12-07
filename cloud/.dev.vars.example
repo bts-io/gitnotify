@@ -8,3 +8,5 @@ DISCORD_BOT_TOKEN=
 GITNOTIFY_MASTER_KEY=
 # Bearer token for /admin/* operator tooling.
 ADMIN_TOKEN=
+# Optional: a Discord channel webhook for operator notices (installs and removals, a daily digest). Unset sends nothing.
+OPS_WEBHOOK_URL=

@@ -19,6 +19,8 @@ interface Secrets {
   TELEGRAM_WEBHOOK_SECRET: string;
   /** Built-in email: GitHub login → address, as JSON, for servers in EMAIL_GUILDS. Optional. */
   EMAIL_RECIPIENTS?: string;
+  /** The operator channel's webhook: install notices and the daily digest. Optional, nothing is sent without it. */
+  OPS_WEBHOOK_URL?: string;
 }
 interface Env extends Secrets {}
 declare namespace Cloudflare {

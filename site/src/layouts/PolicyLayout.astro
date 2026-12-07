@@ -5,17 +5,25 @@ interface Props {
   frontmatter: {
     title: string;
     description: string;
+    /** ISO date of the last change; each policy keeps its own. */
+    updated?: string;
   };
 }
 
-const { title, description } = Astro.props.frontmatter;
+const { title, description, updated = "2026-12-04" } = Astro.props.frontmatter;
+const updatedLabel = new Date(`${updated}T00:00:00Z`).toLocaleDateString("en-AU", {
+  day: "numeric",
+  month: "long",
+  year: "numeric",
+  timeZone: "UTC",
+});
 ---
 
 <MarketingLayout pageTitle={title} pageDescription={description}>
   <article class="rail policy" aria-labelledby="policy-title">
     <header>
       <h1 id="policy-title" class="display-2">{title}</h1>
-      <p class="fine">Last updated <time datetime="2026-12-04">4 December 2026</time></p>
+      <p class="fine">Last updated <time datetime={updated}>{updatedLabel}</time></p>
     </header>
     <div class="policy-content"><slot /></div>
   </article>

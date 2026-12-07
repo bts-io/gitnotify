@@ -12,6 +12,7 @@ import { checkGuilds, purgeRemoved } from "./discord/health";
 import { handleInteraction } from "./discord/interactions";
 import { applyAccessChange, removeGithubUser } from "./discord/store";
 import { links } from "./links";
+import { digest, notices } from "./ops";
 import { handleQueue, type IngressJob, type Job } from "./queue";
 import { isSelfRevoke } from "./shared/self-revokes";
 import { slackAdmin } from "./slack/admin";
@@ -218,7 +219,8 @@ export async function purge(env: Env, now = Date.now()): Promise<void> {
 export default {
   fetch: app.fetch,
   queue: (batch, env, _ctx) => handleQueue(batch, env),
-  // Every 15 minutes: digests that are due. Daily (17 3 * * *): retention, and servers that removed GitNotify.
+  // Every 15 minutes: digests that are due and the operator's install notices. Daily (17 3 * * *): retention, servers
+  // that removed GitNotify, then the operator's digest.
   scheduled: (controller, env, ctx) =>
     ctx.waitUntil(
       controller.cron === DAILY
@@ -227,8 +229,11 @@ export default {
             checkGuilds(env).then(() => purgeRemoved(env.DB)),
             purgeRemovedWorkspaces(env.DB),
             purgeRemovedGroups(env.DB),
-          ])
+          ]).then(() =>
+            digest(env).catch((e) => console.error({ msg: "ops", outcome: "error", error: String(e) })),
+          )
         : Promise.all([
+            notices(env).catch((e) => console.error({ msg: "ops", outcome: "error", error: String(e) })),
             queueDueDigests(env).then((queued) => console.log({ msg: "digests", outcome: "queued", queued })),
             queueDueSlackDigests(env).then((queued) =>
               console.log({ msg: "slack-digests", outcome: "queued", queued }),

@@ -1,11 +1,12 @@
 import { Hono } from "hono";
 import { trackRepo } from "../core/store";
+import { digest, notices } from "../ops";
 import { audit } from "../shared/audit";
 import { sameSecret } from "../shared/secret";
 import { registerCommands } from "./commands";
 import { queueDueDigests } from "./digest";
 import { checkGuilds } from "./health";
-import { bot, VIEW_CHANNEL } from "./rest";
+import { bot, botAvatar, VIEW_CHANNEL } from "./rest";
 import { deleteWebhookMessage, describeWebhook } from "./send";
 import type { RepairJob } from "./setup";
 import {
@@ -226,4 +227,29 @@ admin.get("/discord/guilds/:guildId/layouts", async (c) => {
     out.push({ repoId: l.repo_id, channels });
   }
   return c.json(out);
+});
+
+/**
+ * Makes the operator channel's webhook through the bot and returns its URL, for the OPS_WEBHOOK_URL secret. The
+ * channel is named in the request, so its id never lands in the repository.
+ */
+admin.post("/ops/webhook", async (c) => {
+  const { channelId } = await c.req.json<{ channelId?: string }>().catch(() => ({ channelId: undefined }));
+  if (!channelId || !/^\d{17,20}$/.test(channelId)) return c.json({ error: "channelId required" }, 400);
+  const avatar = await botAvatar(c.env);
+  const r = await bot(c.env, "POST", `/channels/${channelId}/webhooks`, {
+    name: "GitNotify ops",
+    ...(avatar ? { avatar } : {}),
+  });
+  if (!r.ok || typeof r.data?.id !== "string" || typeof r.data?.token !== "string")
+    return c.json({ error: "Discord refused the webhook", status: r.status }, 502);
+  return c.json({ url: `https://discord.com/api/webhooks/${r.data.id}/${r.data.token}` });
+});
+
+/** Sends the operator cards now: pending install notices, then the daily digest (nothing changes). */
+admin.post("/ops/preview", async (c) => {
+  if (!c.env.OPS_WEBHOOK_URL) return c.json({ error: "OPS_WEBHOOK_URL is not set" }, 400);
+  const sent = await notices(c.env);
+  await digest(c.env);
+  return c.json({ ok: true, notices: sent });
 });
