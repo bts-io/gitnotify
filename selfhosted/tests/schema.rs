@@ -5,10 +5,13 @@ use sqlx::{Connection, SqliteConnection};
 #[tokio::test]
 async fn initial_schema_matches_d1_snapshot() {
     let mut db = SqliteConnection::connect("sqlite::memory:").await.unwrap();
-    sqlx::raw_sql(include_str!("../migrations/0001_initial.sql"))
-        .execute(&mut db)
-        .await
-        .unwrap();
+    // The migrations that mirror D1; 0002_runtime.sql holds self-hosted runtime tables only.
+    for sql in [
+        include_str!("../migrations/0001_initial.sql"),
+        include_str!("../migrations/0003_ops.sql"),
+    ] {
+        sqlx::raw_sql(sql).execute(&mut db).await.unwrap();
+    }
     let lines: Vec<String> = sqlx::query_scalar(include_str!("schema-query.sql"))
         .fetch_all(&mut db)
         .await

@@ -166,6 +166,10 @@ column|merges|author|TEXT|1|NULL|0
 column|merges|merged_at|INTEGER|1|NULL|0
 index|merges|merges_merged_at|0|c|0|0:6:'merged_at':0:BINARY:1,1:-1:NULL:0:BINARY:0|CREATE INDEX merges_merged_at ON merges (merged_at)
 index|merges|sqlite_autoindex_merges_1|1|pk|0|0:0:'sha':0:BINARY:1,1:-1:NULL:0:BINARY:0|
+table|ops_state|autoincrement=0
+column|ops_state|key|TEXT|0|NULL|1
+column|ops_state|value|INTEGER|1|NULL|0
+index|ops_state|sqlite_autoindex_ops_state_1|1|pk|0|0:0:'key':0:BINARY:1,1:-1:NULL:0:BINARY:0|
 table|repo_settings|autoincrement=0
 column|repo_settings|repo_id|INTEGER|0|NULL|1
 column|repo_settings|full_name|TEXT|1|NULL|0
